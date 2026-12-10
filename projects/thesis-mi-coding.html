@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-AU" xml:lang="en-AU"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Fine-tuning and evaluating a small language model that a counselling service could run itself: the problems I hit, the methods I tried on each, and what the results mean for a service.">
+
+<title>Labelling counselling sessions with a small in-house model – Jia-Wen (Wynn) Liu</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet">
+
+
+<meta property="og:title" content="Labelling counselling sessions with a small in-house model – Jia-Wen (Wynn) Liu">
+<meta property="og:description" content="Fine-tuning and evaluating a small language model that a counselling service could run itself: the problems I hit, the methods I tried on each, and what the results mean for a service.">
+<meta property="og:image" content="https://jwliu0915.github.io/assets/img/thesis/macro-f1-change-by-setting-forest-plot.png">
+<meta property="og:site_name" content="Jia-Wen (Wynn) Liu">
+<meta property="og:image:height" content="1038">
+<meta property="og:image:width" content="1438">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-md " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Jia-Wen (Wynn) Liu</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../projects/index.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../skills.html"> 
+<span class="menu-text">Skills</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<p class="kicker">Case study · Research project · March to October 2026</p>
+<h1 class="title">Labelling counselling sessions with a small in-house model</h1>
+<p class="subtitle lead">Rare codes, reasons I could not trust, too little labelled data and a misleading yardstick: the problems I hit and what I tried for each.</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">Machine learning &amp; NLP</div>
+    <div class="quarto-category">Statistics &amp; experiments</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Fine-tuning and evaluating a small language model that a counselling service could run itself: the problems I hit, the methods I tried on each, and what the results mean for a service.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="glance">
+<dl>
+<dt>For</dt>
+<dd>
+Supervisors at a counselling service who review counsellors’ recorded sessions.
+</dd>
+<dt>The question</dt>
+<dd>
+Can a small open language model, run on a service’s own GPU so transcripts stay in house, label sessions as well as larger models that are only prompted?
+</dd>
+<dt>My role</dt>
+<dd>
+Research project, with a supervisor and an associate supervisor. I chose the question, designed the experiments and the evaluation, made the main decisions on protocols, labels and scope, audited the training labels and analysed the results. The datasets, coding scheme, code groups, original prompts and human labels came from published work.
+</dd>
+<dt>What I found</dt>
+<dd>
+<ol type="1">
+<li>Fine-tuned, the model matched most larger prompted models on counsellor codes, but its client coding got worse.</li>
+<li>Eight coded sessions from the test’s own setting helped more than any training method I tried.</li>
+<li>Much of the client error is consistent with training labels that call a lot of change talk neutral.</li>
+</ol>
+</dd>
+<dt>Skills</dt>
+<dd>
+LLM fine-tuning (LoRA), evaluation design, synthetic and self-labelled data, reward training (GRPO), label and leakage audits, bootstrap intervals
+</dd>
+</dl>
+</div>
+<div class="trace problems">
+<p><strong>Problems I hit and what I tried</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Problem</th>
+<th>What I tried</th>
+<th>What happened</th>
+<th>What I took from it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="#ch-codes">Rare codes are swamped by common ones, and accuracy hides it</a></td>
+<td>Macro-F1 as the main score; fine-tuning on the human labels</td>
+<td>Counsellor macro-F1 rose from 0.45 to 0.53, but the rare codes did not improve</td>
+<td>Choose the measure that fits the decision</td>
+</tr>
+<tr class="even">
+<td><a href="#ch-codes">Automatic codes are hard to trust</a></td>
+<td>Training the model to give a reason before each code, from reasons GPT-4o wrote</td>
+<td>It coded slightly worse, and its counsellor codes followed whatever reason it was given</td>
+<td>Copied reasons are not independent evidence</td>
+</tr>
+<tr class="odd">
+<td><a href="#ch-codes">Copying reasons hurt</a></td>
+<td>Reward training (GRPO), so that reasoning which reaches the right code is reinforced</td>
+<td>It drew level with plain fine-tuning, never better: for about 90% of prompts, all eight answers earned the same reward</td>
+<td>An overconfident model leaves a reward nothing to learn from</td>
+</tr>
+<tr class="even">
+<td><a href="#ch-data">Too little labelled data</a></td>
+<td>Larger models as labellers, self-labelled sessions, synthetic sessions, eight real sessions from the test’s setting</td>
+<td>No larger model passed the gate; self-labels piled onto five codes; synthetic data did no better than a settings change; the real sessions helped most</td>
+<td>A few real sessions beat every shortcut</td>
+</tr>
+<tr class="odd">
+<td><a href="#ch-fair">Is a gain real or luck?</a></td>
+<td>Repeating a run with only the random seed changed</td>
+<td>The order reversed: the seed alone moved a score by 0.080, more than the 0.034 gap</td>
+<td>One run can mislead; the final runs used three seeds and a rule fixed in advance</td>
+</tr>
+<tr class="even">
+<td><a href="#ch-fair">Larger models looked weak on the training labels yet strong on the real test</a></td>
+<td>Audits of the labels, shared sessions and leakage</td>
+<td>The training labels called 40 of 62 expert-coded change or sustain turns neutral; 194 near-copies of test utterances removed</td>
+<td>Check the yardstick before trusting a score</td>
+</tr>
+<tr class="odd">
+<td><a href="#ch-fair">One model’s results looked odd</a></td>
+<td>A debugging pass on its training</td>
+<td>Each training target ended with the wrong end token; after the fix, its counsellor macro-F1 rose from 0.35 to 0.50</td>
+<td>An odd result is a reason to check the pipeline</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="case">
+<section id="ch-why" class="level2 chapter">
+<h2 class="chapter" data-anchor-id="ch-why">Why this matters</h2>
+<div class="trying">
+<p>Could a small model on a service’s own computer take over the slow work of coding sessions?</p>
+</div>
+<p>Motivational interviewing (MI) is a counselling style that helps people change a behaviour, such as quitting smoking. Counsellors get better with feedback on their recorded sessions, and that feedback rests on coding: a trained coder labels every utterance with one of 36 codes, 19 for counsellors and 17 for clients. Client codes separate talk towards change (“change talk”), against it (“sustain talk”) and neither (“neutral”). Transcribing and coding one 30-minute session takes about 3.5 hours of expert time, by a published estimate, so such feedback is hard to scale.</p>
+<table class="caption-top table">
+<caption>Invented example. No real transcript text appears here.</caption>
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Speaker</th>
+<th>Utterance (invented example)</th>
+<th>Code</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Counsellor</td>
+<td>“What worries you about your smoking?”</td>
+<td>Open question</td>
+</tr>
+<tr class="even">
+<td>Client</td>
+<td>“Smoking leaves me puffed on the stairs.”</td>
+<td>Change talk</td>
+</tr>
+<tr class="odd">
+<td>Client</td>
+<td>“But it is the only thing that settles my nerves.”</td>
+<td>Sustain talk</td>
+</tr>
+</tbody>
+</table>
+<p>The strongest published automatic coder relies on commercial cloud models, which would take confidential transcripts off site and can change without notice. A small open model on the service’s own GPU keeps transcripts in house: private in practice, though without a formal guarantee. So I asked whether such a model, fine-tuned (trained further on labelled examples), can code as well as larger models that are only prompted, with instructions and at most a few solved examples.</p>
+<p>My main model was Qwen3.5-9B (9 billion parameters), fine-tuned with LoRA, which trains small add-on weights instead of the whole model. It learned from HLQC, captions of ten filmed counselling demonstrations coded by a published team, and was tested on ten typed sessions between an MI chatbot and people who smoke. The main score, macro-F1, averages a 0-to-1 score over the codes, so rare codes count as much as common ones.</p>
+<div class="so">
+<p>The answer had to be something a service could run itself and act on.</p>
+</div>
+</section>
+<section id="ch-codes" class="level2 chapter">
+<h2 class="chapter" data-anchor-id="ch-codes">Rare codes, and reasons a supervisor could check <span class="when">March to October 2026</span></h2>
+<div class="trying">
+<p>Would fine-tuning fix the rare codes, and would a reason before each code make the codes easier to trust?</p>
+</div>
+<p>My literature review found three gaps in automatic coding: rare codes, trust, and the cost of labelled data. In my training data, 19 of the 36 codes have fewer than 20 examples, and 4 have none. Accuracy hides this, because frequent codes dominate it. Scored the published coder’s way, my fine-tuned model beat the published GPT-4.1 system on counsellor accuracy (72% against 68%) but not on macro-F1 (0.39 against 0.42).</p>
+<p>Fine-tuning lifted counsellor macro-F1 from 0.45 (prompted with examples) to 0.53, but the gain came from the well-represented codes; the rare codes did not improve. Client macro-F1 fell from 0.57 to 0.46, which I come back to below.</p>
+<div class="changed">
+<dl>
+<dt>I expected</dt>
+<dd>
+Training the model to give a reason before each code, the centre of my proposal, would close the trust gap.
+</dd>
+<dt>The evidence showed</dt>
+<dd>
+Models trained on reasons GPT-4o had written coded worse than models trained on codes alone, while asking an untrained model to reason first helped. Those reasons were written with the correct label known, so they may justify a label rather than work it out.
+</dd>
+<dt>So I</dt>
+<dd>
+Tried reward training instead, so that reasoning which reaches the right code is reinforced rather than copied.
+</dd>
+</dl>
+</div>
+<p>Reward training (GRPO, a reinforcement-learning method that samples eight answers to each prompt and reinforces the better ones) drew level with plain fine-tuning but never beat it, in any answer structure I tried. The final runs showed why: for about 90% of prompts, all eight answers earned the same reward, leaving almost nothing to learn from. A later check traced this to overconfidence: the fine-tuned model’s average confidence was 0.95 when it was right 65% of the time.</p>
+<p>A swap test, fixed before any run, replaced each reason with one written for an utterance with a different code: 92% of the trained model’s counsellor codes changed, 91% to the code the swapped reason named (14% by chance). I reported this as the code depending on its reason, not as a verdict on the reasons’ quality, which no MI expert had checked.</p>
+<div class="so">
+<p>Copied reasons cost accuracy (0.03 counsellor macro-F1 in the final runs), and reward training had almost nothing to learn from. A code-only model can still give a reason when asked, at no cost in macro-F1.</p>
+</div>
+</section>
+<section id="ch-data" class="level2 chapter">
+<h2 class="chapter" data-anchor-id="ch-data">Not enough labelled data <span class="when">September to October 2026</span></h2>
+<div class="trying">
+<p>Could the model improve without experts coding more sessions?</p>
+</div>
+<p>Expert coding is the expensive part, so first I tried to get more training labels without it.</p>
+<ul>
+<li><strong>Larger models as labellers.</strong> A larger prompted model would label 165 unlabelled chatbot sessions only if it beat my model by a margin fixed in advance on two held-out training sessions. None did (they scored 0.03 to 0.08 lower, against a required lead of 0.12), so my model labelled them itself.</li>
+<li><strong>Self-labelled sessions.</strong> It kept only labels that its three training runs agreed on with high confidence. Counsellor macro-F1 fell by 0.04, then 0.05 after a second round, as the kept labels piled onto a few frequent codes: the overconfident model only confirmed what it already knew.</li>
+<li><strong>Synthetic sessions.</strong> A larger open model wrote short coded excerpts, drawing rare codes three times as often. They lifted client macro-F1 by 0.08 to 0.11, but a plain change of training settings (a lower learning rate, two epochs instead of three) gave +0.07, and no synthetic set beat that reliably.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/thesis/self-labelled-label-collapse.png" class="img-fluid figure-img" alt="Stacked bar chart of counsellor labels on five frequent codes: filler, simple reflection, closed question, open question and advise with permission. They make up 61% of human HLQC labels, 99% of self-labelled round 1 labels and 100% of round 2 labels."></p>
+<figcaption><span class="prov">My thesis · Oct 2026</span> Self-labelled data: five frequent codes cover 61% of the human counsellor labels, but 99% and 100% of the self-labelled ones.</figcaption>
+</figure>
+</div>
+<p>The last route used real data. I added eight coded sessions from the test’s own setting to training and tested on the other two, five times over so that every test session was tested once; this stands for a service that has coded a few of its own sessions. It gave the largest gains of any setting: +0.09 on counsellor codes and +0.13 on client codes. With these sessions in, synthetic sessions made no reliable difference, and the same sessions used only as examples in the prompt helped far less.</p>
+<div class="so">
+<p>None of the shortcuts beat eight real sessions from the right setting.</p>
+</div>
+</section>
+<section id="ch-fair" class="level2 chapter">
+<h2 class="chapter" data-anchor-id="ch-fair">Results I could not trust yet <span class="when">August to October 2026</span></h2>
+<div class="trying">
+<p>When a score moves, is it the method, luck or the yardstick?</p>
+</div>
+<p>Three surprises made me check results before believing them.</p>
+<p><strong>A result that vanished.</strong> The coder answers in two steps, a group of codes and then a code within it. In training, the second step saw the correct group; in use, it sees the model’s own guess. I tried three training schedules that fed it predicted groups instead, with a matched control. A repeat with only the random seed changed reversed the order of the set-ups: the seed alone moved one by 0.080, more than the 0.034 gap between them, so the claim was withdrawn. In the final runs, every fine-tuned setting ran with three seeds, and a difference counted as reliable only if its 95% interval, from resampling whole sessions, excluded zero and at least two seeds agreed on its direction.</p>
+<p><strong>A yardstick that penalised correct coding.</strong> Choosing a labeller raised a puzzle: larger models looked weak on HLQC’s labels yet strong on the real test. Audits found why. HLQC’s coders use “filler” as a catch-all, its captions are noisy, and on sessions shared with an expert-coded corpus, its labels call 60% of the expert’s change talk neutral, about twice a second expert’s rate. A model that follows the coding manual loses points against such labels.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/thesis/label-audit-change-talk.png" class="img-fluid figure-img" alt="Bar chart comparing labels on the same client turns. Of 62 turns an AnnoMI expert coded as change or sustain talk, the training labels call 22 change or sustain and 40 neutral. Of 123 turns the expert coded neutral, the training labels call 5 change or sustain and 118 neutral."></p>
+<figcaption><span class="prov">My thesis · Oct 2026</span> The label audit on shared turns: of 62 client turns an expert coded as change or sustain talk, the training labels call 40 neutral.</figcaption>
+</figure>
+</div>
+<p>Then the audits turned to the test: 194 near-copies of test utterances left the unlabelled sessions, and choices made with test scores in view were rebuilt from training data or disclosed. After a review of five possible test protocols against seven written criteria, I decided to report two equally: HLQC alone, like a service with no coded sessions, and HLQC plus eight sessions from the test’s setting, like a service that has coded a few.</p>
+<div id="d-relabel" class="decision">
+<section id="relabel-the-noisy-training-labels" class="level3">
+<h3 data-anchor-id="relabel-the-noisy-training-labels">Relabel the noisy training labels?</h3>
+<dl>
+<dt>When</dt>
+<dd>
+7 October 2026, after the label audit
+</dd>
+<dt>Options on record</dt>
+<dd>
+Relabel the training set, including 77 changes from “filler” to “facilitate” · keep the released labels and fix six group-code contradictions as a side test
+</dd>
+<dt>What I chose</dt>
+<dd>
+Keep the labels as released
+</dd>
+<dt>Why</dt>
+<dd>
+One person’s relabelling has no second coder and no agreement measure, and results would stop being comparable.
+</dd>
+<dt>What it cost</dt>
+<dd>
+Without relabelled data, the client-code drop could only be called consistent with the labels, not caused by them.
+</dd>
+<dt>What happened next</dt>
+<dd>
+The side test moved scores by −0.01 on counsellor codes and +0.04 on client codes, neither reliable.
+</dd>
+<dt>Evidence</dt>
+<dd>
+The label audit above; my thesis, October 2026
+</dd>
+</dl>
+</section>
+</div>
+<p><strong>A bug.</strong> Late in the project, one model’s fine-tuned results looked odd to me, so I asked for a debugging pass on its training. Each training target had ended with the wrong end token, which showed as a starting loss worse than random guessing and spikes in the gradients. After the fix, its counsellor macro-F1 rose from 0.35 to 0.50. I reported both versions.</p>
+<div class="so">
+<p>The final comparison changed one setting at a time from a default, under a reliability rule fixed before the runs.</p>
+</div>
+</section>
+<section id="ch-adds" class="level2 chapter">
+<h2 class="chapter" data-anchor-id="ch-adds">What it adds</h2>
+<div class="wide">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/img/thesis/macro-f1-change-by-setting-forest-plot.png" class="img-fluid figure-img" alt="Forest plot with two panels, counsellor and client, listing 20 settings in four blocks. Adding eight in-domain sessions shows plus 0.09 for counsellor codes and plus 0.13 for client codes. Self-labelled sessions show minus 0.04 and minus 0.05 for counsellor codes. Reason first, rewarded with GRPO shows 0.00 in both panels. Synthetic sessions show plus 0.08 to plus 0.11 for client codes only, and no reliable change once in-domain sessions are added."></p>
+<figcaption><span class="prov">My thesis · Oct 2026</span> Twenty settings from the final runs, each against its own reference: change in macro-F1 with 95% intervals; filled dots are reliable differences. Eight sessions from the test’s setting give the largest gains.</figcaption>
+</figure>
+</div>
+</div>
+<ul>
+<li><strong>A private option, close on counsellor codes.</strong> Fine-tuned, a model small enough for one GPU reached counsellor macro-F1 0.53, level with most larger prompted models; only Gemma-4-31B (0.60) stayed reliably ahead. A prompted model of similar size, Gemma-4-12B, did as well on counsellor codes and better on client codes, so small models a service can run itself are already close on counsellor behaviour.</li>
+<li><strong>Practical advice.</strong> Of the options I tested, coding a few of its own sessions may be the most effective way for a service to improve a coder it runs itself.</li>
+<li><strong>A split of work, untested with practitioners.</strong> Session scores from the model’s codes tracked human ones for reflections per question (intraclass correlation 0.87, where 1 is perfect agreement) and the share of open questions (0.82), but not for complex reflections (−0.13). The model could supply those counts while a person reviews emphasize control, change talk and complex reflections, with the codes used for feedback under human review, not decisions about a counsellor.</li>
+<li><strong>A warning about labels.</strong> A model adopts its coders’ habits: trained on HLQC, it coded 74% of another corpus’s change talk as neutral, which would make counsellors look worse at evoking it. A service’s own coders need training to reliability and a check against an outside standard.</li>
+<li><strong>A reusable evaluation recipe.</strong> Three seeds, a reliability rule fixed in advance, whole-session resampling, one change at a time, label and leakage audits, and a list of the choices earlier test scores informed.</li>
+</ul>
+</section>
+<section id="ch-next" class="level2 chapter">
+<h2 class="chapter" data-anchor-id="ch-next">Limits and what I would do next</h2>
+<p>The test had ten sessions, with a chatbot as the counsellor, in typed English, and almost none of the behaviour MI advises against, which a supervisor would most need to catch. The labels came from one team of trained non-experts, the method comparisons used one main model, and some design choices drew on earlier test scores, which I disclosed. The eight added sessions differ from HLQC in both setting and coding round, so I cannot say which of the two produced the gain.</p>
+<p>The thesis does not include the runs that would separate these causes, such as training on the eight sessions alone, reasons written without the label, and reward training with a stronger learning signal. Before any service relied on the split of work, it would need a study with supervisors.</p>
+<div class="footer-strip">
+<p><strong>Role.</strong> Research project, with a supervisor and an associate supervisor at Monash University. <strong>Data.</strong> Published MI research corpora: HLQC for training, MIV6.3A (typed chatbot sessions) for testing, and others for transfer and overlap checks. No transcript text appears on this page. <strong>Tools.</strong> Python, LoRA adapters, vLLM and Ollama, on NVIDIA A100 40 GB GPUs in a university cluster, one GPU per run of the small model. <strong>Built in.</strong> Minor thesis, Master of Data Science, Monash University, Semesters 1 and 2, 2026. <strong>Not shown.</strong> Code, generated data and transcript text.</p>
+</div>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<script>
+// Role filter on the projects index. State lives in the URL (?role=geospatial) so a filtered view can be linked from a cover letter.
+(function () {
+  var bar = document.querySelector('[data-filterbar]');
+  if (!bar) return;
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.project-row'));
+  var buttons = Array.prototype.slice.call(bar.querySelectorAll('button[data-role]'));
+  var count = bar.querySelector('.count');
+  function apply(role, push) {
+    var shown = 0;
+    rows.forEach(function (r) {
+      var roles = (r.getAttribute('data-roles') || '').split('|');
+      var on = role === 'all' || roles.indexOf(role) !== -1;
+      r.hidden = !on;
+      if (on) shown++;
+    });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-role') === role)); });
+    if (count) count.textContent = shown + (shown === 1 ? ' project' : ' projects');
+    if (push) {
+      var url = new URL(window.location.href);
+      if (role === 'all') url.searchParams.delete('role'); else url.searchParams.set('role', role);
+      history.replaceState(null, '', url);
+    }
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-role'), true); }); });
+  var initial = new URLSearchParams(window.location.search).get('role') || 'all';
+  if (!buttons.some(function (b) { return b.getAttribute('data-role') === initial; })) initial = 'all';
+  apply(initial, false);
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/jwliu0915\.github\.io");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Jia-Wen (Wynn) Liu · Melbourne</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="mailto:jwliu0915@gmail.com">jwliu0915@gmail.com</a> · <a href="https://github.com/jwliu0915">GitHub</a> · <a href="https://www.linkedin.com/in/jwliu0915/">LinkedIn</a> · <a href="../about.html">About</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

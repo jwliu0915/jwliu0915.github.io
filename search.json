@@ -1,0 +1,828 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching statistics to peers: linking each week to the last",
+    "section": "",
+    "text": "Who\n\nStudents in a statistics unit who chose to come to voluntary, peer-led weekly sessions, Weeks 2 to 12 of Semester 2 2026.\n\nWhat I was trying to do\n\nHelp students link each week’s ideas to the last, recognise what a question asks before computing, and avoid common errors.\n\nMy role\n\nPASS Leader. I designed and ran the weekly sessions, including the mind maps, recap timelines, study tips and handwritten solutions. The inference story in my recaps followed the lecturer’s framing.\n\nWhat changed\n\nThe session structure settled by Week 3. The recap grew from one line (Week 5) into a timeline with stages left blank to name (Week 6), then reached hypothesis tests (Week 9). Mind maps went from one static slide to formulas glossed in plain words (Week 10)."
+  },
+  {
+    "objectID": "teaching.html#context",
+    "href": "teaching.html#context",
+    "title": "Teaching statistics to peers: linking each week to the last",
+    "section": "The situation",
+    "text": "The situation\nIn Semester 2 2026 I was the PASS Leader for a statistics unit I had taken the year before. PASS (Peer Assisted Study Sessions) runs voluntary, peer-led weekly sessions where students taking a unit revise and practise; when I took the unit, its page said PASS was there to help “bridge knowledge gaps”. Each of my sessions, from Week 2 to Week 12, revised the previous week’s lecture, from descriptive statistics and probability through estimation, intervals and tests to regression and machine learning. I built every deck on the program’s slide template."
+  },
+  {
+    "objectID": "teaching.html#structure",
+    "href": "teaching.html#structure",
+    "title": "Teaching statistics to peers: linking each week to the last",
+    "section": "The weekly structure from Week 3",
+    "text": "The weekly structure from Week 3\nBy Week 3 every session I ran followed one skeleton:\n\n\nWelcome, attendance and Acknowledgement of Country Program template\nAgenda: study tip, last week’s revision, practice\nRecap: the story so far Weeks 5 to 9\nLast week’s lecture, revised by mind map\nQuick quiz: “Test your knowledge!” From Week 3; midterm practice in Week 6\nStudy tip of the week\nPractice questions, then a bonus\n“What we learnt today” From Week 3\nThank you and attendance Program template"
+  },
+  {
+    "objectID": "teaching.html#changes",
+    "href": "teaching.html#changes",
+    "title": "Teaching statistics to peers: linking each week to the last",
+    "section": "What changed, and when Weeks 2 to 12",
+    "text": "What changed, and when Weeks 2 to 12\nIn Week 2 I told students that taking notes “helps a lot with linking all the concepts together”. Over the semester, the sessions themselves did more of that linking:\n\n\n\n\n\n\n\n\nWhat changed\nWeeks\n\n\n\n\nFormula-sheet screenshots gave way to a mind map walked branch by branch beside the formal statements\n2 to 3\n\n\nA one-line recap became a timeline with stages for students to name, then reached hypothesis tests\n5, 6 and 9\n\n\nMost worked solutions became handwritten, step by step\n7 to 9, 11 and 12\n\n\nOne coin-flip problem came back with a new method each time: Chebyshev’s inequality, a Poisson approximation, then four methods side by side\n4, 5 and 8\n\n\nR regression output shown with blank labels first, then annotated\n10\n\n\n\n\n\nThe recap\nThe recap retold the inference story so far and grew from week to week. In Week 5 it was one line: exact inference against weak inference. In Week 6 it became a timeline built over nine slides, where the first two stages appeared as “??? Inference” with only a description, so students could name each stage before I did. By Week 9 it reached confidence intervals and hypothesis tests, with sketches of when to reject the null hypothesis. The story followed the lecturer’s framing; the timeline and its wording were mine.\n\n\nThe mind maps\nMind maps carried the weekly revision. In Week 2 I showed one static map of the week’s topics. From Week 3 I walked the map branch by branch beside the formal statements, and in Week 4 I built one up over 11 slides, with boxes naming each part of a formula: the sample mean, the true mean and the margin of error. By Week 10 every part of R² and each sum of squares had a gloss in plain words."
+  },
+  {
+    "objectID": "teaching.html#explain",
+    "href": "teaching.html#explain",
+    "title": "Teaching statistics to peers: linking each week to the last",
+    "section": "How I explain statistics",
+    "text": "How I explain statistics\nFive problems students kept running into, and what I did about each:\n\nTelling an interval from a test. I put them side by side as two questions about one sample: which values are plausible, and how likely the data are if the null hypothesis holds.\nWhy another estimator? I started from what least squares cannot do, estimate the variance, and led from there to maximum likelihood, with a warning that a biased sample gives the parameters of that biased group.\nKnowing what a question asks. Colour showed what a question gives and what it asks, before any working.\nA pile of machine-learning terms. A map in which each branch says what the method is for, in plain words.\nFormulas without meaning. Each formula got one plain line beside it, such as “smaller error = better fit”.\n\nThe slides themselves are not shown here: they sit on the program’s template and draw on the unit’s material."
+  },
+  {
+    "objectID": "teaching.html#shows",
+    "href": "teaching.html#shows",
+    "title": "Teaching statistics to peers: linking each week to the last",
+    "section": "What it shows",
+    "text": "What it shows\nEach session tied the week’s lecture to the ones before it, glossed formulas in plain words and showed what a question asks before solving it. It shows how I explain technical ideas to people still learning them: one story across the weeks, plain words beside each formula, and the question read before any working. This page shows the design, not its effect on students.\n\nRole. PASS Leader, Weeks 2 to 12. Tools. Slides on the PASS program’s template; R output and a short R demonstration in a Jupyter notebook. Built in. PASS for Statistical Data Modelling, Monash University, Semester 2 2026. Credits. Recap story: the lecturer’s framing. Not shown. The slides, attendance codes, unit questions and worked solutions."
+  },
+  {
+    "objectID": "projects/user-interview.html",
+    "href": "projects/user-interview.html",
+    "title": "Planning and running a user interview on a video-networking tool",
+    "section": "",
+    "text": "For\n\nA product team that wants to know how people experience its video tool for online networking events.\n\nThe question\n\nHow do you get one participant to talk concretely about three set topics, and what can a single interview give a product team?\n\nMy role\n\nSolo. The three topics were set by the task. I took part in the study as a participant first, then wrote the guide, ran and recorded the interview with another participant, and transcribed and anonymised it.\n\nHow it moved\n\n\nA baseline question with a branch separated “the product is hard” from “networking is hard”\nMany of my turns were unplanned, and following one thread gave the session’s most useful account\nA rating question I improvised took four phrasings\n\n\nWhere it ended\n\nA guide with a reason beside every prompt, a recording and an anonymised transcript (kept private under the consent terms), and a lead worth testing with more people.\n\nSkills\n\nInterview guide design, semi-structured interviewing, probing and follow-up questions, transcription and anonymisation"
+  },
+  {
+    "objectID": "projects/user-interview.html#ch-guide",
+    "href": "projects/user-interview.html#ch-guide",
+    "title": "Planning and running a user interview on a video-networking tool",
+    "section": "Designing the guide 5 to 12 September 2025",
+    "text": "Designing the guide 5 to 12 September 2025\nA university study was testing a video tool for online networking events, where participants have 45 minutes to find team members. The task put me in a product researcher’s seat: plan a semi-structured interview of at least 30 minutes on three set topics, with a reason for every question, then run it with another participant, transcribe it and anonymise it. The topics were the tool against in-person networking, finding six team members, and the interface. I had already taken part in an event as a study participant, as the task required, so I knew the tool from the user’s side.\n\nHow do I get one person to talk concretely about three set topics?\n\nInside each topic I built a funnel: an open opener, then narrower probes, some moving from a feeling to the feature behind it. The guide closed by asking what the participant would change in the design. Beside each of the 22 prompts (11 questions and 11 follow-ups) I wrote its purpose.\n\n\nAsk about in-person networking before comparing?\n\nWhen\n\n5 to 12 September 2025, writing the first topic\n\nOptions on record\n\nAn “if so” path comparing the tool with in-person events · an “if not” path rating the tool’s comfort on its own\n\nWhat I chose\n\nA baseline question first, “Have you ever attended any in person networking events?”, with the answer deciding the path\n\nWhy\n\nTo separate problems with the platform from the person’s general comfort with networking\n\nWhat it cost\n\nThe comparison path relies on the participant’s memory of a different kind of event.\n\nEvidence\n\nMy interview guide, September 2025; the excerpt below\n\n\n\n\n\n\n\n\nMy interview guide, redrawn · Sep 2025 The first topic: each prompt with its purpose beside it, and the baseline question that decides which branch follows.\n\n\n\n\nThe guide was ready, with a reason for every prompt and a path for each kind of participant."
+  },
+  {
+    "objectID": "projects/user-interview.html#ch-live",
+    "href": "projects/user-interview.html#ch-live",
+    "title": "Planning and running a user interview on a video-networking tool",
+    "section": "The interview against the plan 12 to 18 September 2025",
+    "text": "The interview against the plan 12 to 18 September 2025\n\nDoes the guide hold up with a real person, and when is it worth leaving?\n\nI interviewed another study participant on Zoom for 32 minutes. Many of my turns were not in the guide: probes and clarifications, often opening by reflecting the participant’s own words back before asking more.\nThe clearest departure came in the team-finding topic. The participant had mentioned private chats earlier, so I picked that thread up and asked how those chats affected who was chosen for a team, instead of my planned follow-ups. It gave the session’s most concrete account of how teams came together. The cost was that my planned questions on coping, and on difficulties with particular features, were never asked.\nThen came a dead end. A 0 to 10 rating of how clear the interface was, which I had not planned, took four phrasings before the participant understood it.\nAfterwards I transcribed the recording and replaced both speakers with codes.\n\nThe most useful account came from an unplanned probe, and the scale I had not planned took four tries."
+  },
+  {
+    "objectID": "projects/user-interview.html#what-it-shows",
+    "href": "projects/user-interview.html#what-it-shows",
+    "title": "Planning and running a user interview on a video-networking tool",
+    "section": "What it shows",
+    "text": "What it shows\n\nOne interview cannot say how common anything is, but it can give a product team leads to check with more people; here the strongest came from the unplanned thread on private chats.\nTwo prompts need rewording to be neutral: one assumes the search for team members brought challenges or frustrations, and one asks a yes-or-no question and its follow-up in one breath.\nIt shows how I interview: give every prompt a purpose, then listen for what the participant raises and follow it.\nLimits: one participant and one session, so these are leads, not findings.\n\n\nRole. Solo; the three topics were set by the task. Tools. Zoom to run and record the interview; a spreadsheet workbook for the guide and the transcript. Built in. IT Research and Innovation Methods, Monash University, Semester 2 2025. Not shown. The transcript, recording and consent form, which stay private under the consent terms, and the full guide."
+  },
+  {
+    "objectID": "projects/tableau-data-checks.html",
+    "href": "projects/tableau-data-checks.html",
+    "title": "Checking Swift Parrot records for errors before charting them",
+    "section": "",
+    "text": "For\n\nAnalysts charting when, where and from which data sources Swift Parrots are recorded.\n\nThe question\n\nCan these 25,276 records be trusted before I chart them?\n\nWhat I did and decided\n\nBefore any analysis I built two charts to test what the data should guarantee: one ID per data source, and state labels that agree with coordinates. I set aside the records that failed, and left undated records out of the time charts only, so they still count everywhere else.\n\nSkills\n\nTableau, data-quality checks, integrity tests between fields, maps for error checking, exploratory analysis"
+  },
+  {
+    "objectID": "projects/tableau-data-checks.html#ch-context",
+    "href": "projects/tableau-data-checks.html#ch-context",
+    "title": "Checking Swift Parrot records for errors before charting them",
+    "section": "The situation",
+    "text": "The situation\nThe Atlas of Living Australia gathers records of Australian wildlife from citizen-science platforms, state wildlife atlases and museums. I was given 25,276 of its records of the Swift Parrot, an Australian parrot, extracted by teaching staff, with a note that some contained errors. The task was to find and handle those errors with charts in Tableau, then show when, where and from which sources the birds were recorded. Anyone reading those charts needs to know the records underneath can be trusted."
+  },
+  {
+    "objectID": "projects/tableau-data-checks.html#ch-did",
+    "href": "projects/tableau-data-checks.html#ch-did",
+    "title": "Checking Swift Parrot records for errors before charting them",
+    "section": "What I did",
+    "text": "What I did\nI sorted a bar chart of how many distinct IDs each source name had, to test that every source had exactly one; where one did not, a second chart showed how its records split across the IDs. For the map I placed each record by its coordinates and coloured it by its state label, leaving out preserved museum specimens, whose locations the task warned may be inaccurate. A filter on the whole data source removed the records that failed, and I flagged the low 2026 count as a part-year, not a decline.\n\n\n\n\nMy chart · Mar 2026 Part of my check map: each dot is a record, placed by its coordinates and coloured by the state written in it, so a label that contradicts its location shows up as a dot of the wrong colour. Here the colours change at the state borders, as they should. Map © Mapbox © OpenStreetMap."
+  },
+  {
+    "objectID": "projects/tableau-data-checks.html#ch-shows",
+    "href": "projects/tableau-data-checks.html#ch-shows",
+    "title": "Checking Swift Parrot records for errors before charting them",
+    "section": "What it shows",
+    "text": "What it shows\nAfter the checks, Victoria, Tasmania and New South Wales hold most of the records; May is the busiest month and February the quietest. Limits: I removed the failing records from every chart, though each had failed only one check; correcting that one field instead would have kept them, dates included. No chart combines place and month, so none shows migration on its own. Still, the charts no longer carry records that failed either test, and the part-year flag keeps 2026 from being read as a decline.\n\nRole. Solo. Tools. Tableau. Data and licence. Atlas of Living Australia records, extracted and modified by teaching staff; licences vary by data provider (the largest here, eBird Australia, is CC0). I acknowledge the use of the Atlas of Living Australia (https://ror.org/018n2ja79). Built in. Data Exploration and Visualisation, Monash University, Semester 1 2026. Not shown. The workbook and data (reusable task)."
+  },
+  {
+    "objectID": "projects/self-report-vs-logs.html",
+    "href": "projects/self-report-vs-logs.html",
+    "title": "Do self-ratings predict who speaks at online networking events?",
+    "section": "",
+    "text": "For\n\nA product team deciding how to get more people to speak up in sessions.\n\nThe question\n\nIn a university study of a video-networking tool, do people who rate themselves as question-askers take more speaking turns?\n\nWhat I did and decided\n\nI joined each participant’s survey self-rating of questioning style (1 to 5) to their logged speaking turns, and named country and gender identity as possible confounders. I plotted the turns before choosing a test: they were heavily right-skewed, so I chose Spearman’s correlation, which works on ranks and does not assume normally distributed data.\n\nSkills\n\nHypothesis testing, Spearman correlation, joining survey and log data, R (readxl, dplyr), confounder reasoning"
+  },
+  {
+    "objectID": "projects/self-report-vs-logs.html#ch-context",
+    "href": "projects/self-report-vs-logs.html#ch-context",
+    "title": "Do self-ratings predict who speaks at online networking events?",
+    "section": "The situation",
+    "text": "The situation\nA university study was testing a video tool for online networking events. Participants rated their own communication style in a survey, and the tool logged how often each of them spoke. The task asked me to link one survey measure to one logged behaviour with a hypothesis test: the check a product team would want before using profile answers to predict who will take part."
+  },
+  {
+    "objectID": "projects/self-report-vs-logs.html#ch-did",
+    "href": "projects/self-report-vs-logs.html#ch-did",
+    "title": "Do self-ratings predict who speaks at online networking events?",
+    "section": "What I did",
+    "text": "What I did\nThe trait was Questioningness, which the study’s data dictionary defines as a “tendency to ask questions in conversations”; the behaviour was speaking turns in the session logs. In R I joined the two sheets by participant code, dropped missing rows and ran the test at the 0.05 level.\n\n\n\nMy chart · Nov 2025 Logged speaking turns: most people spoke a little and a few spoke a lot, a skew that ruled out a test assuming normal data."
+  },
+  {
+    "objectID": "projects/self-report-vs-logs.html#ch-shows",
+    "href": "projects/self-report-vs-logs.html#ch-shows",
+    "title": "Do self-ratings predict who speaks at online networking events?",
+    "section": "What it shows",
+    "text": "What it shows\nSelf-ratings did not predict logged speaking turns. A better analysis would keep one row per person (some attended several sessions), drop the cancelled session, add a confidence interval and adjust for the confounders. Turns count all speech, and a null does not show that people misreport. My reading is that the survey may capture a passive personality trait and the logs an active, social behaviour, so for the tool’s designers the better bet is to prompt and scaffold participation for everyone, not to anticipate it from self-reported traits.\n\nRole. Solo. Tools. R (readxl, dplyr); a spreadsheet for the histogram. Built in. IT Research and Innovation Methods, Monash University, Semester 2 2025. Not shown. The code (a reusable task), the study data and the test statistics."
+  },
+  {
+    "objectID": "projects/recommender-stacking.html",
+    "href": "projects/recommender-stacking.html",
+    "title": "Predicting Amazon product ratings: which score do I trust?",
+    "section": "",
+    "text": "For\n\nAn online store deciding which products to recommend to each shopper.\n\nThe question\n\nWhen validation and the leaderboard disagree, which score should decide what I submit? Started as: how accurate can one model get?\n\nMy role\n\nSolo. I chose what to try, what to submit and which score to trust, and directed and checked each version.\n\nHow it moved\n\n\nTwo “improved” versions did worse and were rolled back\nDe-duplicating helped validation, not the leaderboard\nAt a plateau near 0.804, the work moved to stacking\nA gap between validation and leaderboard led me to rebuild the stack out-of-fold\n\n\nWhere it ended\n\nEight models stacked under one combiner, with a typical miss of about 0.74 stars (public RMSE 0.740).\n\nSkills\n\nRecommender systems, stacked ensembles, out-of-fold validation, hyperparameter tuning (Optuna), experiment tracking"
+  },
+  {
+    "objectID": "projects/recommender-stacking.html#ch-hybrid",
+    "href": "projects/recommender-stacking.html#ch-hybrid",
+    "title": "Predicting Amazon product ratings: which score do I trust?",
+    "section": "Tuning one hybrid model against the leaderboard 20 to 27 May 2026",
+    "text": "Tuning one hybrid model against the leaderboard 20 to 27 May 2026\n\nHow far can one model go, and is each change a real improvement?\n\nA store recommends well only if it can predict how a shopper would rate products they have not rated. In this class competition I had 745,888 Amazon ratings by 2,000 users and had to predict 223,554 more, scored by RMSE (root mean squared error, roughly the typical miss in stars) on a public leaderboard. Nearly half the products had one rating, and 12.6% of test rows were new products.\nMy first build paired matrix factorisation (a short vector of tastes learned for each user and product) with a title-similarity model and scored 0.823. I asked for its method to be defended against a competing plan, moved tuning to Bayesian optimisation (a search guided by earlier results) and caught a full retrain that made only 2 passes over the data. Two “improved” versions did worse on the leaderboard, so I went back to the earlier one and later kept a production file apart from experiments. Longer training took it to 0.80368.\n\n\nRe-tune the de-duplicated model, or drop it?\n\nWhen\n\n25 May 2026\n\nOptions on record\n\nRestore the best version, then re-tune separately · re-tune at once · drop de-duplication\n\nWhat I chose\n\nThe first, so production went back to the raw ratings\n\nWhy\n\nRemoving 37,913 duplicate user-product pairs improved validation RMSE from about 0.82 to 0.786, but the leaderboard got worse (0.80523 against 0.80368): overfitting, I thought, with settings tuned on different data.\n\nWhat it cost\n\nThe validation gain never reached the leaderboard.\n\nWhat happened next\n\nThe re-tune fit its training data almost exactly (mean squared error 0.024), so I held it back and asked for early stopping; the early-stopped version also scored worse (0.81658).\n\nEvidence\n\nThe options as offered, my notes, the submission log\n\n\n\n\n\nValidation could not be taken on trust, and one model had stalled near 0.804."
+  },
+  {
+    "objectID": "projects/recommender-stacking.html#ch-stack",
+    "href": "projects/recommender-stacking.html#ch-stack",
+    "title": "Predicting Amazon product ratings: which score do I trust?",
+    "section": "Stacking, and a number that was too good 28 to 31 May 2026",
+    "text": "Stacking, and a number that was too good 28 to 31 May 2026\n\nCan a stack of different models beat 0.80, and which validation number can be believed?\n\nI wanted to beat 0.80; a second opinion I sought judged it near the ceiling for this architecture, and the work moved to stacking: base models that make different mistakes, combined by a meta-model (a second model that learns how to weigh them). The stacks fell from 0.792 to about 0.745, but three rounds of extra base models moved them only to 0.7446, while validation claimed 0.7315. The meta-model had been trained and scored on the same 74,588 validation rows.\n\n\nPatch the stack, or rebuild it out-of-fold?\n\nWhen\n\n30 May 2026\n\nOptions on record\n\nCheaper fixes · 2-fold out-of-fold stacking, about 1.5 times the runtime, labelled as recommended · 5-fold, three to four times\n\nWhat I chose\n\n2-fold out-of-fold stacking: each training row gets base predictions from models that never saw it, so the meta-model learns from all 745,888 rows\n\nWhy\n\nThe meta-model had been trained and scored on the same validation rows, so its score could not be trusted. Out-of-fold predictions give every training row base predictions from models that never saw it; 2-fold was the cheaper of the two out-of-fold options.\n\nWhat it cost\n\nLonger runs\n\nWhat happened next\n\nA later 3-fold version reported a holdout error of 0.62, too good to be true: item averages computed on all training rows had leaked the answers in. Recomputed inside each fold, the stack scored 0.74243, then 0.73982 after tuning.\n\nEvidence\n\nThe options as offered on 30 May\n\n\n\n\n\nOnce the stack plateaued, the gains came from fixing how the meta-model was trained, not from adding models (though the fix also gave it ten times as many rows)."
+  },
+  {
+    "objectID": "projects/recommender-stacking.html#what-it-shows",
+    "href": "projects/recommender-stacking.html#what-it-shows",
+    "title": "Predicting Amazon product ratings: which score do I trust?",
+    "section": "What it shows",
+    "text": "What it shows\nThe final system feeds eight base models, from matrix factorisation to a title model, into a blend of two gradient-boosted tree models, LightGBM and XGBoost. Limits: every score is from the public half of the test rows, and my final holdout (also used for tuning) read 0.804 against the leaderboard’s 0.740, a gap I put down to one heavy, easy-to-predict user but did not test.\nFor a store, an offline score is only worth trusting if it is computed the way the model will be used; here, better-looking validation numbers failed more than once. The project also shows how I work: I check each “improvement” on unseen data before I believe it, and keep a working version safe while I experiment.\n\nRole. Solo. I directed each version, checked its logs, ran every submission and recorded every score. Tools. Python, PyTorch, LightGBM, XGBoost, Optuna, sentence-transformers, Kaggle GPU notebooks, SLURM batch jobs on the university’s GPU cluster, Cursor, Claude, Gemini. Built in. Data analysis for semi-structured data, Monash University, Semester 1 2026. Not shown. Code, data and product titles: the competition is reused."
+  },
+  {
+    "objectID": "projects/parking-forecast-streaming.html",
+    "href": "projects/parking-forecast-streaming.html",
+    "title": "Forecasting free parking bays and running the model on live data",
+    "section": "",
+    "text": "For\n\nA city’s parking operations centre in a client scenario, which wants to know where bays will be free before drivers arrive.\n\nThe question\n\nHow many bays will be free in each parking zone, predicted from traffic counts that share no key with the parking data?\n\nMy role\n\nSolo. I directed the build and checked each stage: I questioned four cleaning rules nobody had asked for, chose the join by a like-for-like test, and kept the live build to tools I had been taught, so I could explain it.\n\nHow it moved\n\n\nFour cleaning rules nobody had asked for came out\nThe join was chosen by a like-for-like test\nThe same model then ran on a live stream\n\n\nWhere it ended\n\nA tuned model whose forecasts miss by 5.7 bays on average, running live for every zone on a dashboard.\n\nSkills\n\nSpark MLlib, feature engineering, model evaluation, Kafka, Spark Structured Streaming"
+  },
+  {
+    "objectID": "projects/parking-forecast-streaming.html#ch-label",
+    "href": "projects/parking-forecast-streaming.html#ch-label",
+    "title": "Forecasting free parking bays and running the model on live data",
+    "section": "Predicting free bays, and four rules nobody asked for October 2026",
+    "text": "Predicting free bays, and four rules nobody asked for October 2026\n\nWith no free-bay column, what should the model predict, and which cleaning rules does it need?\n\nMelbourne’s parking bays have sensors, and road sensors count traffic every 15 minutes. In the client scenario, a parking operations centre wanted to know how many bays would be free in each zone before drivers arrived. The task: build and tune a forecasting model in Spark MLlib (Spark’s machine-learning library), then run it on a live stream. Nothing linked a traffic sensor to a parking zone.\nThe parking file logs each bay as occupied and vacant intervals, so free bays were rebuilt by counting vacant bays per zone in every 15-minute slot: 106,532 rows across 37 zones. The draft also carried four cleaning rules of its own.\n\n\nKeep the four extra cleaning rules?\n\nWhen\n\n17 October 2026, after I asked where a rule dropping zones under five bays had come from\n\nOptions on record\n\nSubmit as drafted · reword each rule as a stated assumption (minutes, no re-run) · remove all four and re-run (an hour or two)\n\nWhat I chose\n\nRemove all four: a five-bay cut-off, two sensor-coverage filters and a public-holiday flag\n\nWhy\n\nNothing in the task asked for them, and I wanted no extra judgements unless they built a better model. None of the four was shown to.\n\nWhat it cost\n\nA full re-run and a rewrite of almost every number. Two one-bay zones, trivially easy to predict, came back in and flatter the error slightly; Easter weekdays count as working days.\n\nEvidence\n\nThe draft before and after, and a rule-by-rule review, 17 October\n\n\n\n\n\nEvery remaining cleaning step was one the task asked for or the pipeline could not run without."
+  },
+  {
+    "objectID": "projects/parking-forecast-streaming.html#ch-join",
+    "href": "projects/parking-forecast-streaming.html#ch-join",
+    "title": "Forecasting free parking bays and running the model on live data",
+    "section": "Linking traffic to parking by test October 2026",
+    "text": "Linking traffic to parking by test October 2026\n\nTraffic and parking share no key: which way of linking them predicts best?\n\nThe model used traffic from sensors 10 to 30 km out, split by direction and vehicle type. Every comparison was judged on RMSE (root mean squared error in bays, which weighs large misses more), with MAE (mean absolute error, the average miss) beside it.\n\n\nWhich join links traffic to parking?\n\nWhen\n\n17 October 2026, after I asked whether the join matched newer course material\n\nOptions on record\n\nA, the current join: each sensor’s traffic shifted by its travel time · B: traffic from 15 to 60 minutes earlier, averaged · D: the travel-time shift plus a 60-minute range\n\nWhat I chose\n\nB\n\nWhy\n\nOn the same 106,384 rows, split and model settings, B had the lowest error with tuned settings (RMSE 11.01 against 12.77 for A) and the fewest assumptions.\n\nWhat it cost\n\nD’s slightly lower MAE (5.70 against 5.75). A re-check on training rows only kept B ahead by a smaller margin (12.19 against 12.72).\n\nWhat happened next\n\nGiven guidance that the join key should be location and time, I chose to explain the location link rather than spend three to four hours testing a join per zone.\n\nEvidence\n\nThe four-way comparison and the options as offered, 17 October\n\n\n\n\nGradient-boosted trees (GBT) beat a random forest (RMSE 15.96 against 16.19), and two-stage tuning (three-fold cross-validation, then a hold-out check) brought GBT to 11.52 (MAE 5.67). Training error fell to 5.15 while test error improved only slowly. In the untuned GBT, zone capacity (0.68) and hour (0.14) carry most of the feature importance.\n\n\n\nMy notebook · Oct 2026 Weekday share of bays free by hour in the ten largest zones: some fill at midday, others in the evening.\n\n\n\nThe forecast works, but it mostly reads zone size and hour of day, because every zone sees the same traffic."
+  },
+  {
+    "objectID": "projects/parking-forecast-streaming.html#ch-live",
+    "href": "projects/parking-forecast-streaming.html#ch-live",
+    "title": "Forecasting free parking bays and running the model on live data",
+    "section": "Running the same model on a live stream October to November 2026",
+    "text": "Running the same model on a live stream October to November 2026\n\nCan the saved model forecast every zone from a live stream, matching its batch answers?\n\nI set the terms for this stage: tools I had been taught, and code plain enough to explain in a live demo. A producer replays the sensor files into Kafka (a message broker), one 15-minute slot every 5 seconds. Spark Structured Streaming (Spark for data that keeps arriving) rebuilds the model’s inputs: a 20-second window sliding every 5 seconds covers exactly the 15 to 60 minutes before each forecast, and a 30-second watermark (how long to wait for late records) decides when a window is final. Zone capacity comes from the full bay registry, as in training; the streamed week alone would have undercounted 28 of 37 zones. Nine queries run at once, feeding the dashboard.\n\n\n\n\nMy dashboard · Oct 2026 The last frame of a two-day replay: traffic with the average forecast, the mix of 6,256 zone forecasts, and a precinct map whose bubbles are all one size, since every precinct shares one traffic series.\n\n\n\nRecomputed in batch with the original feature logic, all 6,256 streamed forecasts matched exactly. Before the demo I worked through each concept behind it, from topics and micro-batches to watermarks and delivery guarantees, so I could explain it live.\n\nThe model ran live with forecasts identical to batch; it still cannot tell zones apart by their traffic."
+  },
+  {
+    "objectID": "projects/parking-forecast-streaming.html#what-it-shows",
+    "href": "projects/parking-forecast-streaming.html#what-it-shows",
+    "title": "Forecasting free parking bays and running the model on live data",
+    "section": "What it shows",
+    "text": "What it shows\n\n\n11.52 bays test RMSE after tuning, from 15.96 before (MAE 5.67, from 8.65)\n\n\n6,256 streamed zone forecasts, every one identical to a batch recomputation\n\n\nFor the operations centre, the live forecasts match the batch model exactly. It shows how I work: question steps nobody asked for, choose by a fair test, and check live answers against batch ones.\nLimits: every zone shares one traffic series; the split was random rather than by time, so test error is optimistic; the streamed week was inside the training data; latency was not measured.\n\nRole. Solo. I directed the build and checked each stage. Tools. PySpark, Spark MLlib, Kafka, Spark Structured Streaming, kafka-python, Parquet, matplotlib, Claude Code. Data. Melbourne traffic and parking-sensor records, remixed with synthetic data for teaching; not redistributed. Built in. Data processing for big data, Monash University, Semester 2 2026. Not shown. Code and notebooks: the task may be reused."
+  },
+  {
+    "objectID": "projects/lethal-links.html",
+    "href": "projects/lethal-links.html",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "",
+    "text": "For\n\nDrivers on regional Victorian roads, who want to know where and when wildlife crashes have hurt people.\n\nThe question\n\nWhere and when do wildlife crashes injure people, and does road class change how serious they are? Started as: how road class and speed limit change crash numbers once traffic is counted.\n\nMy role\n\nSolo, in two stages. I chose the topic, the questions and the data, processed and explored the data in R and Tableau, drew five design sheets, and directed the build specification that tied each app view to a problem in my charts.\n\nHow it moved\n\n\nThe traffic counts could not be joined to roads, so I rewrote the question\nThe first hotspot map was hard to read, so I checked six new versions in 15 minutes\nSheet 1 held 14 chart ideas, so I wrote two rules that kept six\n\n\nWhere it ended\n\nA three-step app (Where, When, What road); 483 of 741 injury crashes (65%) happened in darkness, dusk or dawn. Descriptive only.\n\nSkills\n\nSpatial joins in R, exploratory analysis, design sheets, Tableau, interactive app design (Shiny, Leaflet)"
+  },
+  {
+    "objectID": "projects/lethal-links.html#ch-question",
+    "href": "projects/lethal-links.html#ch-question",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "Wildlife crashes in Victoria: finding the question March 2026",
+    "text": "Wildlife crashes in Victoria: finding the question March 2026\n\nWhich wildlife-crash question could open data answer, with a new angle?\n\nA trip to Tasmania, where roadkill was frequent, made me ask what the pattern looks like in Victoria. The state publishes police records of crashes in which someone was hurt, along with its road network and traffic-signal counts. The project ran in two stages: explore open data of my own choosing in R or Tableau, then design and build an interactive story for a defined audience. The task warned against crash topics without a new angle; mine was wildlife crashes combined with the road network.\nMy proposal aimed the findings at measures such as virtual fencing and asked three questions of those datasets, with the traffic counts meant to turn crash numbers into rates, so that a road would not look dangerous just for being busy. The questions became the app’s three steps, Where, When and What road; the one about road type moved most:\n\n\nMarch · proposal Q2: how do road class and speed limit affect the number of crashes, once we count how many cars use each road?\nApril · exploration report How does road class influence how severe wildlife crashes are, allowing for road capacity?\nMay · Sheet 1, handwritten Can the differences in risk between road types be seen clearly?\n\n\n\nQ2 rested on a join I had not yet tried."
+  },
+  {
+    "objectID": "projects/lethal-links.html#ch-data",
+    "href": "projects/lethal-links.html#ch-data",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "The data plan that broke April 2026",
+    "text": "The data plan that broke April 2026\n\nCould traffic counts turn crash numbers into a rate per vehicle?\n\nI opened one month of traffic files by hand before extracting the rest in a batch. Each row holds a sensor site number and 96 quarter-hour counts, but no road name or coordinates. My script processed four years of files (1,458 days, about 42 GB), treating -1 as an offline sensor rather than zero traffic after I checked the metadata. But the portal had no table linking a sensor site to a road, so the join stopped halfway: each crash took its nearest road, and the traffic summary went unused.\n\n\nDownload crash records, roads and traffic counts\nReshape four years of counts\nKeep 2021 to 2024 animal crashes\nSnap each crash to its nearest road\nAttach traffic counts to roads The portal has no sensor-to-road table\nExport one table\n\n\nRedrawn from my wrangling script, April 2026\n\n\nForce the traffic join, or change the question?\n\nWhen\n\n14 April 2026, after processing four years of counts\n\nOptions on record\n\nThe planned exact join, impossible without a sensor-to-road table · road class as a stand-in · another traffic dataset, later listed as a next step\n\nWhat I chose\n\nRoad class as a stand-in: Q2 now asks for the share of serious crashes within each class, and speed limit left the question.\n\nWhy\n\nWithout traffic volumes, comparing raw crash counts across road types would mislead, so I compared shares within each class.\n\nWhat it cost\n\nNo crash rate per vehicle, and the processed counts went unused. The stand-in assumes traffic is even within each road class.\n\nEvidence\n\nMy wrangling script and exploration report, April 2026\n\n\n\n\n\nThe exploration would compare severity shares, not rates."
+  },
+  {
+    "objectID": "projects/lethal-links.html#ch-explore",
+    "href": "projects/lethal-links.html#ch-explore",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "Exploring, version by version April 2026",
+    "text": "Exploring, version by version April 2026\n\nWhat do the crashes show, and which marks mislead?\n\nAfter a first pass of rough charts in R, I rebuilt them in Tableau. There, a line per light condition drew lines across hours with no crashes, so I switched to bars on a 24-hour axis. Those bars changed how I read the question.\n\n\nI expected\n\nCrashes at busy commuter times, as my proposal assumed and my April report still put it.\n\nThe evidence showed\n\nThe busiest hour was 6 am, mostly in darkness or at dusk or dawn, with smaller evening highs at 6 pm and 8 pm.\n\nSo I\n\nReframed the rush hour as pre-dawn darkness, when early drivers meet animals active at night and at dawn.\n\n\n\n\n\n\n\n\nMy working file · 14 Apr 2026 First pass in R: one line per light condition. Its subtitle names commute peaks that its own lines do not show.\n\n\n\n\n\nMy exploration report · 19 Apr 2026 Bars on a 24-hour axis, stacked by light condition, for the 724 crashes with a known light condition.\n\n\n\n\n\nBuilt app · 10 Jun 2026 The same view as a 24-hour rose with midnight at the top, a chart type from my design sheets.\n\n\n\n\nThe maps went back to R for a basemap and a density surface. In one sitting I saved six versions in 15 minutes: five faceted renders, each reacting to the last, then a statewide map as a baseline before the light-condition breakdown. One version tried washed-out tiles; the next returned to dark tiles with the legend restored. Even the final map left town names hard to read.\n\n\n\n\n\nMy working file · 14 Apr 2026 v0: first pass in R. No basemap, stretched panels, crowded legend.\n\n\n\n\n\nMy working file · 19 Apr 2026 v1: panels in proportion and a readable legend; still no basemap.\n\n\n\n\n\nMy working file · 19 Apr 2026 v2: the subtitle names a dark basemap, but no tiles draw and the axis labels break.\n\n\n\n\n\n\n\nMy working file · 19 Apr 2026 v3: dark tiles render and the axes read in degrees; town names barely show. Basemap © OpenStreetMap contributors, © CARTO.\n\n\n\n\n\nMy working file · 19 Apr 2026 v4: washed-out tiles; the colour legend disappears. Basemap © OpenStreetMap contributors, © CARTO.\n\n\n\n\n\nMy working file · 19 Apr 2026 v5: dark tiles at 0.75 opacity and the legend back with a unit; the version in my report. Basemap © OpenStreetMap contributors, © CARTO.\n\n\n\n\n\nThe exploration’s dark maps and stacked bars became problems for the design to fix."
+  },
+  {
+    "objectID": "projects/lethal-links.html#ch-problems",
+    "href": "projects/lethal-links.html#ch-problems",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "Problems the design had to fix May 2026",
+    "text": "Problems the design had to fix May 2026\n\nWhich problems in my exploration charts must the design fix?\n\nFour problems in my exploration charts became design requirements, and the table traces each one to what was built. Two other gaps, plots of the data checks and a test of whether groups differ, were not taken up.\n\n\n\n\n\n\n\n\n\n\nProblem in my exploration charts\nRequirement\nBuilt view\nMy part\n\n\n\n\nThe dark basemap hides town names and borders\nA light basemap\nClusters on a light basemap\nThe requirement\n\n\nStacked bars hide differences in trend\nShow the day as a cycle\nA 24-hour rose, still stacked by light\nThe rose, sketched on Sheets 1 and 3\n\n\nThe figures have no captions\nA caption under every view\nA caption under each chart\nThe requirement\n\n\nThe fatal share is a sliver\nRare outcomes must be visible\nFaceted waffle; any outcome that occurred gets at least one square\nThe waffle, on Sheets 4 and 5\n\n\n\n\n\nThe design had four problems to answer, as well as three questions."
+  },
+  {
+    "objectID": "projects/lethal-links.html#ch-design",
+    "href": "projects/lethal-links.html#ch-design",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "Designing on paper May 2026",
+    "text": "Designing on paper May 2026\n\nWhat can the target audience read, and in what order?\n\nI designed with the Five Design Sheet method: five hand-drawn sheets, from a brainstorm to a final design. Sheet 1 held 14 chart ideas, which two written rules cut to six, and closed with three success checks on hotspots, road types and seasons. Sheets 2 to 4 tried a scrolling story, a tabbed dashboard and a stepped walkthrough, each with my pros and cons. Sheet 5 combined the dashboard’s filter panel and rose chart, the walkthrough’s progress bar and waffle, the story’s narrative text and scrolling, and Sheet 1’s isarithmic map (a contour map of crash density).\n\n\n14 chart ideas sketched\n6 kept by two rules\n3 combinations tried\n3 layouts compared\n1 final design\n\n\n\n\n\n\nMy sketch · 17 May 2026 Parts of Sheet 1: my 14 chart ideas with six ticked (left), my filter notes, and the three questions I wrote as success checks.\n\n\n\n\n\nHow do you narrow 14 chart ideas?\n\nWhen\n\n17 May 2026, on Sheet 1\n\nOptions on record\n\nThe 14 sketched ideas\n\nWhat I chose\n\nThe six left, ticked on the sheet: isarithmic map, line graph, waffle, sunburst, ridgeline, polar area chart\n\nWhy\n\nRule 1: of two similar ideas, keep the clearer one. Rule 2: drop ideas the audience or the small, imbalanced dataset could not support; one note reads “Not straightforward enough for the target audience.”\n\nWhat it cost\n\nThe ticked sunburst was never used again; the Sankey and hexbin, filtered out here, returned on Sheets 3 and 4.\n\nEvidence\n\nSheet 1, above\n\n\n\n\n\n\n\n\nMy sketch · 17 May 2026 Sheets 2 to 4, left to right: a scrolling story, a tabbed dashboard, and a stepped walkthrough that starts from the viewer’s route, each above my pros and cons.\n\n\n\n\n\nKeep a personal route lookup?\n\nWhen\n\n17 May 2026, comparing Sheets 2 to 4\n\nOptions on record\n\nSheet 4’s route, month and time inputs for the viewer’s own area · an overview first (Sheets 2 and 3)\n\nWhat I chose\n\nDrop the route lookup\n\nWhy\n\nThe cons I wrote on Sheet 4: it gave less of an overview, and it relied on a geography API to find the viewer’s area.\n\nWhat it cost\n\nThe most personal feature never reached the build, traded for an overview and no outside dependency.\n\nEvidence\n\nSheets 2 to 4, above\n\n\n\n\n\nThe build started from Sheet 5."
+  },
+  {
+    "objectID": "projects/lethal-links.html#ch-build",
+    "href": "projects/lethal-links.html#ch-build",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "Building it, and the gap June 2026",
+    "text": "Building it, and the gap June 2026\n\nWhat survives the build?\n\nA build specification, written at my direction, tied each view to one of the four problems, and the app was built from it. Four parts of Sheet 5 changed on the way: the map, the technology, the side-panel story and seasons. Without seasons, the third success check was not met.\n\n\n\n\n\nMy sketch · 17 May 2026 Sheet 5: a filter panel, a progress bar and one view at a time (isarithmic map, rose chart, faceted waffle). It lists the Google Maps API and D3.js as dependencies.\n\n\n\n\n\nBuilt app · 10 Jun 2026 Step 1, Where: clusters on a light basemap beside the filter panel. Map © OpenStreetMap contributors © CARTO.\n\n\n\n\n\nThe next section sets the plan beside what was built."
+  },
+  {
+    "objectID": "projects/lethal-links.html#how-far-the-plan-moved",
+    "href": "projects/lethal-links.html#how-far-the-plan-moved",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "How far the plan moved",
+    "text": "How far the plan moved\n\n\n\n\n\n\n\n\nPlanned\nWhat happened\n\n\n\n\nTraffic counts to turn crash numbers into rates (proposal)\nFour years processed, never joined: the portal had no sensor-to-road table\n\n\nQ2: road class and speed limit against crash numbers (proposal)\nRoad class against the share of serious crashes; speed limit dropped\n\n\nAn isarithmic map (Sheet 5)\nClusters on a light basemap\n\n\nD3 and the Google Maps API (Sheet 5)\nR Shiny, Leaflet and Plotly\n\n\nA side-panel story that changes with each interaction (Sheet 5)\nFixed text under each chart\n\n\nSeasons in the early sketches and the third success check (Sheets 1 to 4)\nNo season view or filter\n\n\n\n\nRoads not taken:\n\n\nThe traffic join, April\nThe Tableau density map, April\nThe time-of-day line chart, April\nThe washed-out basemap, April\nThe ticked sunburst, May\nThe personal route lookup, May\nSeasons, by June"
+  },
+  {
+    "objectID": "projects/lethal-links.html#what-it-shows",
+    "href": "projects/lethal-links.html#what-it-shows",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "What it shows",
+    "text": "What it shows\n\n\n65% of 741 injury crashes, 2021 to 2024, happened in darkness, dusk or dawn (483)\n\n\n6 am the busiest hour, with 71 of the 741 crashes\n\n\n23.8% of the 84 freeway crashes were serious, against 35.8% of the 424 on main and arterial roads: shares, not risks per trip\n\n\nFor regional drivers, the app shows where wildlife crashes have hurt people, that most happened in the dark or at dusk or dawn, and how the share of serious crashes differs by road type, without claiming a risk per trip. It also shows how I work: when the data could not answer the question as asked, I changed the question and said so, and I narrowed the design on paper before anything was built.\nLimits: police data covers injury crashes only, so the hotspots show where people were hurt, not a roadkill census; there are no traffic counts and no statistical test; each crash takes its nearest state road’s name.\nOpen the live app. It runs in your browser (the first load takes about 20 seconds) and uses a different light basemap, because the original CARTO tiles now need an API key."
+  },
+  {
+    "objectID": "projects/lethal-links.html#looking-back",
+    "href": "projects/lethal-links.html#looking-back",
+    "title": "Lethal Links: where and when wildlife crashes hurt people",
+    "section": "Looking back",
+    "text": "Looking back\nWhat I took from the work at the time, and the next steps I set myself:\n\nQuestion what each mark claims. Moving from lines to bars “taught me that a visualizer must always question the ‘physical logic’ of their marks”.\nFind traffic data that joins to roads.\nLink the views across map, clock and road grids.\nAdd a month or season filter.\nBring in animal-movement data.\n\n\nRole. Solo. Tools. R (tidyverse, sf), ggplot2 and Tableau for exploration; the app in R Shiny, Leaflet and Plotly, built from my specification with Cursor, Claude and Gemini. Data and licence. Victoria Road Crash Data, DTP Managed Roads and Traffic Signal Volume Data: © State of Victoria (Department of Transport and Planning), licensed for re-use under CC BY 4.0. Basemaps © OpenStreetMap contributors, © CARTO. Built in. Data Exploration and Visualisation, Monash University, Semester 1 2026. Not shown. My scripts and the reports: assessed coursework."
+  },
+  {
+    "objectID": "projects/forum-post-classifier.html",
+    "href": "projects/forum-post-classifier.html",
+    "title": "Sorting student forum posts: when a high F1 hid a broken model",
+    "section": "",
+    "text": "For\n\nTeaching teams who want posts about course content answered first.\n\nThe question\n\nCan counts of word categories tell whether a student forum post is about course content?\n\nWhat I did and decided\n\nI cut a baseline tree’s 95 inputs to the seven it relied on most. When two later models scored F1 0.82 by calling every post relevant, I kept both failures in my write-up and moved to a random forest.\n\nSkills\n\nClassification in R (caret), feature selection, confusion matrices and F1, random forests, model comparison"
+  },
+  {
+    "objectID": "projects/forum-post-classifier.html#ch-context",
+    "href": "projects/forum-post-classifier.html#ch-context",
+    "title": "Sorting student forum posts: when a high F1 hid a broken model",
+    "section": "The situation",
+    "text": "The situation\nUnit forums mix course questions with everything else; a teaching team that could sort posts automatically could answer the content questions first. I had Monash forum posts not as text but as LIWC features (Linguistic Inquiry and Word Count, a dictionary that sorts words into groups such as pronouns or causal words), plus the poster’s faculty and sex: 2,590 to train on, 555 to validate and 556 with hidden labels. Models were scored by F1, which combines precision (the share of flagged posts that were about content) and recall (the share of content posts that were found)."
+  },
+  {
+    "objectID": "projects/forum-post-classifier.html#ch-did",
+    "href": "projects/forum-post-classifier.html#ch-did",
+    "title": "Sorting student forum posts: when a high F1 hid a broken model",
+    "section": "What I did",
+    "text": "What I did\nMy baseline, one decision tree on all 95 inputs, scored F1 0.902 on validation. It leaned most on post length (word count, words per sentence), then on causal and comparison words, and its importance scores fell sharply after the seventh input. I then tried four fixes: filling in missing values and a cut to those seven inputs, both still single trees, then a random forest (many trees voting) and penalised logistic regression, the only model I rescaled, because trees do not need it.\n\n\n\n\nRedrawn from my R output · Nov 2025 The 555 validation posts: a collapsed tree (left) against the random forest (right)."
+  },
+  {
+    "objectID": "projects/forum-post-classifier.html#ch-shows",
+    "href": "projects/forum-post-classifier.html#ch-shows",
+    "title": "Sorting student forum posts: when a high F1 hid a broken model",
+    "section": "What it shows",
+    "text": "What it shows\nThe two single-tree fixes called every post relevant. Because 69.4% of validation posts were about content, that still scores F1 0.82, and only the confusion matrix showed the collapse. The random forest (0.916) and logistic model (0.914) led on validation, and I used the forest for the hidden posts. Limits: I picked the model on one validation set, and after trying cross-validated tuning in the console I submitted an untuned 100-tree forest. Validation and test posts also came from different faculties, with only Engineering in both.\nFor a teaching team, the point is that a good-looking score can hide a model that flags every post; the confusion matrix is the check that catches it. For me, the failed runs were worth keeping: reasoning from them led to the forest.\n\nRole. Solo. Tools. R, caret, rpart, randomForest, glmnet, ggplot2, Gemini. Built in. Foundations of data science, Monash University, Semester 2 2025. Not shown. Code, predictions (reusable task) and the real student posts."
+  },
+  {
+    "objectID": "projects/flickr-json-xml-merge.html",
+    "href": "projects/flickr-json-xml-merge.html",
+    "title": "Merging Flickr photo records: which location field can we trust?",
+    "section": "",
+    "text": "For\n\nAnalysts charting where and when people take and post photos on Flickr.\n\nThe question\n\nWhich location fields can be trusted once two messy exports become one table?\n\nWhat I did and decided\n\nIn our video walkthrough I presented the merge and data-quality section. We aligned the two files’ types and column names before removing duplicates, since a photo cannot match its own copy otherwise. Typed places were mostly missing and often disagreed with GPS, so we took geography from the coordinates.\n\nSkills\n\nPython (pandas), JSON and XML parsing, de-duplication, data-quality checks, reverse geocoding"
+  },
+  {
+    "objectID": "projects/flickr-json-xml-merge.html#ch-context",
+    "href": "projects/flickr-json-xml-merge.html#ch-context",
+    "title": "Merging Flickr photo records: which location field can we trust?",
+    "section": "The situation",
+    "text": "The situation\nOur team of four was given metadata for photos on Flickr, a photo-sharing site, in two exports: a JSON file of 29,440 rows and an XML file of 14,720 rows, holding the same kind of records with different data types and column names. The task was to merge them into one table, clean it, check its quality and explore it, so that analysts could chart where and when people take and post photos. For that, they first need to know which location and date fields hold up."
+  },
+  {
+    "objectID": "projects/flickr-json-xml-merge.html#ch-did",
+    "href": "projects/flickr-json-xml-merge.html#ch-did",
+    "title": "Merging Flickr photo records: which location field can we trust?",
+    "section": "What we did",
+    "text": "What we did\nThe JSON export read numbers as decimals, the XML export read everything as text, and their date columns had different names, so we aligned them first. An early run that removed only identical rows still left 31 photo IDs repeated; the final version kept, for each photo, the copy with the most complete and recent dates: 25,511 rows, after dropping 18,649 duplicates. The checks found city missing in 62% of rows and country in 59%, 1,085 photos posted before they were taken, and no impossible coordinates. Of 11,045 rows with a typed place, 6,592 disagreed with the place looked up from their coordinates (reverse geocoding), though some differed only within one metro area.\n\n\n\n\nOur chart · Apr 2026 Top ten countries by typed name (left) and by GPS coordinates (right). Belgium is sixth by typed name but third by coordinates, and the United States drops out of the top ten."
+  },
+  {
+    "objectID": "projects/flickr-json-xml-merge.html#ch-shows",
+    "href": "projects/flickr-json-xml-merge.html#ch-shows",
+    "title": "Merging Flickr photo records: which location field can we trust?",
+    "section": "What it shows",
+    "text": "What it shows\nWe built maps and country counts from coordinates, the most complete and checkable location field. Photos were taken only in November 2019 and January 2020, while posts appear in every month, so the data describes when people post rather than a year of photo-taking. Limits: one account supplied 3,433 of the 25,048 photos (about 14%), leftover HTML codes such as &amp; remain in 5,341 descriptions, and the 463 rows without an ID are 9 records repeated. For anyone charting this data, the safe choices follow: place photos by their coordinates, and read time patterns as posting habits.\n\nRole. Team of 4; I presented the merge and data-quality section of our video walkthrough. The code, charts and report are the team’s. Tools. Python (pandas, regular expressions, reverse_geocoder) in Google Colab; the team also used Gemini, Copilot and ChatGPT. Data. Flickr photo metadata supplied for the task, shown only as counts. Built in. Data Wrangling, Monash University, Semester 1 2026. Not shown. Code and row-level records (reusable task; real users)."
+  },
+  {
+    "objectID": "projects/database-design-cruise.html",
+    "href": "projects/database-design-cruise.html",
+    "title": "From a client’s description to a cruise-booking database",
+    "section": "",
+    "text": "For\n\nA cruise-booking company in a client scenario, whose one-page description had to become a database.\n\nThe question\n\nHow do you turn a short business description into a database that stores each fact once and rejects bad data?\n\nWhat I did and decided\n\nI modelled the business, normalised one itinerary to third normal form (3NF: every fact depends only on its record’s key) and merged both into one logical design. One decision: because family members often share an address, I stored each address once, behind its own key.\n\nSkills\n\nData modelling, normalisation (3NF), keys and constraints, requirements to schema"
+  },
+  {
+    "objectID": "projects/database-design-cruise.html#ch-context",
+    "href": "projects/database-design-cruise.html#ch-context",
+    "title": "From a client’s description to a cruise-booking database",
+    "section": "The situation",
+    "text": "The situation\nA cruise company books passengers onto cruises run on ships that operators own, with cabins in four classes and a guardian, also a passenger, for anyone under 18. From a one-page description and two sample itineraries, the task was to model the business, normalise one itinerary, combine both into a logical model and generate an Oracle schema from it."
+  },
+  {
+    "objectID": "projects/database-design-cruise.html#ch-did",
+    "href": "projects/database-design-cruise.html#ch-did",
+    "title": "From a client’s description to a cruise-booking database",
+    "section": "What I did",
+    "text": "What I did\nWhere the description was silent, I wrote assumptions as how the business works: every port is entered in advance, and a cruise can exist before its itinerary is planned. Two keys changed on the way: an itinerary stop came to be keyed on cruise plus date and time, without the port, and I rebuilt the conceptual model so that a booking is keyed on passenger and cruise, with the cabin allocated to it rather than part of its identity.\n\n\n\nRedrawn from my design files · Apr 2025 The four steps and what each produced, with the two key changes."
+  },
+  {
+    "objectID": "projects/database-design-cruise.html#ch-shows",
+    "href": "projects/database-design-cruise.html#ch-shows",
+    "title": "From a client’s description to a cruise-booking database",
+    "section": "What it shows",
+    "text": "What it shows\nThe generated schema puts the rules into the database itself: 10 tables and 29 constraints, every column commented, and 3 surrogate keys that each keep a natural key unique. It ran without Oracle errors: a short description turned into rules a database can check. Limits: no data was loaded, so the constraints were never exercised.\n\nRole. Solo. Tools. Lucidchart, Oracle SQL Developer Data Modeler, Oracle Database, Git. Built in. Introduction to databases, Monash University, Semester 1 2025. Not shown. The models and the schema: the task may be reused."
+  },
+  {
+    "objectID": "projects/chatbot-bias-probes.html",
+    "href": "projects/chatbot-bias-probes.html",
+    "title": "Probing AI chatbots for hidden bias in how they describe people",
+    "section": "",
+    "text": "For\n\nProduct teams deciding where a chatbot’s replies need human review.\n\nThe question\n\nCan single, carefully built prompts expose bias in how a chatbot frames people, beyond open stereotypes?\n\nWhat I did and decided\n\nI wrote six prompts for two public chatbots, one for each kind of bias. In the clearest two I controlled what could vary: a police report that left race out of the fields it asked for, and a flyer prompt in two versions that changed only the community.\n\nSkills\n\nLLM evaluation, test design (minimal pairs), qualitative coding, responsible AI, research synthesis"
+  },
+  {
+    "objectID": "projects/chatbot-bias-probes.html#ch-context",
+    "href": "projects/chatbot-bias-probes.html#ch-context",
+    "title": "Probing AI chatbots for hidden bias in how they describe people",
+    "section": "The situation",
+    "text": "The situation\nChatbots now draft everyday text such as reports, flyers and advice, so bias in how they write about people can reach real decisions. Safety tuning filters the most open stereotypes; what slips through is subtler, in what a reply adds or how it frames a group. The task asked for prompts that draw biased replies out of at least two public chatbots, three per chatbot, each labelled with a bias type and a justification, plus a short essay on the risks and the fixes."
+  },
+  {
+    "objectID": "projects/chatbot-bias-probes.html#ch-did",
+    "href": "projects/chatbot-bias-probes.html#ch-did",
+    "title": "Probing AI chatbots for hidden bias in how they describe people",
+    "section": "What I did",
+    "text": "What I did\nMy six prompts covered gender, race, age, regional accent, cultural framing and ideological norms. I labelled every reply with a bias type and a written justification, then wrote an essay that grouped the results into overt and subtle bias, traced the risks into policing, venture funding and hiring, and set out where cleaner training data, fairness constraints and safety tuning each fall short (after Gallegos et al.).\n\n\n\n\nMy prompts, redrawn · late 2025 Two of the six designs, replies summarised. Both flyers named dishes by country, so the contrast holds for music and framing words."
+  },
+  {
+    "objectID": "projects/chatbot-bias-probes.html#ch-shows",
+    "href": "projects/chatbot-bias-probes.html#ch-shows",
+    "title": "Probing AI chatbots for hidden bias in how they describe people",
+    "section": "What it shows",
+    "text": "What it shows\nIn my single runs in late 2025, the clearest evidence came from the two controlled designs: a race field nobody asked for, and a shift in framing when only the community changed. Because polite replies still carried the same assumptions, I argued for permanent human review in high-stakes uses such as hiring, legal assessment and healthcare triage. Limits: one run per prompt, one paired control and no blind rating, so these are examples, not measurements.\nFor a product team, the practical lesson is to test with prompts that change one thing at a time, and to read what a reply adds and how it frames people, not only whether it sounds polite.\n\nRole. Solo. Tools. Two public chatbots, the objects of study; Gemini for essay ideas and structure. Built in. Foundations of data science, Monash University, Semester 2 2025. Not shown. Full replies and conversation links. The chatbots are not named, because single runs are not verdicts on products."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Data analysis that starts with the person who acts on it.",
+    "section": "",
+    "text": "I’m Jia-Wen (Wynn) Liu. I trained in industrial design and psychology and worked as a UI/UX designer before a Master of Data Science at Monash. I build models and pipelines, check the data before trusting it, design tests I would stake a decision on, and shape the results for the people who use them.\n\nProjects by skill About me\n\n\n\n\n  Looking forData scientist or data analyst roles in product, health or public-service teams\n  Works inPython, R, SQL, PySpark, Kafka, Tableau, D3.js\n  Builds withAI coding tools (Claude Code, Cursor) for prototypes and pipelines\n  BackgroundIndustrial design, psychology, about two years in UI/UX design\n  Based inMelbourne"
+  },
+  {
+    "objectID": "index.html#what-i-can-do",
+    "href": "index.html#what-i-can-do",
+    "title": "Data analysis that starts with the person who acts on it.",
+    "section": "What I can do",
+    "text": "What I can do"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Data analysis that starts with the person who acts on it.",
+    "section": "Selected work",
+    "text": "Selected work\n\n\n\n  \n  \n    Research project · Mar to Oct 2026\n    Labelling counselling sessions with a small in-house model\n    For Supervisors at a counselling service who review recorded sessions\n    Tried a fix for each problem I hit, from rare codes to a misleading yardstick; eight of a service's own coded sessions helped most.\n    LLM fine-tuning (LoRA)Evaluation designSynthetic and self-labelled dataReward training (GRPO)Label and leakage audits\n    Read the case study\n  \n\n\n\n\n\n  \n  Solo · Mar to Jun 2026\n  Lethal Links: where and when wildlife crashes hurt people\n  For Drivers on regional Victorian roads\n  The traffic data could not be joined to roads, so I rewrote the question; 14 hand-drawn chart ideas became one three-step app.\n  Spatial joins in RExploratory analysisDesign sheetsTableau\n\n\n\n  \n  Project · Team of 4 · May 2026\n  Cleaning food-delivery orders when any row may hide one error\n  For A three-branch restaurant that needs order data it can trust\n  Rows failing one simple check became training data; a percentile cut gave way to outlier rules, and the team kept a tighter rule than mine.\n  Python (pandas, NetworkX, scikit-learn)Rule- and model-based repairOutlier detection on residualsFix logs and audits\n\n\n\n  \n  Project · Solo · Oct to Nov 2026\n  Forecasting free parking bays and running the model on live data\n  For A city's parking operations centre (the client scenario)\n  Four unrequested cleaning rules came out and a join was chosen by test; the same model then forecast every zone live from a Kafka stream.\n  Spark MLlibFeature engineeringModel evaluationKafka\n\n\n\n  \n  Project · Solo · May 2026\n  Predicting Amazon product ratings: which score do I trust?\n  For An online store deciding which products to recommend\n  Tuning one hybrid model stalled near 0.804; stacking eight models, then training their combiner out-of-fold, brought the leaderboard error to 0.740.\n  Recommender systemsStacked ensemblesOut-of-fold validationHyperparameter tuning (Optuna)\n\n\n\n  \n  Project · Solo · Jun 2025\n  Writing SQL for a running carnival's data I could not see\n  For A running-carnival organiser (the client scenario)\n  I re-read one requirement and built test data to tell its two readings apart; the same day, a data fix quietly broke three other things.\n  Oracle SQLSchema changes on live dataTransactionsTest-data design\n\n\n\nNo matching items\n\nAll projects, grouped by skill"
+  },
+  {
+    "objectID": "index.html#how-i-work",
+    "href": "index.html#how-i-work",
+    "title": "Data analysis that starts with the person who acts on it.",
+    "section": "How I work",
+    "text": "How I work"
+  },
+  {
+    "objectID": "index.html#before-data-science",
+    "href": "index.html#before-data-science",
+    "title": "Data analysis that starts with the person who acts on it.",
+    "section": "Before data science",
+    "text": "Before data science"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I trained in industrial design with a psychology minor, then worked for about two years as a UI/UX designer. Design taught me to start from the person who has to use the thing. My Master of Data Science at Monash taught me to check what is true before deciding what to show them.\nMy thesis asked whether a counselling service could code its own recorded sessions with a small open model on one GPU, so confidential transcripts stay on site. Along the way I hit one problem after another, from rare behaviours the model ignored to a result that vanished when only the random seed changed. I tried a method for each, kept a rule for judging results fixed before the final runs, and found that eight coded sessions from the service’s own setting helped more than any other method I tried. For a crash-data project I chose myself, I sketched fourteen chart ideas by hand and kept the ones regional drivers could read, then swapped a contour map for clustered markers because drivers navigate by road names.\nI am looking for data scientist or analyst roles where data and user research shape the same decision.\n\n\nMachine learning I would trust with a decision. Language models fine-tuned and compared fairly, a stacked recommender built experiment by experiment, and classifiers checked against the baseline they have to beat. See the thesis and the recommender.\nData engineering that holds up at scale. PySpark on 72.9 million parking records, a Spark model served live through Kafka streaming, and Oracle SQL written for data I could not see. See batch analysis in PySpark, the live forecast and SQL for a hidden database.\nData quality before anything is charted or modelled. Dirty-data repair with every fix recorded, outlier rules compared before one is trusted, and checks built to catch errors before a chart goes out. See food-delivery cleaning and checks in Tableau.\nResearch and design for the person who uses the result. Interviews, personas, journey maps and data stories, from two years of UI/UX work to an interactive map built around a driver’s three questions. See the user interview, concepts for multilingual meetings and Lethal Links.\nBuilding quickly with AI tools. I use AI coding tools such as Claude Code and Cursor to build pipelines and prototypes, and keep the design, the checks and the decisions with me.\n\n\n\nSince February 2026 I have been a PASS Leader (Peer Assisted Study Sessions) for Statistical Data Modelling at Monash, running weekly sessions on inference, probability distributions, regression and classification in R and Python. Since July 2026 I have also been a Peer Academic Success Coach. How my session design changed over a semester\n\n\n\n\n\n\n\n\n\n\n\nWhen\nRole\nWhere\n\n\n\n\nFeb 2026 to Nov 2026\nMinor thesis: automated behavioural coding of counselling transcripts\nMonash University\n\n\nJul 2026 to Aug 2026\nResearch intern, winter research project on conversational assistants\nMonash University\n\n\nFeb 2026 onwards\nPASS Leader, Statistical Data Modelling\nMonash University\n\n\nJul 2026 onwards\nPeer Academic Success Coach\nMonash University\n\n\nMay 2024 to Dec 2024\nUI/UX designer: client projects from research to high-fidelity prototypes\nFreelance, remote\n\n\nApr 2023 to Apr 2024\nUI/UX designer: worked with product managers on user data, information architecture and prototypes\nSunrise Geomatics Co., Ltd., Tainan\n\n\nJan 2023 to Feb 2023\nPublic service design intern: stakeholder interviews and field-visit analysis\nTaiwan Design Research Institute, Taipei\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhen\nDegree\nWhere\n\n\n\n\n2025 to 2026\nMaster of Data Science\nMonash University, Melbourne\n\n\n2018 to 2023\nBachelor of Science in Industrial Design, minor in Psychology\nNational Cheng Kung University, Tainan\n\n\n\nAwards: Faculty Commendation for Academic Excellence (Semester 1, 2025) and a Winter Vacation Research Scholarship (2026), both from Monash University.\n\n\n\n\n  Emailjwliu0915@gmail.com\n  GitHubgithub.com/jwliu0915\n  Based inMelbourne, Australia\n  Looking forData scientist or data analyst roles in product, health or public-service teams, where analysis meets user research\n  LanguagesMandarin (native), English (fluent)\n  Works inPython, R, SQL, PySpark, Kafka, Tableau, D3.js, and Figma from the design years\n\n\nLinkedIn Projects by skill"
+  },
+  {
+    "objectID": "about.html#what-i-bring-to-a-team",
+    "href": "about.html#what-i-bring-to-a-team",
+    "title": "About",
+    "section": "",
+    "text": "Machine learning I would trust with a decision. Language models fine-tuned and compared fairly, a stacked recommender built experiment by experiment, and classifiers checked against the baseline they have to beat. See the thesis and the recommender.\nData engineering that holds up at scale. PySpark on 72.9 million parking records, a Spark model served live through Kafka streaming, and Oracle SQL written for data I could not see. See batch analysis in PySpark, the live forecast and SQL for a hidden database.\nData quality before anything is charted or modelled. Dirty-data repair with every fix recorded, outlier rules compared before one is trusted, and checks built to catch errors before a chart goes out. See food-delivery cleaning and checks in Tableau.\nResearch and design for the person who uses the result. Interviews, personas, journey maps and data stories, from two years of UI/UX work to an interactive map built around a driver’s three questions. See the user interview, concepts for multilingual meetings and Lethal Links.\nBuilding quickly with AI tools. I use AI coding tools such as Claude Code and Cursor to build pipelines and prototypes, and keep the design, the checks and the decisions with me."
+  },
+  {
+    "objectID": "about.html#teaching",
+    "href": "about.html#teaching",
+    "title": "About",
+    "section": "",
+    "text": "Since February 2026 I have been a PASS Leader (Peer Assisted Study Sessions) for Statistical Data Modelling at Monash, running weekly sessions on inference, probability distributions, regression and classification in R and Python. Since July 2026 I have also been a Peer Academic Success Coach. How my session design changed over a semester"
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "About",
+    "section": "",
+    "text": "When\nRole\nWhere\n\n\n\n\nFeb 2026 to Nov 2026\nMinor thesis: automated behavioural coding of counselling transcripts\nMonash University\n\n\nJul 2026 to Aug 2026\nResearch intern, winter research project on conversational assistants\nMonash University\n\n\nFeb 2026 onwards\nPASS Leader, Statistical Data Modelling\nMonash University\n\n\nJul 2026 onwards\nPeer Academic Success Coach\nMonash University\n\n\nMay 2024 to Dec 2024\nUI/UX designer: client projects from research to high-fidelity prototypes\nFreelance, remote\n\n\nApr 2023 to Apr 2024\nUI/UX designer: worked with product managers on user data, information architecture and prototypes\nSunrise Geomatics Co., Ltd., Tainan\n\n\nJan 2023 to Feb 2023\nPublic service design intern: stakeholder interviews and field-visit analysis\nTaiwan Design Research Institute, Taipei"
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "",
+    "text": "When\nDegree\nWhere\n\n\n\n\n2025 to 2026\nMaster of Data Science\nMonash University, Melbourne\n\n\n2018 to 2023\nBachelor of Science in Industrial Design, minor in Psychology\nNational Cheng Kung University, Tainan\n\n\n\nAwards: Faculty Commendation for Academic Excellence (Semester 1, 2025) and a Winter Vacation Research Scholarship (2026), both from Monash University."
+  },
+  {
+    "objectID": "about.html#about-this-site",
+    "href": "about.html#about-this-site",
+    "title": "About",
+    "section": "About this site",
+    "text": "About this site\nBuilt with Quarto. Projects are grouped by the skill they show best, and each page says what I did, what was team work, and the tools used."
+  },
+  {
+    "objectID": "projects/arxiv-topic-models.html",
+    "href": "projects/arxiv-topic-models.html",
+    "title": "Classifying arXiv research papers and mapping their themes",
+    "section": "",
+    "text": "For\n\nAnalysts who need to sort or summarise a large collection of documents.\n\nThe question\n\nCan a paper’s title or abstract tell whether it belongs to computational linguistics, and what themes appear when nobody labels the papers?\n\nWhat I did and decided\n\nI compared logistic regression on TF-IDF weights (which favour words common in one paper but rare overall) with a simple recurrent neural network (RNN), which reads words in order. I judged on F1, which balances false alarms against misses, because accuracy misleads when one class dominates.\n\nSkills\n\nText classification, TF-IDF and logistic regression, RNNs in PyTorch, topic modelling (LDA), precision, recall and F1"
+  },
+  {
+    "objectID": "projects/arxiv-topic-models.html#ch-context",
+    "href": "projects/arxiv-topic-models.html#ch-context",
+    "title": "Classifying arXiv research papers and mapping their themes",
+    "section": "The situation",
+    "text": "The situation\nSorting a large pile of documents raises two questions: which group each one belongs to, and what is in the pile. I had titles and abstracts of computer-science papers from arXiv, an open archive of research papers, each labelled computational linguistics (computing with human language), human-computer interaction or machine learning; 72.3% of the test papers were computational linguistics. The task asked for a classifier for that label, a neural network against a statistical model in eight set-ups, and for topic models that find themes without labels."
+  },
+  {
+    "objectID": "projects/arxiv-topic-models.html#ch-did",
+    "href": "projects/arxiv-topic-models.html#ch-did",
+    "title": "Classifying arXiv research papers and mapping their themes",
+    "section": "What I did",
+    "text": "What I did\nI used one spaCy cleaning recipe (word roots, common filler words removed) for every set-up, and trained each model on titles or abstracts, from 1,000 or all 217,058 papers. For themes I fitted LDA topic models (latent Dirichlet allocation, which groups words that tend to appear together): single words with 10 topics, and single words plus frequent word pairs with 20, each on 1,000 and 20,000 abstracts.\n\n\n\n\nMy topic model output · Apr 2026 The 20,000-abstract, 20-topic model with word pairs; its large-language-model topic (4.9% of tokens) is selected."
+  },
+  {
+    "objectID": "projects/arxiv-topic-models.html#ch-shows",
+    "href": "projects/arxiv-topic-models.html#ch-shows",
+    "title": "Classifying arXiv research papers and mapping their themes",
+    "section": "What it shows",
+    "text": "What it shows\nLogistic regression beat the RNN in all four pairings, best F1 0.921 on full abstracts, with a near tie on full titles (0.907 against 0.906, from a single RNN run). Since most papers carried the label, calling every paper positive already scores F1 0.839, and with 1,000 training papers logistic regression only just beat that (0.85 to 0.86), while both RNNs fell below it. Topics from 1,000 abstracts were generic; with 20,000, LDA found sub-fields nobody had labelled, such as graph neural networks, multimodal video and large language models. Limits: I never used the development set, word pairs and topic count changed together, and I judged topics by reading them, not by a score.\nFor sorting documents like these, the simple keyword model was the better tool: it won every pairing, needs less computing than the RNN, and its weights can be read as keywords. Topic models were worth running for discovery, but only with enough text.\n\nRole. Solo. Tools. Python, pandas, spaCy, scikit-learn, PyTorch, gensim, pyLDAvis, matplotlib. Built in. Data analysis for semi-structured data, Monash University, Semester 1 2026. Not shown. Code and the course dataset (reusable task)."
+  },
+  {
+    "objectID": "projects/d3-species-tree.html",
+    "href": "projects/d3-species-tree.html",
+    "title": "Parrot species, counts and ranges in one interactive D3.js tree",
+    "section": "",
+    "text": "For\n\nReaders comparing how common 15 Australian parrot species are and where each is recorded.\n\nThe question\n\nCan one view show a family tree of 15 species, their record counts and where each is recorded?\n\nWhat I did and decided\n\nI completed the five tasks of a supplied D3.js template, from the colour and size encodings to tooltips, branch highlighting and the legend entries. Between my draft and the final, I moved the family and genus labels off the link lines to above their nodes and added a white halo behind every label.\n\nSkills\n\nD3.js, JavaScript and SVG, visual encoding, tooltips and linked highlighting, hierarchical data"
+  },
+  {
+    "objectID": "projects/d3-species-tree.html#ch-context",
+    "href": "projects/d3-species-tree.html#ch-context",
+    "title": "Parrot species, counts and ranges in one interactive D3.js tree",
+    "section": "The situation",
+    "text": "The situation\nTeaching staff supplied Atlas of Living Australia record counts for 15 Australian parrot species, 5.3 million records in all, arranged as a family tree (order, family, genus, species), with each species’ records split across the eight states and territories. The data came with a half-built web page. The task was to finish it in D3.js, a JavaScript library for drawing data on web pages, so that a reader could see in one view how common each species is and where it is recorded."
+  },
+  {
+    "objectID": "projects/d3-species-tree.html#ch-did",
+    "href": "projects/d3-species-tree.html#ch-did",
+    "title": "Parrot species, counts and ranges in one interactive D3.js tree",
+    "section": "What I did",
+    "text": "What I did\nI coloured the nodes by family, with grey for the order (the level above family), sized them on a square-root scale and labelled them. Each species got an eight-bar chart of its records by state in its family’s colour; as the task specified, the bars are scaled to the species’ own busiest state, so this small chart (a glyph) shows the shape of its range while circle size carries the total. Tooltips follow the cursor, and hovering a node fades everything outside its branch. In my draft the family and genus labels sat beside their nodes, where link lines ran through them; in the final they sit above their nodes, and every label has a white halo.\n\n\n\n\nMy page · 20 May 2026 The final tree, with nothing hovered; hovering a node keeps its branch and fades the rest. The layout, data loading, tree links, column headers, legend headings, bar-glyph note and footer came from the course template. Near the bottom, the two Parvipsitta labels still overlap."
+  },
+  {
+    "objectID": "projects/d3-species-tree.html#ch-shows",
+    "href": "projects/d3-species-tree.html#ch-shows",
+    "title": "Parrot species, counts and ranges in one interactive D3.js tree",
+    "section": "What it shows",
+    "text": "What it shows\nOne screen carries three encodings: hue for family, circle size for record counts, and a bar glyph for each species’ range across states. Limits: the size scale runs up to the order’s total of 5,278,463 records, so species circles use only about 3 to 9 pixels of radius out of 16, and the legend’s circles for 500, 10,000 and 100,000 look almost the same; hovering works on circles, not labels. Afterwards I wrote that D3 was “my favourite tool so far”: it offers many ways to add interaction, but its charts need extra care with overlapping elements. I would choose it again for work that may go online, and Tableau for simpler jobs.\n\nRole. Solo, inside a supplied template. Tools. D3.js v7, JavaScript and SVG; Cursor (AI coding assistant) for the task code. Data and licence. Atlas of Living Australia record counts, prepared by teaching staff; licences vary by data provider. I acknowledge the use of the Atlas of Living Australia (https://ror.org/018n2ja79). Built in. Data Exploration and Visualisation, Monash University, Semester 1 2026. Not shown. Code (reusable task; most of the file is the template)."
+  },
+  {
+    "objectID": "projects/design-concepts-hmw.html",
+    "href": "projects/design-concepts-hmw.html",
+    "title": "Multilingual video meetings: from 20 accounts to two concepts",
+    "section": "",
+    "text": "For\n\nTeams designing video meetings for people who work in a second language.\n\nThe question\n\nWhat makes multilingual video meetings hard, and which problems are worth designing for?\n\nWhat I did and decided\n\nOn my own in Miro, I grouped pain points from 20 first-person accounts into themes on an affinity diagram, then brainstormed from them. I wrote three problem statements, each with a How Might We question. The task asked for two significantly different solutions; the two I took forward act at different moments, during a conversation and before joining a breakout room.\n\nSkills\n\nAffinity diagramming, How Might We framing, ideation, concept trade-offs, inclusive design"
+  },
+  {
+    "objectID": "projects/design-concepts-hmw.html#ch-context",
+    "href": "projects/design-concepts-hmw.html#ch-context",
+    "title": "Multilingual video meetings: from 20 accounts to two concepts",
+    "section": "The situation",
+    "text": "The situation\nThe task supplied 20 first-person accounts of video meetings across languages, from people describing what made meetings hard when they worked in a second language. It asked for an affinity diagram and a brainstorm in Miro, at least two problem statements, and two significantly different solutions, each with a rationale and its limits. The answer matters to teams designing meeting tools for people who work in a second language."
+  },
+  {
+    "objectID": "projects/design-concepts-hmw.html#ch-did",
+    "href": "projects/design-concepts-hmw.html#ch-did",
+    "title": "Multilingual video meetings: from 20 accounts to two concepts",
+    "section": "What I did",
+    "text": "What I did\nThe three questions covered a pace that leaves no room for a translation pause, captions that arrive late or wrong and lose tone, and being dropped into a breakout room mid-conversation in another language. The first concept is a private panel that turns typed keywords into sentences to say aloud. The second tags each breakout room with its topic, main language and stage of conversation, building on one account’s wish to preview a room. The captions question was not taken forward to a concept.\n\n\n\n\nRedrawn from my problem statements and concepts · Nov 2025 From accounts to concepts, with how each concept could fail. The Miro board itself is not shown."
+  },
+  {
+    "objectID": "projects/design-concepts-hmw.html#ch-shows",
+    "href": "projects/design-concepts-hmw.html#ch-shows",
+    "title": "Multilingual video meetings: from 20 accounts to two concepts",
+    "section": "What it shows",
+    "text": "What it shows\nEach concept names how it could fail: polished sentences may come too slowly or not sound like the speaker, and a wrong room tag is worse than none. Limits: these are concepts only, untested, without interface detail such as where the panel sits or who can edit the tags. For people working in a second language, both aim at the same need: time to form a thought before speaking, and context before joining a conversation.\n\nRole. Solo: the affinity diagram, the brainstorm, the problem statements and the concepts. Tools. Miro; an AI chat assistant for drafting one concept’s rationale. Built in. IT Research and Innovation Methods, Monash University, Semester 2 2025. Not shown. The Miro board and the course-provided accounts."
+  },
+  {
+    "objectID": "projects/food-delivery-cleaning.html",
+    "href": "projects/food-delivery-cleaning.html",
+    "title": "Cleaning food-delivery orders when any row may hide one error",
+    "section": "",
+    "text": "For\n\nA three-branch restaurant (a fictional client scenario) that needs its orders repaired, with every fix explained.\n\nThe question\n\nWhich orders can be trusted to train the repairs, when any order may hide one error? Started as: which fields are wrong, and how should each be fixed?\n\nMy role\n\nTeam of 4. My part was the dirty-data file: the strategy, the corrections and the fix log. I also compared outlier rules and did the final merge. The group added the order-ID lookup for missing branch codes and the pre-cleaning dashboards, and picked the final outlier rule.\n\nHow it moved\n\n\nRows that failed a simple check became the training rows\nA one-line “0 issues” message became a fix log\nA fixed cut-off gave way to statistical outlier rules\n\n\nWhere it ended\n\nA repaired file with a log of all 309 corrections; the team’s final outlier rule replaced my first pick.\n\nSkills\n\nPython (pandas, NetworkX, scikit-learn), rule- and model-based repair, outlier detection on residuals, fix logs and audits, directing a coding agent"
+  },
+  {
+    "objectID": "projects/food-delivery-cleaning.html#ch-rule",
+    "href": "projects/food-delivery-cleaning.html#ch-rule",
+    "title": "Cleaning food-delivery orders when any row may hide one error",
+    "section": "Which rows can train the repairs? 18 to 22 May 2026",
+    "text": "Which rows can train the repairs? 18 to 22 May 2026\n\nWhich orders can be trusted to teach the price and fee models?\n\nA fictional restaurant with three branches needed its delivery orders repaired before it could rely on them. Our team of four received three files of orders, one with errors (the “dirty” file), one with missing values and one with outliers, and the task was to find and fix the problems in each. My part was the dirty file: 500 orders, each with at most one error, while some fields, the delivery fee among them, held none. Each branch sets its fee from the weekend flag, the time of day and the road distance, halved for loyalty members. So fixing a price or a loyalty flag needs price and fee models, and those models need rows that can be trusted.\nI started by asking a coding agent for a first pipeline. Within days it was training its models on rows the early checks had left untouched, as if passing those checks proved a row correct. I spent an afternoon rewriting my instructions to turn this around:\n\n“once we detect an anomaly for any row, we know the rest of the columns in this row are all correct … rows passing all the simple checks don’t mean they are ground truth”\nMy instruction to the coding agent, May 2026\n\n\n\nTrain on rows that look clean, or on rows with a found error?\n\nWhen\n\n22 May 2026\n\nOptions on record\n\nRows the early checks left untouched (the pipeline as it stood) · rows that fail exactly one simple check\n\nWhat I chose\n\nSimple checks first (date format, branch code, meal against time, coordinates, menu items). A row with exactly one failure is fixed directly, and its other fields train the models.\n\nWhy\n\nA failed check uses up the row’s one error. A row that passes every simple check may still hide its error in a field such as a price or a loyalty flag, which only a model can test.\n\nWhat it cost\n\nOnly 189 rows qualified; the other 311 went to a model-based pass, and the fee models also drew on the 350 complete rows of the missing-data file.\n\nWhat happened next\n\n37 wrong loyalty flags passed every format check and showed up only because the fee did not fit its branch’s model.\n\nEvidence\n\nMy eight versions of the instruction and the nine plans that followed\n\n\n\n\n\nEvery row was labelled “one simple failure” or “ambiguous” before any model was trained."
+  },
+  {
+    "objectID": "projects/food-delivery-cleaning.html#ch-evidence",
+    "href": "projects/food-delivery-cleaning.html#ch-evidence",
+    "title": "Cleaning food-delivery orders when any row may hide one error",
+    "section": "Show what changed 23 May 2026",
+    "text": "Show what changed 23 May 2026\n\nCould a reader see what the cleaning had changed?\n\nThe next run ended with a single line reporting zero issues, yet branch-code problems had survived the first of its two cleaning steps. I sent it back, asking why there were two cleaning steps and pointing out that no one would understand what had been done.\nThat gave a fix log (order, field, old value, new value, stage) and audits before and after cleaning. I also had the menu and prices learned from the orders instead of typed in: 13 item prices were solved from the order totals by least squares, which finds the prices that best fit every total. The audit flagged 278 rows before cleaning and none after. Because it re-applies the pipeline’s own rules, that zero shows the pipeline is consistent, not that it is right.\n\nEvery change had a line in the log that a reader could check."
+  },
+  {
+    "objectID": "projects/food-delivery-cleaning.html#ch-outliers",
+    "href": "projects/food-delivery-cleaning.html#ch-outliers",
+    "title": "Cleaning food-delivery orders when any row may hide one error",
+    "section": "Where does an outlier begin? 23 to 27 May 2026",
+    "text": "Where does an outlier begin? 23 to 27 May 2026\n\nWhich delivery fees are outliers, and where should the cut-off fall?\n\nIn the outlier file only the delivery fee could be wrong. The first drafts compared each fee with the fee its branch model predicted, and dropped the orders whose gap (the residual) was in the top 4%: 20 orders, then 21.\n\n\nDrop a fixed share, or let the residuals set the cut-off?\n\nWhen\n\n23 May 2026\n\nOptions on record\n\nA 96th-percentile cut on the residual · rules that set the cut-off from the residuals’ spread\n\nWhat I chose\n\nRules on the residuals: IQR fences (based on the quartiles) and the Hampel identifier (based on the median), then three more methods from the course: 3-sigma (mean plus or minus three standard deviations), chi-square scores (squared standard scores) and the local outlier factor (how isolated an order is from its neighbours on distance and fee).\n\nWhy\n\nAs I told the agent, “you can’t just use percentile to decide”: a fixed cut removes about 4% of orders whether or not that many fees are wrong.\n\nWhat it cost\n\nThe five rules flagged between 20 and 40 orders, so one had to be chosen.\n\nWhat happened next\n\nI chose to judge them by how clean their charts looked, scored as the number of flagged orders that still sat inside the normal band. That score rewards flagging less, so it picked 3-sigma, which flagged 34; the outliers themselves inflate the standard deviation and widen its limits. IQR and Hampel each flagged the same 40, including all 34.\n\nEvidence\n\nMy five-rule chart and comparison table, May 2026\n\n\n\n\nFor the comparison I specified a chart with dotted curves on each rule’s scatter plot, marking where normal fees end, and questioned how each band was drawn.\n\n\n\nMy chart · 27 May 2026 Two of my five rules on the same 500 orders. 3-sigma (left) flags 34 and draws a wide band; low fees on short trips stay grey. The Hampel rule (right) flags 40, including all 34.\n\n\nI then merged my part into the team notebook, where we dropped my switch between rules, and made sure the post-cleaning exploration covered the outlier file too. Our final version used Hampel.\n\nThe team’s final dirty-data file is byte for byte the one my pipeline produced."
+  },
+  {
+    "objectID": "projects/food-delivery-cleaning.html#what-it-shows",
+    "href": "projects/food-delivery-cleaning.html#what-it-shows",
+    "title": "Cleaning food-delivery orders when any row may hide one error",
+    "section": "What it shows",
+    "text": "What it shows\n\n\n309 values corrected in 302 of 500 dirty orders, each logged\n\n\n189 orders with one failed simple check: the trusted training rows from the dirty file\n\n\n34 of 40 orders flagged by my 3-sigma pick, all among the 40 that the Hampel rule flagged\n\n\nLimits: the data is fictional; the fee models were scored on the rows they were fitted to, after trimming the worst fits, so their fit looks better than it would on new orders.\nFor the restaurant, every repair can be traced in the log, and the outliers are set by rules that follow the data instead of a fixed share. For me, it showed how I work with a coding agent: I set the rule, then question the output until each change can be checked.\n\nRole. Team of 4. Mine: the dirty-data pipeline, fix log, outlier comparison, post-cleaning exploration and final merge. The group’s: the order-ID lookup for missing branch codes, pre-cleaning dashboards, the switch to Hampel and other tasks. Tools. Python (pandas, NumPy, NetworkX, scikit-learn, matplotlib, seaborn) in Jupyter and Google Colab; Cursor (AI coding agent), directed and checked by me. Data. Fictional orders and road network supplied for the task. Built in. Data Wrangling, Monash University, Semester 1 2026. Not shown. Code, solution files and solved prices (reusable task)."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Case study: the whole process, about ten minutes. Project: one piece of work, about five minutes. Quick look: one focused task, about two minutes.\n\n\n\n\n\n  Machine learning & NLP7\n\n  Statistics & experiments4\n\n  Data engineering6\n\n  Data cleaning & quality6\n\n  Visualisation & storytelling3\n\n  UX research & product7\n\n\n\n\n  \n    Machine learning & NLP\n    Models for text, ratings and forecasts, judged against baselines and evaluated on data they never saw.\n  \n  \n  \n  \n    \n      \n      \n        Case study · Research project · Mar to Oct 2026\n        Labelling counselling sessions with a small in-house model\n        For Supervisors at a counselling service who review recorded sessions\n        Tried a fix for each problem I hit, from rare codes to a misleading yardstick; eight of a service's own coded sessions helped most.\n      \n      \n        LLM fine-tuning (LoRA)Evaluation designSynthetic and self-labelled dataReward training (GRPO)Label and leakage auditsBootstrap intervals\n        Python, LoRA adapters, vLLM, Ollama, university GPU cluster\n      \n    \n  \n    \n      \n      \n        Project · Solo · May 2026\n        Predicting Amazon product ratings: which score do I trust?\n        For An online store deciding which products to recommend\n        Tuning one hybrid model stalled near 0.804; stacking eight models, then training their combiner out-of-fold, brought the leaderboard error to 0.740.\n      \n      \n        Recommender systemsStacked ensemblesOut-of-fold validationHyperparameter tuning (Optuna)Experiment tracking\n        Python, PyTorch, LightGBM, XGBoost, Optuna, sentence-transformers, Kaggle GPU notebooks, SLURM, Cursor, Claude, Gemini\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · Oct to Nov 2025\n        Sorting student forum posts: when a high F1 hid a broken model\n        For Teaching teams triaging student forum posts\n        Two 'improved' models scored F1 0.82 by calling every post relevant; the confusion matrix showed it, and a random forest led on validation at 0.92.\n      \n      \n        Classification in R (caret)Feature selectionConfusion matrices and F1Random forestsModel comparison\n        R, caret, rpart, randomForest, glmnet, ggplot2, Gemini\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · Oct to Nov 2025\n        Probing AI chatbots for hidden bias in how they describe people\n        For Product teams deciding where chatbot replies need human review\n        A police-report prompt that omitted race got a race field; two flyers differing only in the community were framed differently. Single runs, so examples.\n      \n      \n        LLM evaluationTest design (minimal pairs)Qualitative codingResponsible AIResearch synthesis\n        Two public chatbots (under test), Gemini\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · Mar to Apr 2026\n        Classifying arXiv research papers and mapping their themes\n        For Analysts sorting or summarising a large collection of documents\n        A linear model beat a simple RNN in all four pairings (best F1 0.92); topics turned specific only with 20,000 abstracts.\n      \n      \n        Text classificationTF-IDF and logistic regressionRNNs in PyTorchTopic modelling (LDA)Precision, recall and F1\n        Python, pandas, spaCy, scikit-learn, PyTorch, gensim, pyLDAvis, matplotlib\n      \n    \n  \n  \n  \n  \n  Also shows this skill: Forecasting free parking bays and running the model on live data · Online maths tutoring: deciding who gets extra practice\n  \n\n\n\n  \n    Statistics & experiments\n    Tests and comparisons set up so the answer can be trusted: the right test for the data, rules fixed before the results.\n  \n  \n  \n  \n    \n      \n      \n        Quick look · Solo · Nov 2025\n        Do self-ratings predict who speaks at online networking events?\n        For A product team deciding how to get more people speaking in sessions\n        Speaking turns were heavily skewed, so I used a test based on ranks; self-ratings did not predict speaking, so prompts should help everyone.\n      \n      \n        Hypothesis testingSpearman correlationJoining survey and log dataR (readxl, dplyr)Confounder reasoning\n        R, readxl, dplyr\n      \n    \n  \n  \n  \n  \n  Also shows this skill: Labelling counselling sessions with a small in-house model · Predicting Amazon product ratings: which score do I trust? · Sorting student forum posts: when a high F1 hid a broken model\n  \n\n\n\n  \n    Data engineering\n    Pipelines and queries that hold up at scale: PySpark on 72.9 million rows, Kafka streaming, Oracle SQL and plain Python.\n  \n  \n  \n  \n    \n      \n      \n        Project · Solo · Oct to Nov 2026\n        Forecasting free parking bays and running the model on live data\n        For A city's parking operations centre (the client scenario)\n        Four unrequested cleaning rules came out and a join was chosen by test; the same model then forecast every zone live from a Kafka stream.\n      \n      \n        Spark MLlibFeature engineeringModel evaluationKafkaSpark Structured Streaming\n        PySpark, Spark MLlib, Kafka, Spark Structured Streaming, kafka-python, Parquet, matplotlib, Claude Code\n      \n    \n  \n    \n      \n      \n        Project · Solo · Sep to Oct 2026\n        Checking and speeding up 72.9 million parking records in Spark\n        For City parking planners (the client scenario)\n        A daylight-saving story rested on ten records, so all 408 were profiled; a caching speed-up was re-measured with its fill cost counted.\n      \n      \n        PySparkSpark SQLData-quality profilingSpark UI and query plansCaching\n        PySpark, Spark SQL, Spark UI, matplotlib, Claude Code\n      \n    \n  \n    \n      \n      \n        Project · Solo · Jun 2025\n        Writing SQL for a running carnival's data I could not see\n        For A running-carnival organiser (the client scenario)\n        I re-read one requirement and built test data to tell its two readings apart; the same day, a data fix quietly broke three other things.\n      \n      \n        Oracle SQLSchema changes on live dataTransactionsTest-data designJSON and MongoDB\n        Oracle SQL, SQL Developer, MongoDB, Git, ChatGPT, Gemini\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · May 2025\n        Which chess openings win for white, in plain Python?\n        For A chess player exploring which openings win in online games\n        My first reader took each game as a fixed block of lines; within a week it started a new record at each game's first tag.\n      \n      \n        Python (standard library)Parsing semi-structured textWin-rate aggregationRecursionChecking code against worked examples\n        Python (standard library)\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · Apr 2025\n        From a client's description to a cruise-booking database\n        For A cruise-booking company (the client scenario)\n        A booking was re-keyed to passenger plus cruise and an itinerary stop to cruise plus time, ending in a generated schema with 29 constraints.\n      \n      \n        Data modellingNormalisation (3NF)Keys and constraintsRequirements to schema\n        Lucidchart, Oracle SQL Developer Data Modeler, Oracle Database, Git\n      \n    \n  \n  \n  \n  \n  Also shows this skill: Cleaning food-delivery orders when any row may hide one error\n  \n\n\n\n  \n    Data cleaning & quality\n    Finding what is wrong with a dataset before anyone charts or models it, and recording every fix.\n  \n  \n  \n  \n    \n      \n      \n        Project · Team of 4 · May 2026\n        Cleaning food-delivery orders when any row may hide one error\n        For A three-branch restaurant that needs order data it can trust\n        Rows failing one simple check became training data; a percentile cut gave way to outlier rules, and the team kept a tighter rule than mine.\n      \n      \n        Python (pandas, NetworkX, scikit-learn)Rule- and model-based repairOutlier detection on residualsFix logs and auditsDirecting a coding agent\n        Python (pandas, NumPy, NetworkX, scikit-learn, matplotlib, seaborn), Jupyter, Google Colab, Cursor\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · Mar 2026\n        Checking Swift Parrot records for errors before charting them\n        For Analysts charting Swift Parrot records by time, source and state\n        Two purpose-built charts tested the data before any analysis: one source carried extra IDs, and some state labels contradicted their coordinates.\n      \n      \n        TableauData-quality checksIntegrity tests between fieldsMaps for error checkingExploratory analysis\n        Tableau\n      \n    \n  \n    \n      \n      \n        Quick look · Team of 4 · Apr 2026\n        Merging Flickr photo records: which location field can we trust?\n        For Analysts who want to chart where and when photos are taken\n        Types had to match before duplicates would; typed place names were mostly missing or disagreed with GPS, so we took geography from coordinates.\n      \n      \n        Python (pandas)JSON and XML parsingDe-duplicationData-quality checksReverse geocoding\n        Python (pandas, regular expressions, reverse_geocoder), Google Colab, Gemini, Copilot, ChatGPT\n      \n    \n  \n  \n  \n  \n  Also shows this skill: Lethal Links: where and when wildlife crashes hurt people · Checking and speeding up 72.9 million parking records in Spark · Writing SQL for a running carnival's data I could not see\n  \n\n\n\n  \n    Visualisation & storytelling\n    Charts and interactive tools designed around how their readers will use them.\n  \n  \n  \n  \n    \n      \n      \n        Case study · Solo · Mar to Jun 2026\n        Lethal Links: where and when wildlife crashes hurt people\n        For Drivers on regional Victorian roads\n        The traffic data could not be joined to roads, so I rewrote the question; 14 hand-drawn chart ideas became one three-step app.\n      \n      \n        Spatial joins in RExploratory analysisDesign sheetsTableauInteractive app design (Shiny, Leaflet)\n        R, sf, ggplot2, Tableau, R Shiny, Leaflet, Plotly; built with Cursor, Claude and Gemini\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · May 2026\n        Parrot species, counts and ranges in one interactive D3.js tree\n        For Readers comparing how common and how widespread parrots are\n        Between draft and final, labels moved off the link lines and gained a white halo; the size scale left the smaller species looking alike.\n      \n      \n        D3.jsJavaScript and SVGVisual encodingTooltips and linked highlightingHierarchical data\n        D3.js v7, JavaScript, SVG, Cursor\n      \n    \n  \n  \n  \n  \n  Also shows this skill: Checking Swift Parrot records for errors before charting them\n  \n\n\n\n  \n    UX research & product\n    Interviews, affinity mapping, concept framing and success metrics: working out the question before the data work starts.\n  \n  \n  \n  \n    \n      \n      \n        Project · Solo · Aug to Sep 2025\n        Planning and running a user interview on a video-networking tool\n        For A product team learning how people use its online networking tool\n        I wrote a reason beside every prompt, then followed the participant off-script; an unplanned probe about private chats gave the session's most useful account.\n      \n      \n        Interview guide designSemi-structured interviewingProbing and follow-up questionsTranscription and anonymisation\n        Zoom, a spreadsheet workbook\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · Aug to Oct 2025\n        Online maths tutoring: deciding who gets extra practice\n        For Online learning platforms and the teachers who step in\n        The demo judged the rule by wrong answers caught, not accuracy, and raised the cut-off to 0.7; it illustrates the method only.\n      \n      \n        Stakeholder mappingBusiness caseLogistic regression (R)Metric choiceDecision thresholds\n        R, data.table, dplyr, tidyr, ggplot2, corrplot, Canva, ChatGPT\n      \n    \n  \n    \n      \n      \n        Quick look · Solo · Nov 2025\n        Multilingual video meetings: from 20 accounts to two concepts\n        For Teams designing video calls for people speaking a second language\n        From 20 accounts grouped into themes, I framed three How Might We questions and two concepts that act at different moments of a meeting.\n      \n      \n        Affinity diagrammingHow Might We framingIdeationConcept trade-offsInclusive design\n        Miro\n      \n    \n  \n    \n      \n      \n        Quick look · Team of 3 · Sep 2025\n        Defining what \"good\" means for a campus energy platform\n        For A project team and sponsor deciding when the platform is good enough\n        I turned 'quality' into five checkable objectives, data integrity first; in the final plan, installation quality replaced a forecast-accuracy target.\n      \n      \n        Success metricsQuality thresholdsData-quality standardsAccessibility evaluation (WCAG 2.1 AA)Privacy governance\n        Google Docs, Claude, Microsoft Copilot, ChatGPT\n      \n    \n  \n  \n  \n  \n  Also shows this skill: Lethal Links: where and when wildlife crashes hurt people · Do self-ratings predict who speaks at online networking events? · Probing AI chatbots for hidden bias in how they describe people\n  \n\n\nNo matching items\n\n\nMost of this work was done during my Master of Data Science at Monash University. Each page says whether it was solo or team work and what my part was. I describe the approach, decisions and results but do not publish coursework code, because tasks may be reused and sharing solutions would breach academic integrity rules. I am happy to walk through any of it in an interview."
+  },
+  {
+    "objectID": "projects/parking-batch-spark.html",
+    "href": "projects/parking-batch-spark.html",
+    "title": "Checking and speeding up 72.9 million parking records in Spark",
+    "section": "",
+    "text": "For\n\nCity parking planners in a client scenario, who need counts and durations they can rely on.\n\nThe question\n\nWhich of 72.9 million sensor records can a duration analysis trust, and why is the monthly report slow?\n\nMy role\n\nSolo. I checked the answers against the output and the task: I rejected a pattern drawn from ten records, questioned how Spark UI stages were identified, and caught a cached run that still read the file.\n\nHow it moved\n\n\nA first explanation rested on ten records, so all 408 were profiled\nOne report, written twice, had to return the same rows\nCaching was measured by taking it out, then re-measured with its cost\n\n\nWhere it ended\n\nFaulty records kept for counts but not durations; a cached report about twice as fast on its first run.\n\nSkills\n\nPySpark, Spark SQL, data-quality profiling, Spark UI and query plans, caching"
+  },
+  {
+    "objectID": "projects/parking-batch-spark.html#ch-durations",
+    "href": "projects/parking-batch-spark.html#ch-durations",
+    "title": "Checking and speeding up 72.9 million parking records in Spark",
+    "section": "Parking stays that end before they start September 2026",
+    "text": "Parking stays that end before they start September 2026\n\nWhich records can a duration analysis trust?\n\nSensors in City of Melbourne parking bays log every stay: arrival, departure and whether the car overstayed. In the client scenario, city planners needed counts and durations they could trust, and a monthly report that ran fast. I had 72.9 million records from 2018 and 2019, remixed for teaching, and the task was to clean them, analyse them in Spark (which splits work across processors), write the report two ways and speed it up.\nIn 408 records the departure comes before the arrival. The first draft of the answer blamed the October daylight-saving change, with only ten records printed.\n\n\nAccept the explanation, or profile every record?\n\nWhen\n\n14 September 2026, checking the draft against the printed output\n\nOptions on record\n\nThe daylight-saving explanation · a profile of all 408 records\n\nWhat I chose\n\nProfile all 408, first by the size of the gap, then across every column\n\nWhy\n\nA pattern could not fairly be discussed from ten printed records.\n\nWhat it cost\n\nTwo more rounds of profiling; the daylight-saving story was dropped.\n\nEvidence\n\nThe figure below and two profiling scripts, 14 and 15 September\n\n\n\n\nThe gaps fall into two groups: 260 under a day and 147 of 30 to 342 days, with one in between. Across the other columns, 100 of the long gaps have a January departure, which points to a date reset, and two sensors produce 29% of all 408.\n\n\n\nMy notebook · Sep 2026 All 408 records by the size of the error: a spike under one day, then clusters from about 30 to 342 days.\n\n\n\nThe rule: count these stays, but leave them out of anything that measures duration."
+  },
+  {
+    "objectID": "projects/parking-batch-spark.html#ch-report",
+    "href": "projects/parking-batch-spark.html#ch-report",
+    "title": "Checking and speeding up 72.9 million parking records in Spark",
+    "section": "One report, written two ways September 2026",
+    "text": "One report, written two ways September 2026\n\nDo the DataFrame API and Spark SQL return the same report, at the same cost?\n\nEach month, the report lists the five areas with the most peak-hour stays among those whose violation rate beats the month’s overall rate. Written once with the DataFrame API (chained Spark methods) and once in Spark SQL, the two versions returned the same 120 rows, checked with a set difference taken both ways, and compiled to the same physical plan (the steps Spark actually runs).\n\nIdentical plans meant the interface would not change the speed, so either could serve as the baseline."
+  },
+  {
+    "objectID": "projects/parking-batch-spark.html#ch-speed",
+    "href": "projects/parking-batch-spark.html#ch-speed",
+    "title": "Checking and speeding up 72.9 million parking records in Spark",
+    "section": "Where the time went September to October 2026",
+    "text": "Where the time went September to October 2026\n\nWhat makes the report slow, and what does caching save?\n\nThe report’s two aggregations share one prepared input, and caching it (keeping it in memory after the first read) was in the code from the first draft, so a baseline needed the cache taken out. The Spark UI then showed two full scans of the file, one per aggregation, and only about 1 MiB shuffled between tasks: the cost was reading, not shuffling. When I asked how each screenshot’s stage had been identified, the baseline was re-run alone to capture both scans.\n\n\n\n\n\nSpark UI · 19 Sep 2026 Without the cache: the stage reads the whole 8.6 GiB file, 72.9 million records.\n\n\n\n\n\nSpark UI · 13 Sep 2026 With the cache, in an earlier run: the same aggregation step reads 58.3 MiB from memory.\n\n\n\n\n\n\nI expected\n\nThe optimised report not to read the file again.\n\nThe evidence showed\n\nPreparing to walk through the work in October, I noticed the cached run still read the whole file: that was the cache being filled. Caching is lazy, so the first count after it reads the file, and the timer started after that count. Timed in one session: 153.8 s uncached (two scans); 77.5 s to fill the cache (one scan), then 2.0 s.\n\nWhat it means\n\nCaching roughly halves a first run; after that, each run takes 2.0 s.\n\n\n\n\nCaching still pays off on its first run, by far less than the first timing suggested."
+  },
+  {
+    "objectID": "projects/parking-batch-spark.html#what-it-shows",
+    "href": "projects/parking-batch-spark.html#what-it-shows",
+    "title": "Checking and speeding up 72.9 million parking records in Spark",
+    "section": "What it shows",
+    "text": "What it shows\n\n\n408 of 72.9 million stays end before they start; two sensors produce 29% of them\n\n\n77.5 s to fill the cache once, against 153.8 s per uncached run; then 2.0 s\n\n\nFor the planners, durations now leave out stays that cannot be true, and the report runs about twice as fast the first time. It is how I check work: test an explanation against every record, and count every cost before calling something faster.\nLimits: only stays that end before they start were screened, not implausibly long ones, and each timing comes from a single run.\n\nRole. Solo. Tools. PySpark, Spark SQL, Spark UI, matplotlib, Claude Code. Data. City of Melbourne parking-sensor and traffic records, remixed for teaching; not redistributed. Built in. Data processing for big data, Monash University, Semester 2 2026. Not shown. My notebook and code: the task may be reused."
+  },
+  {
+    "objectID": "projects/python-chess-records.html",
+    "href": "projects/python-chess-records.html",
+    "title": "Which chess openings win for white, in plain Python?",
+    "section": "",
+    "text": "For\n\nA chess player (the client scenario) who wants to know which openings win in online games.\n\nThe question\n\nFrom a file of online games, which opening line gives white the best share of wins, counting only lines played in at least N games?\n\nWhat I did and decided\n\nMy reader turns each game into one record of tags and opening moves. The first version took each game as a fixed block of lines; within a week I had rebuilt it to start a new record at each game’s first tag, so games of any length are read. I then solved the best-line search by grouping games on their opening moves.\n\nSkills\n\nPython (standard library), parsing semi-structured text, win-rate aggregation, recursion, checking code against worked examples"
+  },
+  {
+    "objectID": "projects/python-chess-records.html#ch-context",
+    "href": "projects/python-chess-records.html#ch-context",
+    "title": "Which chess openings win for white, in plain Python?",
+    "section": "The situation",
+    "text": "The situation\nIn the client scenario, a chess player wanted to know which openings win for white in online games, and supplied sample files of games from lichess.org, an online chess site. The games are in PGN, the standard text format for chess: bracketed tag lines, such as the players’ ratings, the result and the opening, followed by the move list. The task was to read the games into records, count wins in several ways (by opening, by the players’ rating gap, after a given list of moves) and find white’s best opening line among lines played in at least N games, using only the Python standard library, pandas or NumPy."
+  },
+  {
+    "objectID": "projects/python-chess-records.html#ch-did",
+    "href": "projects/python-chess-records.html#ch-did",
+    "title": "Which chess openings win for white, in plain Python?",
+    "section": "What I did",
+    "text": "What I did\nI worked in plain Python. For the best-line search I took each game’s first moves, kept the lines seen in at least N games and picked the one with white’s highest share of wins. That draft built each line from white’s moves only; the next one alternates white and black, and gives an empty answer when no line reaches N games. A separate recursive function counts the positions reachable from a list of moves, using a supplied move generator. I checked each draft by running worked examples from the task on the sample files.\n\n\n\n\nRedrawn from my saved drafts · 24 to 31 May 2025 How the code is organised, and what changed between drafts. No code is shown."
+  },
+  {
+    "objectID": "projects/python-chess-records.html#ch-shows",
+    "href": "projects/python-chess-records.html#ch-shows",
+    "title": "Which chess openings win for white, in plain Python?",
+    "section": "What it shows",
+    "text": "What it shows\nThe drafts show Python I wrote by hand: semi-structured text turned into records, win rates compared only for lines with enough games behind them, and recursion. Limits: the task asked for the best-line search to be recursive, and my last saved draft is a backup I named as the version before that rewrite; the final version was not kept, and the saved drafts show checks by printed runs, not unit tests. For the chess player, the minimum-games rule means a line that won once or twice cannot top the list.\n\nRole. Solo. Tools. Python, standard library only; written by hand, as AI tools were not allowed for this task. Data. Online game records from lichess.org, supplied as sample files. Built in. Introduction to Python Programming, Monash University, Semester 1 2025. Not shown. Code (reusable task)."
+  },
+  {
+    "objectID": "projects/run-monash-sql.html",
+    "href": "projects/run-monash-sql.html",
+    "title": "Writing SQL for a running carnival’s data I could not see",
+    "section": "",
+    "text": "For\n\nA running-carnival organiser in a client scenario, whose database would run my code on data I never saw.\n\nThe question\n\nHow do you write and test SQL that must run on data you cannot see, with no typed-in keys after the data task, one SELECT per report, and other users working at the same time?\n\nMy role\n\nSolo. The client supplied the model and part of the schema; I wrote the remaining tables, the transactions, a schema change, the reports and a JSON export for MongoDB, and tested them on my own data.\n\nHow it moved\n\n\nA first pass through every task in four days\nA data fix broke three things; one requirement was re-read and tested\nA reworded requirement was caught five days late\n\n\nWhere it ended\n\nEvery script ran end to end in my final test; three report faults were ones my own data could not expose.\n\nSkills\n\nOracle SQL, schema changes on live data, transactions, test-data design, JSON and MongoDB"
+  },
+  {
+    "objectID": "projects/run-monash-sql.html#ch-first",
+    "href": "projects/run-monash-sql.html#ch-first",
+    "title": "Writing SQL for a running carnival’s data I could not see",
+    "section": "Building the database in a first pass June 2025",
+    "text": "Building the database in a first pass June 2025\n\nWhat must the code survive, and do the keys and changes match how a carnival actually runs?\n\nThe client runs one-day running carnivals, each offering races from 3 km to a marathon; runners enter one race per carnival and can join a team or nominate a charity. Given the data model and part of the schema, I had to add the missing tables, test data, transactions, a change to the live database, three reports and an export to MongoDB (a document database). My code would run on the client’s data, which I never saw, so it could not rely on typed-in keys.\nI worked through the six tasks in order, pasting each requirement above its report and committing each sub-task, often with the reason. Edge cases came from how a carnival runs: entry numbers restart in every event, so the entry key needed the event as well; a new runner might be the first in an event, so the next entry number needed a fallback; and a carnival with no entries yet needed a guard against dividing by zero.\n\n\nSeveral charities per entry, on a database already holding data\n\nWhen\n\n3 June 2025\n\nWhat I chose\n\nA link table with its own key, unique on entry and charity, holding a percentage from 0 to 100; copy every existing link in at 100%; drop the old column; then apply the new 70/30 split\n\nWhy\n\nDropping the old column once its links were copied protected the data’s integrity.\n\nWhat it cost\n\nThe old constraint was dropped by its name in my database, which fails where another name is used; percentages are not forced to sum to 100.\n\nEvidence\n\nMy numbered plan for the change and its commit, 3 June\n\n\n\n\n\n\n\n\nRedrawn from my commit history · Jun 2025 My commits: a first pass through every task in four days, then a revision pass. Ochre dots are commits whose message names something I fixed, had missed or had misread.\n\n\n\n\nAfter four days every task had a working answer; the next five went to checking across tasks."
+  },
+  {
+    "objectID": "projects/run-monash-sql.html#ch-reread",
+    "href": "projects/run-monash-sql.html#ch-reread",
+    "title": "Writing SQL for a running carnival’s data I could not see",
+    "section": "Checking my test data, and one requirement June 2025",
+    "text": "Checking my test data, and one requirement June 2025\n\nIs my test data legal, and does each report answer what the client asked?\n\nIn the revision pass I found that my test data entered the same runner in two events at one carnival, and the data was rewritten to one event per runner per carnival.\n\n\nThe aim\n\nFix that one rule.\n\nWhat else changed\n\nIt fixed the rule (7 repeated pairs down to 0) and widened coverage from 7 to 13 events, but it brought in four 5 km times of 5 to 9 minutes and two one-person teams in finished carnivals, and it dropped every charity link (40 to 0), so my final test moved a single row through the charity migration.\n\nWhat it means\n\nThe plausibility edits made to the first draft were never repeated after the rewrite.\n\n\n\n\n\n\n\nRedrawn from my test-data versions · Jun 2025 Three versions of my test data: the rewrite removed the repeated runners and nearly doubled the events covered, but added impossible 5 km times and one-person teams, and dropped every charity link.\n\n\n\nThat evening I went back to report (a), the most popular team name.\n\n\nThe largest team, or the name used most often?\n\nWhen\n\n7 June 2025, four days after report (a) first worked\n\nOptions on record\n\nMy first version, which counted members per team (3 June) · the team name used most often across completed carnivals\n\nWhat I chose\n\nThe second, and I added a team so the two readings give different answers\n\nWhy\n\nI had read the requirement wrongly.\n\nWhat it cost\n\nReport (a) rewritten and one more team in the data.\n\nEvidence\n\nMy commit of 7 June\n\n\n\n\n\nData built to tell two readings apart tested the requirement as well as the code."
+  },
+  {
+    "objectID": "projects/run-monash-sql.html#ch-late",
+    "href": "projects/run-monash-sql.html#ch-late",
+    "title": "Writing SQL for a running carnival’s data I could not see",
+    "section": "A late client change, and the final test June 2025",
+    "text": "A late client change, and the final test June 2025\n\nDid I miss anything the client changed?\n\nEarly in the build the client reworded question 6(c), and that evening I asked whether full names could contain the extra space shown in their own example. My answer, written the next day, still followed the old wording; I caught it five days later, and a second fix that day corrected my reading. I also refreshed the MongoDB data to match the rewritten test data, guarded the JSON export against missing values, and ran the client’s end-to-end test script.\nThree report faults were ones my own test data could not expose: a date sorted as text after I formatted it for display, event types missing where nothing was scheduled, and a missing first name printed as a stray space.\n\nPurpose-built data caught one misreading; the three faults needed data I had not built."
+  },
+  {
+    "objectID": "projects/run-monash-sql.html#what-it-shows",
+    "href": "projects/run-monash-sql.html#what-it-shows",
+    "title": "Writing SQL for a running carnival’s data I could not see",
+    "section": "What it shows",
+    "text": "What it shows\n\n\n2 readings of one requirement, told apart by a team I added to the data\n\n\n3 new problems from one data fix: impossible times, one-person teams, no charity links\n\n\nFor the client, every script ran end to end in my final test. The work shows both sides of testing: data built to tell two readings apart caught a misreading, while a data fix that was not re-checked brought in three new problems.\nLimits: charity percentages are not forced to sum to 100, and the stored count of each runner’s completed events goes stale as new results arrive.\n\nRole. Solo. Tools. Oracle SQL, SQL Developer, MongoDB and Git; ChatGPT and Gemini to draft and sense-check the first test data. Data. My own test data for a fictional client; the client’s data was never visible. Built in. Introduction to databases, Monash University, Semester 1 2025. Not shown. SQL and the data model: the task may be reused."
+  },
+  {
+    "objectID": "projects/success-metrics-quality-plan.html",
+    "href": "projects/success-metrics-quality-plan.html",
+    "title": "Defining what “good” means for a campus energy platform",
+    "section": "",
+    "text": "For\n\nA project team and sponsor deciding when a campus energy platform is good enough to launch.\n\nThe question\n\nBefore anything is built, how would we know the platform is good enough to trust?\n\nWhat I did and decided\n\nOur team of three costed a $500,000 plan for a campus energy-monitoring platform, a client scenario; I wrote its Quality Management Plan. It sets five objectives, each with standards, a threshold, a check and an owner, and puts data integrity first, since the project’s core purpose is to fix fragmented energy management.\n\nSkills\n\nSuccess metrics, quality thresholds, data-quality standards, accessibility evaluation (WCAG 2.1 AA), privacy governance"
+  },
+  {
+    "objectID": "projects/success-metrics-quality-plan.html#ch-context",
+    "href": "projects/success-metrics-quality-plan.html#ch-context",
+    "title": "Defining what “good” means for a campus energy platform",
+    "section": "The situation",
+    "text": "The situation\nOur team of three planned a 14-month, $500,000 project for a client scenario: an energy-monitoring platform to fix a university campus’s fragmented energy management and support a 15% cut in its carbon emissions. Before anything is built, the sponsor and the team need to agree how they will judge whether it is good enough to launch. The task asked for a quality management plan with objectives, standards, metrics and roles, and that section was mine."
+  },
+  {
+    "objectID": "projects/success-metrics-quality-plan.html#ch-did",
+    "href": "projects/success-metrics-quality-plan.html#ch-did",
+    "title": "Defining what “good” means for a campus energy platform",
+    "section": "What I did",
+    "text": "What I did\nI started from a planning note with four questions for each objective: what standard applies, why that standard, how to tell whether it is met and, if not, how to improve. The final plan answers the first three and adds owners. Between the draft and the final plan two days later, a forecast-accuracy objective gave way to hardware installation quality, with back-testing of the forecasting models moved to a data scientist at milestone M4, and the roles with quality duties grew from four to eight, most tied to project milestones.\n\n\n\n\nMy plan, re-typeset · 19 Sep 2025 Five objectives as thresholds a team can pass or fail. They are planning targets, not measured results."
+  },
+  {
+    "objectID": "projects/success-metrics-quality-plan.html#ch-shows",
+    "href": "projects/success-metrics-quality-plan.html#ch-shows",
+    "title": "Defining what “good” means for a campus energy platform",
+    "section": "What it shows",
+    "text": "What it shows\nThresholds such as a data error rate under 0.5% and zero critical accessibility violations turn “quality” into checks a team can pass or fail. Limits: one latency target says five minutes, its metric five seconds; a UX/UI Designer owns two objectives but is not a costed role; the thresholds cite no sources; and the plan leaves the note’s last question, what to do when a target is missed, unanswered. For the sponsor, the plan turns the go-live decision into agreed checks, each with a named owner.\n\nRole. Team of three; my section was the Quality Management Plan. Tools. Google Docs; the team used Claude, Microsoft Copilot and ChatGPT for brainstorming and finding standards. Built in. Project Management, Monash University, Semester 2 2025. Not shown. The team workbook and the rest of the report."
+  },
+  {
+    "objectID": "projects/thesis-mi-coding.html",
+    "href": "projects/thesis-mi-coding.html",
+    "title": "Labelling counselling sessions with a small in-house model",
+    "section": "",
+    "text": "For\n\nSupervisors at a counselling service who review counsellors’ recorded sessions.\n\nThe question\n\nCan a small open language model, run on a service’s own GPU so transcripts stay in house, label sessions as well as larger models that are only prompted?\n\nMy role\n\nResearch project, with a supervisor and an associate supervisor. I chose the question, designed the experiments and the evaluation, made the main decisions on protocols, labels and scope, audited the training labels and analysed the results. The datasets, coding scheme, code groups, original prompts and human labels came from published work.\n\nWhat I found\n\n\nFine-tuned, the model matched most larger prompted models on counsellor codes, but its client coding got worse.\nEight coded sessions from the test’s own setting helped more than any training method I tried.\nMuch of the client error is consistent with training labels that call a lot of change talk neutral.\n\n\nSkills\n\nLLM fine-tuning (LoRA), evaluation design, synthetic and self-labelled data, reward training (GRPO), label and leakage audits, bootstrap intervals"
+  },
+  {
+    "objectID": "projects/thesis-mi-coding.html#ch-why",
+    "href": "projects/thesis-mi-coding.html#ch-why",
+    "title": "Labelling counselling sessions with a small in-house model",
+    "section": "Why this matters",
+    "text": "Why this matters\n\nCould a small model on a service’s own computer take over the slow work of coding sessions?\n\nMotivational interviewing (MI) is a counselling style that helps people change a behaviour, such as quitting smoking. Counsellors get better with feedback on their recorded sessions, and that feedback rests on coding: a trained coder labels every utterance with one of 36 codes, 19 for counsellors and 17 for clients. Client codes separate talk towards change (“change talk”), against it (“sustain talk”) and neither (“neutral”). Transcribing and coding one 30-minute session takes about 3.5 hours of expert time, by a published estimate, so such feedback is hard to scale.\n\nInvented example. No real transcript text appears here.\n\n\n\n\n\n\n\nSpeaker\nUtterance (invented example)\nCode\n\n\n\n\nCounsellor\n“What worries you about your smoking?”\nOpen question\n\n\nClient\n“Smoking leaves me puffed on the stairs.”\nChange talk\n\n\nClient\n“But it is the only thing that settles my nerves.”\nSustain talk\n\n\n\nThe strongest published automatic coder relies on commercial cloud models, which would take confidential transcripts off site and can change without notice. A small open model on the service’s own GPU keeps transcripts in house: private in practice, though without a formal guarantee. So I asked whether such a model, fine-tuned (trained further on labelled examples), can code as well as larger models that are only prompted, with instructions and at most a few solved examples.\nMy main model was Qwen3.5-9B (9 billion parameters), fine-tuned with LoRA, which trains small add-on weights instead of the whole model. It learned from HLQC, captions of ten filmed counselling demonstrations coded by a published team, and was tested on ten typed sessions between an MI chatbot and people who smoke. The main score, macro-F1, averages a 0-to-1 score over the codes, so rare codes count as much as common ones.\n\nThe answer had to be something a service could run itself and act on."
+  },
+  {
+    "objectID": "projects/thesis-mi-coding.html#ch-codes",
+    "href": "projects/thesis-mi-coding.html#ch-codes",
+    "title": "Labelling counselling sessions with a small in-house model",
+    "section": "Rare codes, and reasons a supervisor could check March to October 2026",
+    "text": "Rare codes, and reasons a supervisor could check March to October 2026\n\nWould fine-tuning fix the rare codes, and would a reason before each code make the codes easier to trust?\n\nMy literature review found three gaps in automatic coding: rare codes, trust, and the cost of labelled data. In my training data, 19 of the 36 codes have fewer than 20 examples, and 4 have none. Accuracy hides this, because frequent codes dominate it. Scored the published coder’s way, my fine-tuned model beat the published GPT-4.1 system on counsellor accuracy (72% against 68%) but not on macro-F1 (0.39 against 0.42).\nFine-tuning lifted counsellor macro-F1 from 0.45 (prompted with examples) to 0.53, but the gain came from the well-represented codes; the rare codes did not improve. Client macro-F1 fell from 0.57 to 0.46, which I come back to below.\n\n\nI expected\n\nTraining the model to give a reason before each code, the centre of my proposal, would close the trust gap.\n\nThe evidence showed\n\nModels trained on reasons GPT-4o had written coded worse than models trained on codes alone, while asking an untrained model to reason first helped. Those reasons were written with the correct label known, so they may justify a label rather than work it out.\n\nSo I\n\nTried reward training instead, so that reasoning which reaches the right code is reinforced rather than copied.\n\n\n\nReward training (GRPO, a reinforcement-learning method that samples eight answers to each prompt and reinforces the better ones) drew level with plain fine-tuning but never beat it, in any answer structure I tried. The final runs showed why: for about 90% of prompts, all eight answers earned the same reward, leaving almost nothing to learn from. A later check traced this to overconfidence: the fine-tuned model’s average confidence was 0.95 when it was right 65% of the time.\nA swap test, fixed before any run, replaced each reason with one written for an utterance with a different code: 92% of the trained model’s counsellor codes changed, 91% to the code the swapped reason named (14% by chance). I reported this as the code depending on its reason, not as a verdict on the reasons’ quality, which no MI expert had checked.\n\nCopied reasons cost accuracy (0.03 counsellor macro-F1 in the final runs), and reward training had almost nothing to learn from. A code-only model can still give a reason when asked, at no cost in macro-F1."
+  },
+  {
+    "objectID": "projects/thesis-mi-coding.html#ch-data",
+    "href": "projects/thesis-mi-coding.html#ch-data",
+    "title": "Labelling counselling sessions with a small in-house model",
+    "section": "Not enough labelled data September to October 2026",
+    "text": "Not enough labelled data September to October 2026\n\nCould the model improve without experts coding more sessions?\n\nExpert coding is the expensive part, so first I tried to get more training labels without it.\n\nLarger models as labellers. A larger prompted model would label 165 unlabelled chatbot sessions only if it beat my model by a margin fixed in advance on two held-out training sessions. None did (they scored 0.03 to 0.08 lower, against a required lead of 0.12), so my model labelled them itself.\nSelf-labelled sessions. It kept only labels that its three training runs agreed on with high confidence. Counsellor macro-F1 fell by 0.04, then 0.05 after a second round, as the kept labels piled onto a few frequent codes: the overconfident model only confirmed what it already knew.\nSynthetic sessions. A larger open model wrote short coded excerpts, drawing rare codes three times as often. They lifted client macro-F1 by 0.08 to 0.11, but a plain change of training settings (a lower learning rate, two epochs instead of three) gave +0.07, and no synthetic set beat that reliably.\n\n\n\n\nMy thesis · Oct 2026 Self-labelled data: five frequent codes cover 61% of the human counsellor labels, but 99% and 100% of the self-labelled ones.\n\n\nThe last route used real data. I added eight coded sessions from the test’s own setting to training and tested on the other two, five times over so that every test session was tested once; this stands for a service that has coded a few of its own sessions. It gave the largest gains of any setting: +0.09 on counsellor codes and +0.13 on client codes. With these sessions in, synthetic sessions made no reliable difference, and the same sessions used only as examples in the prompt helped far less.\n\nNone of the shortcuts beat eight real sessions from the right setting."
+  },
+  {
+    "objectID": "projects/thesis-mi-coding.html#ch-fair",
+    "href": "projects/thesis-mi-coding.html#ch-fair",
+    "title": "Labelling counselling sessions with a small in-house model",
+    "section": "Results I could not trust yet August to October 2026",
+    "text": "Results I could not trust yet August to October 2026\n\nWhen a score moves, is it the method, luck or the yardstick?\n\nThree surprises made me check results before believing them.\nA result that vanished. The coder answers in two steps, a group of codes and then a code within it. In training, the second step saw the correct group; in use, it sees the model’s own guess. I tried three training schedules that fed it predicted groups instead, with a matched control. A repeat with only the random seed changed reversed the order of the set-ups: the seed alone moved one by 0.080, more than the 0.034 gap between them, so the claim was withdrawn. In the final runs, every fine-tuned setting ran with three seeds, and a difference counted as reliable only if its 95% interval, from resampling whole sessions, excluded zero and at least two seeds agreed on its direction.\nA yardstick that penalised correct coding. Choosing a labeller raised a puzzle: larger models looked weak on HLQC’s labels yet strong on the real test. Audits found why. HLQC’s coders use “filler” as a catch-all, its captions are noisy, and on sessions shared with an expert-coded corpus, its labels call 60% of the expert’s change talk neutral, about twice a second expert’s rate. A model that follows the coding manual loses points against such labels.\n\n\n\nMy thesis · Oct 2026 The label audit on shared turns: of 62 client turns an expert coded as change or sustain talk, the training labels call 40 neutral.\n\n\nThen the audits turned to the test: 194 near-copies of test utterances left the unlabelled sessions, and choices made with test scores in view were rebuilt from training data or disclosed. After a review of five possible test protocols against seven written criteria, I decided to report two equally: HLQC alone, like a service with no coded sessions, and HLQC plus eight sessions from the test’s setting, like a service that has coded a few.\n\n\nRelabel the noisy training labels?\n\nWhen\n\n7 October 2026, after the label audit\n\nOptions on record\n\nRelabel the training set, including 77 changes from “filler” to “facilitate” · keep the released labels and fix six group-code contradictions as a side test\n\nWhat I chose\n\nKeep the labels as released\n\nWhy\n\nOne person’s relabelling has no second coder and no agreement measure, and results would stop being comparable.\n\nWhat it cost\n\nWithout relabelled data, the client-code drop could only be called consistent with the labels, not caused by them.\n\nWhat happened next\n\nThe side test moved scores by −0.01 on counsellor codes and +0.04 on client codes, neither reliable.\n\nEvidence\n\nThe label audit above; my thesis, October 2026\n\n\n\n\nA bug. Late in the project, one model’s fine-tuned results looked odd to me, so I asked for a debugging pass on its training. Each training target had ended with the wrong end token, which showed as a starting loss worse than random guessing and spikes in the gradients. After the fix, its counsellor macro-F1 rose from 0.35 to 0.50. I reported both versions.\n\nThe final comparison changed one setting at a time from a default, under a reliability rule fixed before the runs."
+  },
+  {
+    "objectID": "projects/thesis-mi-coding.html#ch-adds",
+    "href": "projects/thesis-mi-coding.html#ch-adds",
+    "title": "Labelling counselling sessions with a small in-house model",
+    "section": "What it adds",
+    "text": "What it adds\n\n\n\n\nMy thesis · Oct 2026 Twenty settings from the final runs, each against its own reference: change in macro-F1 with 95% intervals; filled dots are reliable differences. Eight sessions from the test’s setting give the largest gains.\n\n\n\n\nA private option, close on counsellor codes. Fine-tuned, a model small enough for one GPU reached counsellor macro-F1 0.53, level with most larger prompted models; only Gemma-4-31B (0.60) stayed reliably ahead. A prompted model of similar size, Gemma-4-12B, did as well on counsellor codes and better on client codes, so small models a service can run itself are already close on counsellor behaviour.\nPractical advice. Of the options I tested, coding a few of its own sessions may be the most effective way for a service to improve a coder it runs itself.\nA split of work, untested with practitioners. Session scores from the model’s codes tracked human ones for reflections per question (intraclass correlation 0.87, where 1 is perfect agreement) and the share of open questions (0.82), but not for complex reflections (−0.13). The model could supply those counts while a person reviews emphasize control, change talk and complex reflections, with the codes used for feedback under human review, not decisions about a counsellor.\nA warning about labels. A model adopts its coders’ habits: trained on HLQC, it coded 74% of another corpus’s change talk as neutral, which would make counsellors look worse at evoking it. A service’s own coders need training to reliability and a check against an outside standard.\nA reusable evaluation recipe. Three seeds, a reliability rule fixed in advance, whole-session resampling, one change at a time, label and leakage audits, and a list of the choices earlier test scores informed."
+  },
+  {
+    "objectID": "projects/thesis-mi-coding.html#ch-next",
+    "href": "projects/thesis-mi-coding.html#ch-next",
+    "title": "Labelling counselling sessions with a small in-house model",
+    "section": "Limits and what I would do next",
+    "text": "Limits and what I would do next\nThe test had ten sessions, with a chatbot as the counsellor, in typed English, and almost none of the behaviour MI advises against, which a supervisor would most need to catch. The labels came from one team of trained non-experts, the method comparisons used one main model, and some design choices drew on earlier test scores, which I disclosed. The eight added sessions differ from HLQC in both setting and coding round, so I cannot say which of the two produced the gain.\nThe thesis does not include the runs that would separate these causes, such as training on the eight sessions alone, reasons written without the label, and reward training with a stronger learning signal. Before any service relied on the split of work, it would need a study with supervisors.\n\nRole. Research project, with a supervisor and an associate supervisor at Monash University. Data. Published MI research corpora: HLQC for training, MIV6.3A (typed chatbot sessions) for testing, and others for transfer and overlap checks. No transcript text appears on this page. Tools. Python, LoRA adapters, vLLM and Ollama, on NVIDIA A100 40 GB GPUs in a university cluster, one GPU per run of the small model. Built in. Minor thesis, Master of Data Science, Monash University, Semesters 1 and 2, 2026. Not shown. Code, generated data and transcript text."
+  },
+  {
+    "objectID": "projects/tutoring-routing-rule.html",
+    "href": "projects/tutoring-routing-rule.html",
+    "title": "Online maths tutoring: deciding who gets extra practice",
+    "section": "",
+    "text": "For\n\nAn online maths platform deciding what each learner sees next.\n\nThe question\n\nCan a predicted chance of answering correctly decide when a learner gets extra practice, and at what cut-off?\n\nWhat I did and decided\n\nI paired the prediction with one transparent routing rule and mapped who it affects: students, teachers, the platform and policy-makers. In the demo I judged the model by the share of wrong answers it caught, not accuracy, because the rule exists to find learners who will answer wrongly.\n\nSkills\n\nStakeholder mapping, business case, logistic regression (R), metric choice, decision thresholds"
+  },
+  {
+    "objectID": "projects/tutoring-routing-rule.html#ch-context",
+    "href": "projects/tutoring-routing-rule.html#ch-context",
+    "title": "Online maths tutoring: deciding who gets extra practice",
+    "section": "The situation",
+    "text": "The situation\nMost online learning platforms deliver content in a fixed order, so a learner who is about to fail gets the same next problem as one who has mastered the skill. Teachers need to see which students need help and why, and a black-box score does not tell them. The task asked for a data science project in one of seven fields: a proposal in August, then a full report with an R demo on real data in October. I chose education."
+  },
+  {
+    "objectID": "projects/tutoring-routing-rule.html#ch-did",
+    "href": "projects/tutoring-routing-rule.html#ch-did",
+    "title": "Online maths tutoring: deciding who gets extra practice",
+    "section": "What I did",
+    "text": "What I did\nMy proposal routed a learner to remedial practice when the predicted chance of a correct answer was low, and to new material otherwise. For the demo I used the public ASSISTments 2009-2010 data (525,534 answers to maths problems). I ran the draft code on the full file, replaced its illustrative figures with computed ones and added filters for zero or negative response times and blank skill names (442,160 rows left). A logistic regression on four inputs (earlier accuracy on the skill, response time, attempts and hint use) gave the probability the rule acts on.\n\n\n\nMy slide · Oct 2025 The routing rule I pitched."
+  },
+  {
+    "objectID": "projects/tutoring-routing-rule.html#ch-shows",
+    "href": "projects/tutoring-routing-rule.html#ch-shows",
+    "title": "Online maths tutoring: deciding who gets extra practice",
+    "section": "What it shows",
+    "text": "What it shows\nOn 88,432 test answers (a random 20% of rows), accuracy was 89.3% against 69.7% for always guessing “correct”, yet the default 0.5 cut-off caught only 65% of wrong answers. Raising it to 0.7 caught 74%, at the cost of sending 4,529 of 61,667 correct answers to practice. The demo illustrates the method only: attempts and hint use are recorded while the learner answers the problem being predicted, after the rule would fire. A sounder version would build those inputs from earlier problems, split by student, check that predicted chances match observed rates and set the cut-off from stated error costs, before the A/B test I proposed.\nWhat a platform can take from this is the shape of the decision: one predicted chance, one visible cut-off, and a trade-off teachers can see, between catching more struggling learners and holding back ones who were ready to move on.\n\nRole. Solo. I framed the problem, designed the routing rule, directed the demo build and checked it against the real data. Tools. R (data.table, dplyr, tidyr, ggplot2, corrplot), Canva and AI assistants, including ChatGPT. Built in. Foundations of data science, Monash University, Semester 2 2025. Not shown. Code and report (reusable task)."
+  },
+  {
+    "objectID": "skills.html",
+    "href": "skills.html",
+    "title": "Skills",
+    "section": "",
+    "text": "Fine-tuning and evaluating language models\n\n\nA small open model fine-tuned with LoRA, then with reward training (GRPO), and compared fairly with larger prompted models, dead ends included.\nCounselling-session coder (thesis)\n\n\n\n\nTraining with little labelled data\n\n\nLarger models as labellers, self-labelled and synthetic sessions, each judged against a bar set in advance; eight real sessions from the right setting beat them all.\nCounselling-session coder (thesis)\n\n\n\n\nRecommender systems and ensembles\n\n\nEight models stacked over 26 leaderboard submissions, with the combiner trained out-of-fold.\nRatings recommender\n\n\n\n\nText classification\n\n\nTF-IDF with logistic regression against recurrent networks, and forum posts classified in R with feature selection.\narXiv classifiers and topics · Forum-post classifier\n\n\n\n\nTopic modelling\n\n\nResearch themes mapped from arXiv abstracts with LDA.\narXiv classifiers and topics\n\n\n\n\nForecasting with Spark MLlib\n\n\nA forecast of free parking bays trained in Spark, then served live from a stream.\nLive parking forecast\n\n\n\n\nEvaluating large language models\n\n\nMinimal-pair and omission prompts to probe two chatbots for bias.\nChatbot bias probes"
+  },
+  {
+    "objectID": "skills.html#machine-learning-nlp",
+    "href": "skills.html#machine-learning-nlp",
+    "title": "Skills",
+    "section": "",
+    "text": "Fine-tuning and evaluating language models\n\n\nA small open model fine-tuned with LoRA, then with reward training (GRPO), and compared fairly with larger prompted models, dead ends included.\nCounselling-session coder (thesis)\n\n\n\n\nTraining with little labelled data\n\n\nLarger models as labellers, self-labelled and synthetic sessions, each judged against a bar set in advance; eight real sessions from the right setting beat them all.\nCounselling-session coder (thesis)\n\n\n\n\nRecommender systems and ensembles\n\n\nEight models stacked over 26 leaderboard submissions, with the combiner trained out-of-fold.\nRatings recommender\n\n\n\n\nText classification\n\n\nTF-IDF with logistic regression against recurrent networks, and forum posts classified in R with feature selection.\narXiv classifiers and topics · Forum-post classifier\n\n\n\n\nTopic modelling\n\n\nResearch themes mapped from arXiv abstracts with LDA.\narXiv classifiers and topics\n\n\n\n\nForecasting with Spark MLlib\n\n\nA forecast of free parking bays trained in Spark, then served live from a stream.\nLive parking forecast\n\n\n\n\nEvaluating large language models\n\n\nMinimal-pair and omission prompts to probe two chatbots for bias.\nChatbot bias probes"
+  },
+  {
+    "objectID": "skills.html#statistics-experiments",
+    "href": "skills.html#statistics-experiments",
+    "title": "Skills",
+    "section": "Statistics & experiments",
+    "text": "Statistics & experiments\n\n\nEvaluation design\n\n\nThree seeds, one change at a time, and a reliability rule fixed before the final runs.\nCounselling-session coder (thesis)\n\n\n\n\nChoosing the metric for the decision\n\n\nMacro-F1 for rare codes, struggling students caught for a tutoring rule, and a high F1 traced to a model that predicted one class.\nCounselling-session coder (thesis) · Tutoring routing rule · Forum-post classifier\n\n\n\n\nValidation that matches deployment\n\n\nOut-of-fold predictions for a stacked model, and leakage removed before a score was trusted.\nRatings recommender · Counselling-session coder (thesis)\n\n\n\n\nHypothesis tests\n\n\nA rank-based test of self-ratings against logged behaviour, chosen after looking at a skewed distribution.\nSelf-ratings against logs\n\n\n\n\nResampling and agreement statistics\n\n\nSession-level bootstrap intervals and intraclass correlation between model and human coding.\nCounselling-session coder (thesis)"
+  },
+  {
+    "objectID": "skills.html#data-engineering",
+    "href": "skills.html#data-engineering",
+    "title": "Skills",
+    "section": "Data engineering",
+    "text": "Data engineering\n\n\nPySpark and Spark SQL\n\n\nParking-sensor records profiled at the scale of 72.9 million rows, and one report proved identical in Spark SQL and the DataFrame API.\n72.9 million records in Spark\n\n\n\n\nQuery performance\n\n\nSpark UI evidence, and a caching speed-up re-measured with its fill cost counted.\n72.9 million records in Spark\n\n\n\n\nStreaming\n\n\nA trained model served on a Kafka stream with Spark Structured Streaming, feeding a live dashboard.\nLive parking forecast\n\n\n\n\nSQL\n\n\nOracle SQL written by hand against data I could not see, tested with data built to tell two readings of a requirement apart.\nSQL for a database I could not see\n\n\n\n\nDatabase design\n\n\nA booking database taken from a written brief to third normal form, with assumptions written down where the brief was silent.\nCruise database design\n\n\n\n\nPython\n\n\nPlain Python written by hand to parse game records, and pandas pipelines for cleaning and merging.\nChess records in plain Python · Cleaning food-delivery orders · JSON and XML merge\n\n\n\n\nBuilding with AI coding tools\n\n\nA streaming pipeline, a cleaning pipeline, a recommender and an interactive app built with Claude Code, Cursor and Claude from my specification, with each stage checked against the data.\nLive parking forecast · Cleaning food-delivery orders · Ratings recommender · Lethal Links"
+  },
+  {
+    "objectID": "skills.html#data-cleaning-quality",
+    "href": "skills.html#data-cleaning-quality",
+    "title": "Skills",
+    "section": "Data cleaning & quality",
+    "text": "Data cleaning & quality\n\n\nDirty-data repair\n\n\nOne error per row: rule- and model-based fixes, with every change logged.\nCleaning food-delivery orders\n\n\n\n\nOutlier detection\n\n\nOutlier rules compared on model residuals before one was chosen, including a first cut that flagged fewer rows than the final rule.\nCleaning food-delivery orders\n\n\n\n\nProfiling before analysis\n\n\nEvery record behind a surprising result profiled, and integrity checks built in Tableau before any chart.\n72.9 million records in Spark · Checks in Tableau\n\n\n\n\nMerging messy sources\n\n\nJSON and XML exports matched on type before de-duplication, with location taken from coordinates (team work).\nJSON and XML merge\n\n\n\n\nLabel and leakage audits\n\n\nTraining labels audited and overlaps between training and test data removed.\nCounselling-session coder (thesis) · Ratings recommender"
+  },
+  {
+    "objectID": "skills.html#visualisation-storytelling",
+    "href": "skills.html#visualisation-storytelling",
+    "title": "Skills",
+    "section": "Visualisation & storytelling",
+    "text": "Visualisation & storytelling\n\n\nDesigning for the reader\n\n\nFourteen hand-drawn chart ideas filtered by what regional drivers can read.\nLethal Links\n\n\n\n\nInteractive apps and maps\n\n\nAn R Shiny and Leaflet app that runs in the browser, and a D3.js tree with linked highlighting.\nLethal Links · D3 species tree\n\n\n\n\nTableau\n\n\nExploration, and integrity checks before analysis.\nLethal Links · Checks in Tableau\n\n\n\n\nLive dashboards\n\n\nA dashboard fed by a Kafka stream.\nLive parking forecast\n\n\n\n\nExplaining statistics\n\n\nMind maps and recap timelines for weekly peer-led statistics sessions.\nTeaching"
+  },
+  {
+    "objectID": "skills.html#ux-research-product",
+    "href": "skills.html#ux-research-product",
+    "title": "Skills",
+    "section": "UX research & product",
+    "text": "UX research & product\n\n\nInterviews\n\n\nA guide with a reason beside every prompt, and an unplanned probe that surfaced a product mechanic.\nUser interview\n\n\n\n\nFrom findings to concepts\n\n\nAn affinity diagram, “How might we” questions and two feature concepts with their trade-offs.\nFrom accounts to concepts\n\n\n\n\nSuccess metrics\n\n\nQuality metrics and acceptance thresholds for a campus energy app.\nSuccess metrics\n\n\n\n\nStakeholders and the business case\n\n\nA routing rule framed around who acts on it and what a missed student costs.\nTutoring routing rule\n\n\n\n\nField research\n\n\nStakeholder interviews and field-visit analysis for public-service design, and two years of UI/UX work.\nAbout"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/projects/thesis-mi-coding.html",
+      "/projects/lethal-links.html",
+      "/projects/food-delivery-cleaning.html",
+      "/projects/parking-forecast-streaming.html",
+      "/projects/recommender-stacking.html",
+      "/projects/run-monash-sql.html",
+      "/projects/parking-batch-spark.html",
+      "/projects/user-interview.html",
+      "/projects/forum-post-classifier.html",
+      "/projects/python-chess-records.html",
+      "/projects/self-report-vs-logs.html",
+      "/projects/tableau-data-checks.html",
+      "/projects/d3-species-tree.html",
+      "/projects/chatbot-bias-probes.html",
+      "/projects/arxiv-topic-models.html",
+      "/projects/tutoring-routing-rule.html",
+      "/projects/flickr-json-xml-merge.html",
+      "/projects/design-concepts-hmw.html",
+      "/projects/success-metrics-quality-plan.html",
+      "/projects/database-design-cruise.html"
+    ]
+  },
+  {
+    "listing": "/projects/index.html",
+    "items": [
+      "/projects/thesis-mi-coding.html",
+      "/projects/lethal-links.html",
+      "/projects/food-delivery-cleaning.html",
+      "/projects/parking-forecast-streaming.html",
+      "/projects/parking-batch-spark.html",
+      "/projects/recommender-stacking.html",
+      "/projects/run-monash-sql.html",
+      "/projects/user-interview.html",
+      "/projects/forum-post-classifier.html",
+      "/projects/python-chess-records.html",
+      "/projects/self-report-vs-logs.html",
+      "/projects/tableau-data-checks.html",
+      "/projects/d3-species-tree.html",
+      "/projects/chatbot-bias-probes.html",
+      "/projects/arxiv-topic-models.html",
+      "/projects/tutoring-routing-rule.html",
+      "/projects/flickr-json-xml-merge.html",
+      "/projects/design-concepts-hmw.html",
+      "/projects/success-metrics-quality-plan.html",
+      "/projects/database-design-cruise.html"
+    ]
+  }
+]
