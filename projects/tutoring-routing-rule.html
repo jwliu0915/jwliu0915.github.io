@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,18 +150,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Can a predicted chance of answering correctly decide when a learner gets extra practice, and at what cut-off?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Paired the prediction with one transparent routing rule, mapped who it affects, and judged the demo by the share of wrong answers caught, not accuracy.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">74%</span> of wrong answers caught at a 0.7 cut-off, up from 65% at 0.5, at the cost of sending some correct answers to practice.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 An online maths platform deciding what each learner sees next.
-</dd>
-<dt>The question</dt>
-<dd>
-Can a predicted chance of answering correctly decide when a learner gets extra practice, and at what cut-off?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-I paired the prediction with one transparent routing rule and mapped who it affects: students, teachers, the platform and policy-makers. In the demo I judged the model by the share of wrong answers it caught, not accuracy, because the rule exists to find learners who will answer wrongly.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -172,11 +178,11 @@ Stakeholder mapping, business case, logistic regression (R), metric choice, deci
 <div class="case">
 <section id="ch-context" class="level2">
 <h2 data-anchor-id="ch-context">The situation</h2>
-<p>Most online learning platforms deliver content in a fixed order, so a learner who is about to fail gets the same next problem as one who has mastered the skill. Teachers need to see which students need help and why, and a black-box score does not tell them. The task asked for a data science project in one of seven fields: a proposal in August, then a full report with an R demo on real data in October. I chose education.</p>
+<p>Most online learning platforms deliver content in a fixed order, so a learner who is about to fail gets the same next problem as one who has mastered the skill. Teachers need to see which students need help and why, and a black-box score does not tell them. The task asked for a data science project in one of seven fields: a proposal, then a full report with an R demo on real data. I chose education.</p>
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>My proposal routed a learner to remedial practice when the predicted chance of a correct answer was low, and to new material otherwise. For the demo I used the public <a href="https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010">ASSISTments 2009-2010 data</a> (525,534 answers to maths problems). I ran the draft code on the full file, replaced its illustrative figures with computed ones and added filters for zero or negative response times and blank skill names (442,160 rows left). A logistic regression on four inputs (earlier accuracy on the skill, response time, attempts and hint use) gave the probability the rule acts on.</p>
+<p>My proposal routed a learner to remedial practice when the predicted chance of a correct answer was low, and to new material otherwise; it also mapped who the rule affects: students, teachers, the platform and policy-makers. For the demo I used the public <a href="https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010">ASSISTments 2009-2010 data</a> (525,534 answers to maths problems). I ran the draft code on the full file, replaced its illustrative figures with computed ones and added filters for zero or negative response times and blank skill names (442,160 rows left). A logistic regression on four inputs (earlier accuracy on the skill, response time, attempts and hint use) gave the probability the rule acts on.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/img/tutoring-routing-rule/routing-rule-flowchart.png" class="img-fluid figure-img" alt="Flowchart. Student encounters new problem. A diamond reads Predict P(correct) using model. If P is below 0.7, the path leads to Remedial Practice; if P is 0.7 or above, to New Content (Challenge)."></p>
@@ -186,7 +192,7 @@ Stakeholder mapping, business case, logistic regression (R), metric choice, deci
 </section>
 <section id="ch-shows" class="level2">
 <h2 data-anchor-id="ch-shows">What it shows</h2>
-<p>On 88,432 test answers (a random 20% of rows), accuracy was 89.3% against 69.7% for always guessing “correct”, yet the default 0.5 cut-off caught only 65% of wrong answers. Raising it to 0.7 caught 74%, at the cost of sending 4,529 of 61,667 correct answers to practice. The demo illustrates the method only: attempts and hint use are recorded while the learner answers the problem being predicted, after the rule would fire. A sounder version would build those inputs from earlier problems, split by student, check that predicted chances match observed rates and set the cut-off from stated error costs, before the A/B test I proposed.</p>
+<p>On 88,432 test answers (a random 20% of rows), accuracy was 89.3% against 69.7% for always guessing “correct”, yet the default 0.5 cut-off caught only 65% of wrong answers, the ones the rule exists to find. Raising it to 0.7 caught 74%, at the cost of sending 4,529 of 61,667 correct answers to practice. The demo illustrates the method only: attempts and hint use are recorded while the learner answers the problem being predicted, after the rule would fire. A sounder version would build those inputs from earlier problems, split by student, check that predicted chances match observed rates and set the cut-off from stated error costs, before the A/B test I proposed.</p>
 <p>What a platform can take from this is the shape of the decision: one predicted chance, one visible cut-off, and a trade-off teachers can see, between catching more struggling learners and holding back ones who were ready to move on.</p>
 <div class="footer-strip">
 <p><strong>Role.</strong> Solo. I framed the problem, designed the routing rule, directed the demo build and checked it against the real data. <strong>Tools.</strong> R (data.table, dplyr, tidyr, ggplot2, corrplot), Canva and AI assistants, including ChatGPT. <strong>Built in.</strong> Foundations of data science, Monash University, Semester 2 2025. <strong>Not shown.</strong> Code and report (reusable task).</p>

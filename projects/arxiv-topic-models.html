@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -149,18 +149,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Can a paper’s title or abstract tell whether it belongs to computational linguistics, and what themes appear when nobody labels the papers?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Compared a keyword model with a simple neural network in eight set-ups, judged on F1, then fitted topic models to 1,000 and 20,000 abstracts.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">F1 0.92</span> at best for the keyword model, which beat the neural network in all four pairings. Topics turned specific only with 20,000 abstracts.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 Analysts who need to sort or summarise a large collection of documents.
-</dd>
-<dt>The question</dt>
-<dd>
-Can a paper’s title or abstract tell whether it belongs to computational linguistics, and what themes appear when nobody labels the papers?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-I compared logistic regression on TF-IDF weights (which favour words common in one paper but rare overall) with a simple recurrent neural network (RNN), which reads words in order. I judged on F1, which balances false alarms against misses, because accuracy misleads when one class dominates.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -171,11 +177,11 @@ Text classification, TF-IDF and logistic regression, RNNs in PyTorch, topic mode
 <div class="case">
 <section id="ch-context" class="level2">
 <h2 data-anchor-id="ch-context">The situation</h2>
-<p>Sorting a large pile of documents raises two questions: which group each one belongs to, and what is in the pile. I had titles and abstracts of computer-science papers from arXiv, an open archive of research papers, each labelled computational linguistics (computing with human language), human-computer interaction or machine learning; 72.3% of the test papers were computational linguistics. The task asked for a classifier for that label, a neural network against a statistical model in eight set-ups, and for topic models that find themes without labels.</p>
+<p>I had titles and abstracts of computer-science papers from arXiv, an open archive of research papers, each labelled computational linguistics (computing with human language), human-computer interaction or machine learning; 72.3% of the test papers were computational linguistics. The task asked for a classifier for that label, tested in eight set-ups, and for topic models that find themes without labels.</p>
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>I used one spaCy cleaning recipe (word roots, common filler words removed) for every set-up, and trained each model on titles or abstracts, from 1,000 or all 217,058 papers. For themes I fitted LDA topic models (latent Dirichlet allocation, which groups words that tend to appear together): single words with 10 topics, and single words plus frequent word pairs with 20, each on 1,000 and 20,000 abstracts.</p>
+<p>I compared logistic regression on TF-IDF weights (which favour words common in one paper but rare overall) with a simple recurrent neural network (RNN), which reads words in order. I judged on F1, which balances false alarms against misses, because accuracy misleads when one class dominates. I used one spaCy cleaning recipe (word roots, common filler words removed) for every set-up, and trained each model on titles or abstracts, from 1,000 or all 217,058 papers. For themes I fitted LDA topic models (latent Dirichlet allocation, which groups words that tend to appear together): single words with 10 topics, and single words plus frequent word pairs with 20, each on 1,000 and 20,000 abstracts.</p>
 <div class="wide">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -188,7 +194,7 @@ Text classification, TF-IDF and logistic regression, RNNs in PyTorch, topic mode
 <section id="ch-shows" class="level2">
 <h2 data-anchor-id="ch-shows">What it shows</h2>
 <p>Logistic regression beat the RNN in all four pairings, best F1 0.921 on full abstracts, with a near tie on full titles (0.907 against 0.906, from a single RNN run). Since most papers carried the label, calling every paper positive already scores F1 0.839, and with 1,000 training papers logistic regression only just beat that (0.85 to 0.86), while both RNNs fell below it. Topics from 1,000 abstracts were generic; with 20,000, LDA found sub-fields nobody had labelled, such as graph neural networks, multimodal video and large language models. Limits: I never used the development set, word pairs and topic count changed together, and I judged topics by reading them, not by a score.</p>
-<p>For sorting documents like these, the simple keyword model was the better tool: it won every pairing, needs less computing than the RNN, and its weights can be read as keywords. Topic models were worth running for discovery, but only with enough text.</p>
+<p>For sorting documents like these, the simple keyword model was the better tool: it needs less computing than the RNN, and its weights can be read as keywords. Topic models were worth running for discovery, but only with enough text.</p>
 <div class="footer-strip">
 <p><strong>Role.</strong> Solo. <strong>Tools.</strong> Python, pandas, spaCy, scikit-learn, PyTorch, gensim, pyLDAvis, matplotlib. <strong>Built in.</strong> Data analysis for semi-structured data, Monash University, Semester 1 2026. <strong>Not shown.</strong> Code and the course dataset (reusable task).</p>
 </div>

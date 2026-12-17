@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,30 +150,28 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>How many bays will be free in each parking zone, predicted from traffic counts that share no key with the parking data?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Removed four cleaning rules nobody had asked for, chose the traffic-parking link by a like-for-like test, then ran the model on a live stream.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">5.7 bays</span> average miss after tuning; all 6,256 live forecasts matched batch ones exactly. The model mostly reads zone size and hour.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
-A city’s parking operations centre in a client scenario, which wants to know where bays will be free before drivers arrive.
-</dd>
-<dt>The question</dt>
-<dd>
-How many bays will be free in each parking zone, predicted from traffic counts that share no key with the parking data?
+A city’s parking operations centre (the client scenario) that wants free-bay forecasts before drivers arrive.
 </dd>
 <dt>My role</dt>
 <dd>
-Solo. I directed the build and checked each stage: I questioned four cleaning rules nobody had asked for, chose the join by a like-for-like test, and kept the live build to tools I had been taught, so I could explain it.
-</dd>
-<dt>How it moved</dt>
-<dd>
-<ol type="1">
-<li><a href="#ch-label">Four cleaning rules nobody had asked for came out</a></li>
-<li><a href="#ch-join">The join was chosen by a like-for-like test</a></li>
-<li><a href="#ch-live">The same model then ran on a live stream</a></li>
-</ol>
-</dd>
-<dt>Where it ended</dt>
-<dd>
-A tuned model whose forecasts miss by 5.7 bays on average, running live for every zone on a dashboard.
+Solo. I directed the build and checked each stage. I kept the live build to tools I had been taught, so I could explain it.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -287,7 +285,7 @@ The four-way comparison and the options as offered, 17 October
 </dl>
 </section>
 </div>
-<p>Gradient-boosted trees (GBT) beat a random forest (RMSE 15.96 against 16.19), and two-stage tuning (three-fold cross-validation, then a hold-out check) brought GBT to 11.52 (MAE 5.67). Training error fell to 5.15 while test error improved only slowly. In the untuned GBT, zone capacity (0.68) and hour (0.14) carry most of the feature importance.</p>
+<p>Gradient-boosted trees (GBT) beat a random forest (RMSE 15.96 against 16.19), and two-stage tuning (three-fold cross-validation, then a hold-out check) brought GBT to 11.52 (MAE 5.67). In the untuned GBT, zone capacity (0.68) and hour (0.14) carry most of the feature importance.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/img/parking-forecast-streaming/free-bays-by-zone-and-hour.png" class="img-fluid figure-img" alt="Heatmap of the share of bays free by hour of day on weekdays for the ten largest zones. Most zones are largely free overnight and fill from about 10:00. Queensberry is fullest around midday; Titles and Princes Theatre are fullest around 19:00 to 21:00."></p>
@@ -303,7 +301,7 @@ The four-way comparison and the options as offered, 17 October
 <div class="trying">
 <p>Can the saved model forecast every zone from a live stream, matching its batch answers?</p>
 </div>
-<p>I set the terms for this stage: tools I had been taught, and code plain enough to explain in a live demo. A producer replays the sensor files into Kafka (a message broker), one 15-minute slot every 5 seconds. Spark Structured Streaming (Spark for data that keeps arriving) rebuilds the model’s inputs: a 20-second window sliding every 5 seconds covers exactly the 15 to 60 minutes before each forecast, and a 30-second watermark (how long to wait for late records) decides when a window is final. Zone capacity comes from the full bay registry, as in training; the streamed week alone would have undercounted 28 of 37 zones. Nine queries run at once, feeding the dashboard.</p>
+<p>I set the terms for this stage: tools I had been taught, and code plain enough to explain in a live demo. A producer replays the sensor files into Kafka (a message broker), one 15-minute slot every 5 seconds. Spark Structured Streaming (Spark for data that keeps arriving) rebuilds the model’s inputs: a 20-second window sliding every 5 seconds covers exactly the 15 to 60 minutes before each forecast, and a 30-second watermark (how long to wait for late records) decides when a window is final. Zone capacity comes from the full bay registry, as in training; the streamed week alone would have undercounted 28 of 37 zones.</p>
 <div class="wide">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -312,7 +310,7 @@ The four-way comparison and the options as offered, 17 October
 </figure>
 </div>
 </div>
-<p>Recomputed in batch with the original feature logic, all 6,256 streamed forecasts matched exactly. Before the demo I worked through each concept behind it, from topics and micro-batches to watermarks and delivery guarantees, so I could explain it live.</p>
+<p>Recomputed in batch with the original feature logic, all 6,256 streamed forecasts matched exactly. Before the demo I worked through each concept behind it, from topics and micro-batches to watermarks and delivery guarantees.</p>
 <div class="so">
 <p>The model ran live with forecasts identical to batch; it still cannot tell zones apart by their traffic.</p>
 </div>

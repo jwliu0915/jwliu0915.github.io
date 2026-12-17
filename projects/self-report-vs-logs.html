@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,18 +150,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>In a university study of a video-networking tool, do people who rate themselves as question-askers take more speaking turns?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Joined survey self-ratings (1 to 5) to logged speaking turns, plotted the turns first and, as they were heavily skewed, chose Spearman’s correlation.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p>Self-ratings did not predict logged speaking turns, so I suggested prompting participation for everyone rather than predicting it from self-reported traits.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 A product team deciding how to get more people to speak up in sessions.
-</dd>
-<dt>The question</dt>
-<dd>
-In a university study of a video-networking tool, do people who rate themselves as question-askers take more speaking turns?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-I joined each participant’s survey self-rating of questioning style (1 to 5) to their logged speaking turns, and named country and gender identity as possible confounders. I plotted the turns before choosing a test: they were heavily right-skewed, so I chose Spearman’s correlation, which works on ranks and does not assume normally distributed data.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -176,7 +182,7 @@ Hypothesis testing, Spearman correlation, joining survey and log data, R (readxl
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>The trait was Questioningness, which the study’s data dictionary defines as a “tendency to ask questions in conversations”; the behaviour was speaking turns in the session logs. In R I joined the two sheets by participant code, dropped missing rows and ran the test at the 0.05 level.</p>
+<p>The trait was Questioningness, which the study’s data dictionary defines as a “tendency to ask questions in conversations”; the behaviour was speaking turns in the session logs. In R I joined the two sheets by participant code, dropped missing rows and ran Spearman’s correlation, which works on ranks, at the 0.05 level. I named country and gender identity as possible confounders.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/img/self-report-vs-logs/speaking-turns-histogram.png" class="img-fluid figure-img" alt="Histogram of Total_Segments, the number of speaking turns. The first bar, 0 to 11 turns, is by far the tallest at about 340; bars fall steeply through about 120, 90 and 60, then trail off in a long, low tail out to about 250 turns."></p>

@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,18 +150,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Can 25,276 records of the Swift Parrot be trusted before I chart them?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Built two charts to test what the data should guarantee: one ID per data source, and state labels that agree with coordinates.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p>Charts free of records that failed either test, with undated records kept everywhere but the time charts, and 2026 flagged as a part-year.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 Analysts charting when, where and from which data sources Swift Parrots are recorded.
-</dd>
-<dt>The question</dt>
-<dd>
-Can these 25,276 records be trusted before I chart them?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-Before any analysis I built two charts to test what the data should guarantee: one ID per data source, and state labels that agree with coordinates. I set aside the records that failed, and left undated records out of the time charts only, so they still count everywhere else.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -172,11 +178,11 @@ Tableau, data-quality checks, integrity tests between fields, maps for error che
 <div class="case">
 <section id="ch-context" class="level2">
 <h2 data-anchor-id="ch-context">The situation</h2>
-<p>The Atlas of Living Australia gathers records of Australian wildlife from citizen-science platforms, state wildlife atlases and museums. I was given 25,276 of its records of the Swift Parrot, an Australian parrot, extracted by teaching staff, with a note that some contained errors. The task was to find and handle those errors with charts in Tableau, then show when, where and from which sources the birds were recorded. Anyone reading those charts needs to know the records underneath can be trusted.</p>
+<p>The Atlas of Living Australia gathers records of Australian wildlife from citizen-science platforms, state wildlife atlases and museums. I was given 25,276 of its records of the Swift Parrot, an Australian parrot, extracted by teaching staff, with a note that some contained errors. The task was to find and handle those errors with charts in Tableau, then show when, where and from which sources the birds were recorded.</p>
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>I sorted a bar chart of how many distinct IDs each source name had, to test that every source had exactly one; where one did not, a second chart showed how its records split across the IDs. For the map I placed each record by its coordinates and coloured it by its state label, leaving out preserved museum specimens, whose locations the task warned may be inaccurate. A filter on the whole data source removed the records that failed, and I flagged the low 2026 count as a part-year, not a decline.</p>
+<p>I sorted a bar chart of how many distinct IDs each source name had, to test that every source had exactly one; where one did not, a second chart showed how its records split across the IDs. For the map I placed each record by its coordinates and coloured it by its state label, leaving out preserved museum specimens, whose locations the task warned may be inaccurate. A filter on the whole data source removed the records that failed. Undated records stayed out of the time charts only, so they still count everywhere else, and I flagged the low 2026 count as a part-year, not a decline.</p>
 <div class="wide">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -188,7 +194,7 @@ Tableau, data-quality checks, integrity tests between fields, maps for error che
 </section>
 <section id="ch-shows" class="level2">
 <h2 data-anchor-id="ch-shows">What it shows</h2>
-<p>After the checks, Victoria, Tasmania and New South Wales hold most of the records; May is the busiest month and February the quietest. Limits: I removed the failing records from every chart, though each had failed only one check; correcting that one field instead would have kept them, dates included. No chart combines place and month, so none shows migration on its own. Still, the charts no longer carry records that failed either test, and the part-year flag keeps 2026 from being read as a decline.</p>
+<p>After the checks, Victoria, Tasmania and New South Wales hold most of the records; May is the busiest month and February the quietest. Limits: I removed the failing records from every chart, though each had failed only one check; correcting that one field instead would have kept them, dates included. No chart combines place and month, so none shows migration on its own. Still, the charts no longer carry records that failed either test.</p>
 <div class="footer-strip">
 <p><strong>Role.</strong> Solo. <strong>Tools.</strong> Tableau. <strong>Data and licence.</strong> Atlas of Living Australia records, extracted and modified by teaching staff; licences vary by data provider (the largest here, eBird Australia, is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). I acknowledge the use of the Atlas of Living Australia (<a href="https://ror.org/018n2ja79" class="uri">https://ror.org/018n2ja79</a>). <strong>Built in.</strong> Data Exploration and Visualisation, Monash University, Semester 1 2026. <strong>Not shown.</strong> The workbook and data (reusable task).</p>
 </div>

@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,30 +150,28 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Which orders can be trusted to train the repairs, when any order may hide one error?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Used rows whose one error a simple check had already found as clean training data, logged every fix and compared five outlier rules.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">309</span> corrections, each logged and explained. The team kept a tighter outlier rule than my first pick.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
-A three-branch restaurant (a fictional client scenario) that needs its orders repaired, with every fix explained.
-</dd>
-<dt>The question</dt>
-<dd>
-Which orders can be trusted to train the repairs, when any order may hide one error? <em>Started as:</em> which fields are wrong, and how should each be fixed?
+A three-branch restaurant (a fictional client scenario) that needs its order data repaired.
 </dd>
 <dt>My role</dt>
 <dd>
-Team of 4. My part was the dirty-data file: the strategy, the corrections and the fix log. I also compared outlier rules and did the final merge. The group added the order-ID lookup for missing branch codes and the pre-cleaning dashboards, and picked the final outlier rule.
-</dd>
-<dt>How it moved</dt>
-<dd>
-<ol type="1">
-<li><a href="#ch-rule">Rows that failed a simple check became the training rows</a></li>
-<li><a href="#ch-evidence">A one-line “0 issues” message became a fix log</a></li>
-<li><a href="#ch-outliers">A fixed cut-off gave way to statistical outlier rules</a></li>
-</ol>
-</dd>
-<dt>Where it ended</dt>
-<dd>
-A repaired file with a log of all 309 corrections; the team’s final outlier rule replaced my first pick.
+Team of 4. Mine: the dirty-data strategy, corrections and fix log, the outlier comparison and the final merge. The group added the order-ID lookup and the pre-cleaning dashboards, and picked the final outlier rule.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -221,7 +219,7 @@ Python (pandas, NetworkX, scikit-learn), rule- and model-based repair, outlier d
 <p>Which orders can be trusted to teach the price and fee models?</p>
 </div>
 <p>A fictional restaurant with three branches needed its delivery orders repaired before it could rely on them. Our team of four received three files of orders, one with errors (the “dirty” file), one with missing values and one with outliers, and the task was to find and fix the problems in each. My part was the dirty file: 500 orders, each with at most one error, while some fields, the delivery fee among them, held none. Each branch sets its fee from the weekend flag, the time of day and the road distance, halved for loyalty members. So fixing a price or a loyalty flag needs price and fee models, and those models need rows that can be trusted.</p>
-<p>I started by asking a coding agent for a first pipeline. Within days it was training its models on rows the early checks had left untouched, as if passing those checks proved a row correct. I spent an afternoon rewriting my instructions to turn this around:</p>
+<p>I started by asking a coding agent for a first pipeline. Within days it was training its models on rows the early checks had left untouched, as if passing those checks proved a row correct. I rewrote my instructions to turn this around:</p>
 <div class="note-time">
 <p>“once we detect an anomaly for any row, we know the rest of the columns in this row are all correct … rows passing all the simple checks don’t mean they are ground truth”</p>
 <p><span class="src">My instruction to the coding agent, May 2026</span></p>
@@ -281,7 +279,7 @@ My eight versions of the instruction and the nine plans that followed
 <div class="trying">
 <p>Which delivery fees are outliers, and where should the cut-off fall?</p>
 </div>
-<p>In the outlier file only the delivery fee could be wrong. The first drafts compared each fee with the fee its branch model predicted, and dropped the orders whose gap (the residual) was in the top 4%: 20 orders, then 21.</p>
+<p>In the outlier file only the delivery fee could be wrong. The first drafts compared each fee with the fee its branch model predicted, and dropped the orders whose gap (the residual) was in the top 4%.</p>
 <div id="d-residuals-not-percentiles" class="decision">
 <section id="drop-a-fixed-share-or-let-the-residuals-set-the-cut-off" class="level3">
 <h3 data-anchor-id="drop-a-fixed-share-or-let-the-residuals-set-the-cut-off">Drop a fixed share, or let the residuals set the cut-off?</h3>
@@ -296,7 +294,7 @@ A 96th-percentile cut on the residual · rules that set the cut-off from the res
 </dd>
 <dt>What I chose</dt>
 <dd>
-Rules on the residuals: IQR fences (based on the quartiles) and the Hampel identifier (based on the median), then three more methods from the course: 3-sigma (mean plus or minus three standard deviations), chi-square scores (squared standard scores) and the local outlier factor (how isolated an order is from its neighbours on distance and fee).
+Rules on the residuals: IQR fences (based on the quartiles) and the Hampel identifier (based on the median), then three more: 3-sigma (mean plus or minus three standard deviations), chi-square scores (squared standard scores) and the local outlier factor (how isolated an order is from its neighbours on distance and fee).
 </dd>
 <dt>Why</dt>
 <dd>
@@ -324,7 +322,7 @@ My five-rule chart and comparison table, May 2026
 <figcaption><span class="prov">My chart · 27 May 2026</span> Two of my five rules on the same 500 orders. 3-sigma (left) flags 34 and draws a wide band; low fees on short trips stay grey. The Hampel rule (right) flags 40, including all 34.</figcaption>
 </figure>
 </div>
-<p>I then merged my part into the team notebook, where we dropped my switch between rules, and made sure the post-cleaning exploration covered the outlier file too. Our final version used Hampel.</p>
+<p>I then merged my part into the team notebook and made sure the post-cleaning exploration covered the outlier file too. Our final version used Hampel.</p>
 <div class="so">
 <p>The team’s final dirty-data file is byte for byte the one my pipeline produced.</p>
 </div>

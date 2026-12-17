@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,31 +150,28 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Predicting Amazon product ratings: when my validation score and the public leaderboard disagree, which should decide what I submit?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Tuned one hybrid model to a plateau, switched to stacking eight models, and rebuilt the stack out-of-fold when its validation score looked too good.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">0.74 stars</span> typical miss on the leaderboard (RMSE 0.740), against 0.804 for one tuned model. Better-looking validation numbers failed more than once.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 An online store deciding which products to recommend to each shopper.
 </dd>
-<dt>The question</dt>
-<dd>
-When validation and the leaderboard disagree, which score should decide what I submit? <em>Started as:</em> how accurate can one model get?
-</dd>
 <dt>My role</dt>
 <dd>
 Solo. I chose what to try, what to submit and which score to trust, and directed and checked each version.
-</dd>
-<dt>How it moved</dt>
-<dd>
-<ol type="1">
-<li><a href="#ch-hybrid">Two “improved” versions did worse and were rolled back</a></li>
-<li><a href="#ch-hybrid">De-duplicating helped validation, not the leaderboard</a></li>
-<li><a href="#ch-stack">At a plateau near 0.804, the work moved to stacking</a></li>
-<li><a href="#ch-stack">A gap between validation and leaderboard led me to rebuild the stack out-of-fold</a></li>
-</ol>
-</dd>
-<dt>Where it ended</dt>
-<dd>
-Eight models stacked under one combiner, with a typical miss of about 0.74 stars (public RMSE 0.740).
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -218,7 +215,7 @@ Recommender systems, stacked ensembles, out-of-fold validation, hyperparameter t
 <div class="trying">
 <p>How far can one model go, and is each change a real improvement?</p>
 </div>
-<p>A store recommends well only if it can predict how a shopper would rate products they have not rated. In this class competition I had 745,888 Amazon ratings by 2,000 users and had to predict 223,554 more, scored by RMSE (root mean squared error, roughly the typical miss in stars) on a public leaderboard. Nearly half the products had one rating, and 12.6% of test rows were new products.</p>
+<p>A store recommends well only if it can predict how a shopper would rate products they have not rated. In this class competition I had 745,888 Amazon ratings by 2,000 users and had to predict 223,554 more, scored by RMSE (root mean squared error, roughly the typical miss in stars) on a public leaderboard.</p>
 <p>My first build paired matrix factorisation (a short vector of tastes learned for each user and product) with a title-similarity model and scored 0.823. I asked for its method to be defended against a competing plan, moved tuning to Bayesian optimisation (a search guided by earlier results) and caught a full retrain that made only 2 passes over the data. Two “improved” versions did worse on the leaderboard, so I went back to the earlier one and later kept a production file apart from experiments. Longer training took it to 0.80368.</p>
 <div id="d-dedupe" class="decision">
 <section id="re-tune-the-de-duplicated-model-or-drop-it" class="level3">
@@ -246,7 +243,7 @@ The validation gain never reached the leaderboard.
 </dd>
 <dt>What happened next</dt>
 <dd>
-The re-tune fit its training data almost exactly (mean squared error 0.024), so I held it back and asked for early stopping; the early-stopped version also scored worse (0.81658).
+The re-tune fit its training data almost exactly, so I held it back and asked for early stopping, which also scored worse.
 </dd>
 <dt>Evidence</dt>
 <dd>
@@ -264,7 +261,7 @@ The options as offered, my notes, the submission log
 <div class="trying">
 <p>Can a stack of different models beat 0.80, and which validation number can be believed?</p>
 </div>
-<p>I wanted to beat 0.80; a second opinion I sought judged it near the ceiling for this architecture, and the work moved to stacking: base models that make different mistakes, combined by a meta-model (a second model that learns how to weigh them). The stacks fell from 0.792 to about 0.745, but three rounds of extra base models moved them only to 0.7446, while validation claimed 0.7315. The meta-model had been trained and scored on the same 74,588 validation rows.</p>
+<p>A second opinion I sought judged 0.80 near the ceiling for this architecture, so the work moved to stacking: base models that make different mistakes, combined by a meta-model (a second model that learns how to weigh them). The stacks fell from 0.792 to about 0.745, but three rounds of extra base models moved them only to 0.7446, while validation claimed 0.7315. The meta-model had been trained and scored on the same 74,588 validation rows.</p>
 <div id="d-oof" class="decision">
 <section id="patch-the-stack-or-rebuild-it-out-of-fold" class="level3">
 <h3 data-anchor-id="patch-the-stack-or-rebuild-it-out-of-fold">Patch the stack, or rebuild it out-of-fold?</h3>
@@ -283,7 +280,7 @@ Cheaper fixes · 2-fold out-of-fold stacking, about 1.5 times the runtime, label
 </dd>
 <dt>Why</dt>
 <dd>
-The meta-model had been trained and scored on the same validation rows, so its score could not be trusted. Out-of-fold predictions give every training row base predictions from models that never saw it; 2-fold was the cheaper of the two out-of-fold options.
+The meta-model’s validation score could not be trusted, and 2-fold was the cheaper of the two out-of-fold options.
 </dd>
 <dt>What it cost</dt>
 <dd>
@@ -307,7 +304,7 @@ The options as offered on 30 May
 <section id="what-it-shows" class="level2">
 <h2 data-anchor-id="what-it-shows">What it shows</h2>
 <p>The final system feeds eight base models, from matrix factorisation to a title model, into a blend of two gradient-boosted tree models, LightGBM and XGBoost. Limits: every score is from the public half of the test rows, and my final holdout (also used for tuning) read 0.804 against the leaderboard’s 0.740, a gap I put down to one heavy, easy-to-predict user but did not test.</p>
-<p>For a store, an offline score is only worth trusting if it is computed the way the model will be used; here, better-looking validation numbers failed more than once. The project also shows how I work: I check each “improvement” on unseen data before I believe it, and keep a working version safe while I experiment.</p>
+<p>For a store, an offline score is only worth trusting if it is computed the way the model will be used. The project also shows how I work: I check each “improvement” on unseen data before I believe it, and keep a working version safe while I experiment.</p>
 <div class="footer-strip">
 <p><strong>Role.</strong> Solo. I directed each version, checked its logs, ran every submission and recorded every score. <strong>Tools.</strong> Python, PyTorch, LightGBM, XGBoost, Optuna, sentence-transformers, Kaggle GPU notebooks, SLURM batch jobs on the university’s GPU cluster, Cursor, Claude, Gemini. <strong>Built in.</strong> Data analysis for semi-structured data, Monash University, Semester 1 2026. <strong>Not shown.</strong> Code, data and product titles: the competition is reused.</p>
 </div>

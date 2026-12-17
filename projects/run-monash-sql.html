@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,30 +150,28 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>How do I write and test SQL for a client’s database when my code must run on data I never see?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Worked through all six tasks in four days, then spent five checking across them, re-reading one requirement and testing both readings with data I built.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p>Every script ran end to end in my final test. Purpose-built data caught a misread requirement; three report faults needed data I had not built.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
-A running-carnival organiser in a client scenario, whose database would run my code on data I never saw.
-</dd>
-<dt>The question</dt>
-<dd>
-How do you write and test SQL that must run on data you cannot see, with no typed-in keys after the data task, one SELECT per report, and other users working at the same time?
+A running-carnival organiser (a fictional client) whose database would run my code on its own data.
 </dd>
 <dt>My role</dt>
 <dd>
-Solo. The client supplied the model and part of the schema; I wrote the remaining tables, the transactions, a schema change, the reports and a JSON export for MongoDB, and tested them on my own data.
-</dd>
-<dt>How it moved</dt>
-<dd>
-<ol type="1">
-<li><a href="#ch-first">A first pass through every task in four days</a></li>
-<li><a href="#ch-reread">A data fix broke three things; one requirement was re-read and tested</a></li>
-<li><a href="#ch-late">A reworded requirement was caught five days late</a></li>
-</ol>
-</dd>
-<dt>Where it ended</dt>
-<dd>
-Every script ran end to end in my final test; three report faults were ones my own data could not expose.
+Solo. The client supplied the model and part of the schema; I wrote the remaining tables, transactions, a schema change, the reports and a MongoDB export, and tested them on my own data.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -211,7 +209,7 @@ Oracle SQL, schema changes on live data, transactions, test-data design, JSON an
 <p>What must the code survive, and do the keys and changes match how a carnival actually runs?</p>
 </div>
 <p>The client runs one-day running carnivals, each offering races from 3 km to a marathon; runners enter one race per carnival and can join a team or nominate a charity. Given the data model and part of the schema, I had to add the missing tables, test data, transactions, a change to the live database, three reports and an export to MongoDB (a document database). My code would run on the client’s data, which I never saw, so it could not rely on typed-in keys.</p>
-<p>I worked through the six tasks in order, pasting each requirement above its report and committing each sub-task, often with the reason. Edge cases came from how a carnival runs: entry numbers restart in every event, so the entry key needed the event as well; a new runner might be the first in an event, so the next entry number needed a fallback; and a carnival with no entries yet needed a guard against dividing by zero.</p>
+<p>Edge cases came from how a carnival runs: entry numbers restart in every event, so the entry key needed the event as well; a new runner might be the first in an event, so the next entry number needed a fallback; and a carnival with no entries yet needed a guard against dividing by zero.</p>
 <div id="d-migrate" class="decision">
 <section id="several-charities-per-entry-on-a-database-already-holding-data" class="level3">
 <h3 data-anchor-id="several-charities-per-entry-on-a-database-already-holding-data">Several charities per entry, on a database already holding data</h3>
@@ -265,7 +263,7 @@ Fix that one rule.
 </dd>
 <dt>What else changed</dt>
 <dd>
-It fixed the rule (7 repeated pairs down to 0) and widened coverage from 7 to 13 events, but it brought in four 5 km times of 5 to 9 minutes and two one-person teams in finished carnivals, and it dropped every charity link (40 to 0), so my final test moved a single row through the charity migration.
+It fixed the rule and widened coverage from 7 to 13 events, but it brought in four 5 km times of 5 to 9 minutes and two one-person teams in finished carnivals, and it dropped every charity link, so my final test moved a single row through the charity migration.
 </dd>
 <dt>What it means</dt>
 <dd>

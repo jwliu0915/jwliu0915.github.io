@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -149,18 +149,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>How do you turn a short business description into a database that stores each fact once and rejects bad data?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Modelled the business, normalised one itinerary to third normal form, merged both into one logical design and generated an Oracle schema from it.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">29</span> constraints in 10 tables put the business rules into the database. The schema ran without Oracle errors, but no data was loaded.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 A cruise-booking company in a client scenario, whose one-page description had to become a database.
-</dd>
-<dt>The question</dt>
-<dd>
-How do you turn a short business description into a database that stores each fact once and rejects bad data?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-I modelled the business, normalised one itinerary to third normal form (3NF: every fact depends only on its record’s key) and merged both into one logical design. One decision: because family members often share an address, I stored each address once, behind its own key.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -171,11 +177,11 @@ Data modelling, normalisation (3NF), keys and constraints, requirements to schem
 <div class="case">
 <section id="ch-context" class="level2">
 <h2 data-anchor-id="ch-context">The situation</h2>
-<p>A cruise company books passengers onto cruises run on ships that operators own, with cabins in four classes and a guardian, also a passenger, for anyone under 18. From a one-page description and two sample itineraries, the task was to model the business, normalise one itinerary, combine both into a logical model and generate an Oracle schema from it.</p>
+<p>A cruise company books passengers onto cruises run on ships that operators own, with cabins in four classes and a guardian, also a passenger, for anyone under 18. From a one-page description and two sample itineraries, the task was to model the business, normalise one itinerary to third normal form (3NF: every fact depends only on its record’s key), combine both into a logical model and generate an Oracle schema from it.</p>
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>Where the description was silent, I wrote assumptions as how the business works: every port is entered in advance, and a cruise can exist before its itinerary is planned. Two keys changed on the way: an itinerary stop came to be keyed on cruise plus date and time, without the port, and I rebuilt the conceptual model so that a booking is keyed on passenger and cruise, with the cabin allocated to it rather than part of its identity.</p>
+<p>Where the description was silent, I wrote assumptions as how the business works: every port is entered in advance, and a cruise can exist before its itinerary is planned. Two keys changed on the way: an itinerary stop came to be keyed on cruise plus date and time, without the port, and I rebuilt the conceptual model so that a booking is keyed on passenger and cruise, with the cabin allocated to it rather than part of its identity. Because family members often share an address, I stored each address once, behind its own key.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/img/database-design-cruise/design-steps.png" class="img-fluid figure-img" alt="Flow diagram. The client's one-page description feeds two steps: a conceptual model of 7 entities and 8 relationships with natural keys only, changed on 28 April so each booking is keyed on passenger and cruise; and normalisation of one itinerary from unnormalised form to 3NF in 4 relations, with the itinerary key cut to cruise plus date and time by 27 April. Both feed a logical model of 10 relations and 11 relationships with 3 surrogate keys, each keeping a natural key unique, which feeds a generated schema of 10 tables, 29 constraints and 52 commented columns that ran without Oracle errors. A side note: one page of assumptions."></p>
@@ -185,7 +191,7 @@ Data modelling, normalisation (3NF), keys and constraints, requirements to schem
 </section>
 <section id="ch-shows" class="level2">
 <h2 data-anchor-id="ch-shows">What it shows</h2>
-<p>The generated schema puts the rules into the database itself: 10 tables and 29 constraints, every column commented, and 3 surrogate keys that each keep a natural key unique. It ran without Oracle errors: a short description turned into rules a database can check. Limits: no data was loaded, so the constraints were never exercised.</p>
+<p>The generated schema puts the rules into the database itself: 10 tables and 29 constraints, every column commented, and 3 surrogate keys that each keep a natural key unique. It ran without Oracle errors. Limits: no data was loaded, so the constraints were never exercised.</p>
 <div class="footer-strip">
 <p><strong>Role.</strong> Solo. <strong>Tools.</strong> Lucidchart, Oracle SQL Developer Data Modeler, Oracle Database, Git. <strong>Built in.</strong> Introduction to databases, Monash University, Semester 1 2025. <strong>Not shown.</strong> The models and the schema: the task may be reused.</p>
 </div>

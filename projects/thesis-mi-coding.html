@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,26 +150,28 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Can a small model, run on a counselling service’s own computer so transcripts stay private, label sessions as well as larger models that are only prompted?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Fine-tuned it, then tested a fix for each problem I hit: rare codes, reasons I could not trust, too little labelled data and a misleading yardstick.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">8 sessions</span> of a service’s own coding helped more than any training method. On counsellor codes, the small model came close to larger ones.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 Supervisors at a counselling service who review counsellors’ recorded sessions.
 </dd>
-<dt>The question</dt>
-<dd>
-Can a small open language model, run on a service’s own GPU so transcripts stay in house, label sessions as well as larger models that are only prompted?
-</dd>
 <dt>My role</dt>
 <dd>
-Research project, with a supervisor and an associate supervisor. I chose the question, designed the experiments and the evaluation, made the main decisions on protocols, labels and scope, audited the training labels and analysed the results. The datasets, coding scheme, code groups, original prompts and human labels came from published work.
-</dd>
-<dt>What I found</dt>
-<dd>
-<ol type="1">
-<li>Fine-tuned, the model matched most larger prompted models on counsellor codes, but its client coding got worse.</li>
-<li>Eight coded sessions from the test’s own setting helped more than any training method I tried.</li>
-<li>Much of the client error is consistent with training labels that call a lot of change talk neutral.</li>
-</ol>
+Research project, with a supervisor and an associate supervisor. I chose the question, designed the experiments and evaluation, audited the training labels and analysed the results. The datasets, coding scheme and human labels came from published work.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -177,6 +179,25 @@ LLM fine-tuning (LoRA), evaluation design, synthetic and self-labelled data, rew
 </dd>
 </dl>
 </div>
+<figure class="minichart figure" role="group" aria-labelledby="mc-routes-t">
+  <p class="mc-title" id="mc-routes-t">What each route did to the main score</p>
+  <p class="mc-sub">Change in macro-F1 (a 0-to-1 score where rare codes count as much as common ones), each against its own starting point.</p>
+  <p class="mc-key"><span>Counsellor codes</span><span class="k-alt">Client codes</span></p>
+  <div class="mc-row"><span class="mc-label">Eight coded sessions from the test's setting<small>a service coding a few of its own</small></span>
+    <span class="mc-track"><span class="mc-bar"><b style="left:25%;width:37.5%"></b><em style="left:calc(62.5% + 0.35rem)">+0.09</em></span><span class="mc-bar alt"><b style="left:25%;width:54.17%"></b><em style="left:calc(79.17% + 0.35rem)">+0.13</em></span></span></div>
+  <div class="mc-row"><span class="mc-label">Synthetic sessions<small>rare codes drawn three times as often</small></span>
+    <span class="mc-track"><span class="mc-bar alt"><b style="left:25%;width:33.33%"></b><b class="faint" style="left:58.33%;width:12.5%"></b><em style="left:calc(70.83% + 0.35rem)">+0.08 to +0.11</em></span></span></div>
+  <div class="mc-row"><span class="mc-label">Training settings changed, nothing else<small>a lower learning rate, two epochs</small></span>
+    <span class="mc-track"><span class="mc-bar alt"><b style="left:25%;width:29.17%"></b><em style="left:calc(54.17% + 0.35rem)">+0.07</em></span></span></div>
+  <div class="mc-row"><span class="mc-label">Reward training (GRPO)</span>
+    <span class="mc-track"><span class="mc-bar"><span class="mc-dot" style="left:25%"></span><em style="left:calc(25% + 0.8rem)">0.00 on both</em></span></span></div>
+  <div class="mc-row"><span class="mc-label">Training on copied reasons<small>written by GPT-4o with the answer known</small></span>
+    <span class="mc-track"><span class="mc-bar"><b style="left:12.5%;width:12.5%"></b><em style="left:calc(25% + 0.35rem)">−0.03</em></span></span></div>
+  <div class="mc-row"><span class="mc-label">Self-labelled sessions<small>two rounds</small></span>
+    <span class="mc-track"><span class="mc-bar"><b style="left:8.33%;width:16.67%"></b><em style="left:calc(25% + 0.35rem)">−0.04</em></span><span class="mc-bar"><b style="left:4.17%;width:20.83%"></b><em style="left:calc(25% + 0.35rem)">−0.05</em></span></span></div>
+  <div class="mc-axis" aria-hidden="true"><span></span><span><i style="left:4.17%">−0.05</i><i style="left:25%">0</i><i style="left:45.83%">+0.05</i><i style="left:66.67%">+0.10</i><i style="left:87.5%">+0.15</i></span></div>
+  <p class="mc-note">Values from my thesis, October 2026. The full comparison, with 95% intervals, is under <a href="#ch-adds">What it adds</a>.</p>
+</figure>
 <div class="trace problems">
 <p><strong>Problems I hit and what I tried</strong></p>
 <table class="caption-top table">
@@ -191,44 +212,44 @@ LLM fine-tuning (LoRA), evaluation design, synthetic and self-labelled data, rew
 <tbody>
 <tr class="odd">
 <td><a href="#ch-codes">Rare codes are swamped by common ones, and accuracy hides it</a></td>
-<td>Macro-F1 as the main score; fine-tuning on the human labels</td>
+<td>Macro-F1 as the main score; fine-tuning on human labels</td>
 <td>Counsellor macro-F1 rose from 0.45 to 0.53, but the rare codes did not improve</td>
 <td>Choose the measure that fits the decision</td>
 </tr>
 <tr class="even">
 <td><a href="#ch-codes">Automatic codes are hard to trust</a></td>
-<td>Training the model to give a reason before each code, from reasons GPT-4o wrote</td>
-<td>It coded slightly worse, and its counsellor codes followed whatever reason it was given</td>
+<td>Training the model to give a reason first, from reasons GPT-4o wrote</td>
+<td>Slightly worse codes, which followed whatever reason it was given</td>
 <td>Copied reasons are not independent evidence</td>
 </tr>
 <tr class="odd">
 <td><a href="#ch-codes">Copying reasons hurt</a></td>
-<td>Reward training (GRPO), so that reasoning which reaches the right code is reinforced</td>
-<td>It drew level with plain fine-tuning, never better: for about 90% of prompts, all eight answers earned the same reward</td>
+<td>Reward training (GRPO), to reinforce reasoning that reaches the right code</td>
+<td>Level with plain fine-tuning: for about 90% of prompts, all eight answers earned the same reward</td>
 <td>An overconfident model leaves a reward nothing to learn from</td>
 </tr>
 <tr class="even">
 <td><a href="#ch-data">Too little labelled data</a></td>
-<td>Larger models as labellers, self-labelled sessions, synthetic sessions, eight real sessions from the test’s setting</td>
-<td>No larger model passed the gate; self-labels piled onto five codes; synthetic data did no better than a settings change; the real sessions helped most</td>
+<td>Larger models as labellers, self-labels, synthetic sessions, eight real sessions</td>
+<td>No larger model passed the gate; self-labels piled onto five codes; synthetic data matched a settings change; the real sessions helped most</td>
 <td>A few real sessions beat every shortcut</td>
 </tr>
 <tr class="odd">
 <td><a href="#ch-fair">Is a gain real or luck?</a></td>
-<td>Repeating a run with only the random seed changed</td>
-<td>The order reversed: the seed alone moved a score by 0.080, more than the 0.034 gap</td>
-<td>One run can mislead; the final runs used three seeds and a rule fixed in advance</td>
+<td>Re-running with only the random seed changed</td>
+<td>The seed alone moved a score by 0.080, more than the 0.034 gap</td>
+<td>One run can mislead: use three seeds and a rule fixed in advance</td>
 </tr>
 <tr class="even">
 <td><a href="#ch-fair">Larger models looked weak on the training labels yet strong on the real test</a></td>
 <td>Audits of the labels, shared sessions and leakage</td>
-<td>The training labels called 40 of 62 expert-coded change or sustain turns neutral; 194 near-copies of test utterances removed</td>
+<td>The training labels called 40 of 62 expert-coded change or sustain turns neutral</td>
 <td>Check the yardstick before trusting a score</td>
 </tr>
 <tr class="odd">
 <td><a href="#ch-fair">One model’s results looked odd</a></td>
 <td>A debugging pass on its training</td>
-<td>Each training target ended with the wrong end token; after the fix, its counsellor macro-F1 rose from 0.35 to 0.50</td>
+<td>Every training target ended with the wrong end token; fixed, its counsellor macro-F1 rose from 0.35 to 0.50</td>
 <td>An odd result is a reason to check the pipeline</td>
 </tr>
 </tbody>
@@ -303,7 +324,7 @@ Tried reward training instead, so that reasoning which reaches the right code is
 </dl>
 </div>
 <p>Reward training (GRPO, a reinforcement-learning method that samples eight answers to each prompt and reinforces the better ones) drew level with plain fine-tuning but never beat it, in any answer structure I tried. The final runs showed why: for about 90% of prompts, all eight answers earned the same reward, leaving almost nothing to learn from. A later check traced this to overconfidence: the fine-tuned model’s average confidence was 0.95 when it was right 65% of the time.</p>
-<p>A swap test, fixed before any run, replaced each reason with one written for an utterance with a different code: 92% of the trained model’s counsellor codes changed, 91% to the code the swapped reason named (14% by chance). I reported this as the code depending on its reason, not as a verdict on the reasons’ quality, which no MI expert had checked.</p>
+<p>A swap test, fixed before any run, gave each utterance a reason written for a different code: 92% of the model’s counsellor codes changed, 91% to the code the swapped reason named (14% by chance). So the code depends on its reason; whether the reasons are any good, no MI expert has checked.</p>
 <div class="so">
 <p>Copied reasons cost accuracy (0.03 counsellor macro-F1 in the final runs), and reward training had almost nothing to learn from. A code-only model can still give a reason when asked, at no cost in macro-F1.</p>
 </div>
@@ -336,7 +357,7 @@ Tried reward training instead, so that reasoning which reaches the right code is
 <p>When a score moves, is it the method, luck or the yardstick?</p>
 </div>
 <p>Three surprises made me check results before believing them.</p>
-<p><strong>A result that vanished.</strong> The coder answers in two steps, a group of codes and then a code within it. In training, the second step saw the correct group; in use, it sees the model’s own guess. I tried three training schedules that fed it predicted groups instead, with a matched control. A repeat with only the random seed changed reversed the order of the set-ups: the seed alone moved one by 0.080, more than the 0.034 gap between them, so the claim was withdrawn. In the final runs, every fine-tuned setting ran with three seeds, and a difference counted as reliable only if its 95% interval, from resampling whole sessions, excluded zero and at least two seeds agreed on its direction.</p>
+<p><strong>A result that vanished.</strong> The coder answers in two steps: a group of codes, then a code within it. In training the second step saw the correct group, but in use it sees the model’s own guess, so I tried three schedules that trained it on predicted groups. A repeat with only the random seed changed reversed their order: the seed alone moved one by 0.080, more than the 0.034 gap between them, so I withdrew the claim. From then on, every fine-tuned setting ran with three seeds, and a difference counted as reliable only if its 95% interval (from resampling whole sessions) excluded zero and at least two seeds agreed on its direction.</p>
 <p><strong>A yardstick that penalised correct coding.</strong> Choosing a labeller raised a puzzle: larger models looked weak on HLQC’s labels yet strong on the real test. Audits found why. HLQC’s coders use “filler” as a catch-all, its captions are noisy, and on sessions shared with an expert-coded corpus, its labels call 60% of the expert’s change talk neutral, about twice a second expert’s rate. A model that follows the coding manual loses points against such labels.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -344,7 +365,7 @@ Tried reward training instead, so that reasoning which reaches the right code is
 <figcaption><span class="prov">My thesis · Oct 2026</span> The label audit on shared turns: of 62 client turns an expert coded as change or sustain talk, the training labels call 40 neutral.</figcaption>
 </figure>
 </div>
-<p>Then the audits turned to the test: 194 near-copies of test utterances left the unlabelled sessions, and choices made with test scores in view were rebuilt from training data or disclosed. After a review of five possible test protocols against seven written criteria, I decided to report two equally: HLQC alone, like a service with no coded sessions, and HLQC plus eight sessions from the test’s setting, like a service that has coded a few.</p>
+<p>Then I audited the test side: I removed 194 near-copies of test utterances from the unlabelled sessions, and rebuilt or disclosed choices made with test scores in view. After weighing five test protocols against written criteria, I reported two equally: HLQC alone, like a service with no coded sessions, and HLQC plus eight sessions from the test’s setting, like a service that has coded a few.</p>
 <div id="d-relabel" class="decision">
 <section id="relabel-the-noisy-training-labels" class="level3">
 <h3 data-anchor-id="relabel-the-noisy-training-labels">Relabel the noisy training labels?</h3>
@@ -398,7 +419,7 @@ The label audit above; my thesis, October 2026
 <ul>
 <li><strong>A private option, close on counsellor codes.</strong> Fine-tuned, a model small enough for one GPU reached counsellor macro-F1 0.53, level with most larger prompted models; only Gemma-4-31B (0.60) stayed reliably ahead. A prompted model of similar size, Gemma-4-12B, did as well on counsellor codes and better on client codes, so small models a service can run itself are already close on counsellor behaviour.</li>
 <li><strong>Practical advice.</strong> Of the options I tested, coding a few of its own sessions may be the most effective way for a service to improve a coder it runs itself.</li>
-<li><strong>A split of work, untested with practitioners.</strong> Session scores from the model’s codes tracked human ones for reflections per question (intraclass correlation 0.87, where 1 is perfect agreement) and the share of open questions (0.82), but not for complex reflections (−0.13). The model could supply those counts while a person reviews emphasize control, change talk and complex reflections, with the codes used for feedback under human review, not decisions about a counsellor.</li>
+<li><strong>A split of work, untested with practitioners.</strong> Session scores from the model’s codes tracked human ones for reflections per question (intraclass correlation 0.87, where 1 is perfect agreement) and the share of open questions (0.82), but not for complex reflections (−0.13). The model could supply those counts while a person reviews the subtler codes, with the codes used for feedback, not for decisions about a counsellor.</li>
 <li><strong>A warning about labels.</strong> A model adopts its coders’ habits: trained on HLQC, it coded 74% of another corpus’s change talk as neutral, which would make counsellors look worse at evoking it. A service’s own coders need training to reliability and a check against an outside standard.</li>
 <li><strong>A reusable evaluation recipe.</strong> Three seeds, a reliability rule fixed in advance, whole-session resampling, one change at a time, label and leakage audits, and a list of the choices earlier test scores informed.</li>
 </ul>

@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -149,18 +149,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Can one view show a family tree of 15 species, their record counts and where each is recorded?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Finished a supplied D3.js template’s colour and size encodings, tooltips and branch highlighting, then moved the family and genus labels off the link lines.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">5.3 million</span> records for 15 species in one view, with three encodings. Species circles stay small, because the size scale runs to the order’s total.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 Readers comparing how common 15 Australian parrot species are and where each is recorded.
-</dd>
-<dt>The question</dt>
-<dd>
-Can one view show a family tree of 15 species, their record counts and where each is recorded?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-I completed the five tasks of a supplied D3.js template, from the colour and size encodings to tooltips, branch highlighting and the legend entries. Between my draft and the final, I moved the family and genus labels off the link lines to above their nodes and added a white halo behind every label.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -171,11 +177,11 @@ D3.js, JavaScript and SVG, visual encoding, tooltips and linked highlighting, hi
 <div class="case">
 <section id="ch-context" class="level2">
 <h2 data-anchor-id="ch-context">The situation</h2>
-<p>Teaching staff supplied Atlas of Living Australia record counts for 15 Australian parrot species, 5.3 million records in all, arranged as a family tree (order, family, genus, species), with each species’ records split across the eight states and territories. The data came with a half-built web page. The task was to finish it in D3.js, a JavaScript library for drawing data on web pages, so that a reader could see in one view how common each species is and where it is recorded.</p>
+<p>Teaching staff supplied Atlas of Living Australia record counts for 15 Australian parrot species, 5.3 million records in all, arranged as a family tree (order, family, genus, species), with each species’ records split across the eight states and territories. The task was to finish a half-built web page in D3.js, a JavaScript library for drawing data on web pages, so that a reader could see in one view how common each species is and where it is recorded.</p>
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>I coloured the nodes by family, with grey for the order (the level above family), sized them on a square-root scale and labelled them. Each species got an eight-bar chart of its records by state in its family’s colour; as the task specified, the bars are scaled to the species’ own busiest state, so this small chart (a glyph) shows the shape of its range while circle size carries the total. Tooltips follow the cursor, and hovering a node fades everything outside its branch. In my draft the family and genus labels sat beside their nodes, where link lines ran through them; in the final they sit above their nodes, and every label has a white halo.</p>
+<p>I coloured the nodes by family, with grey for the order, sized them on a square-root scale and labelled them. Each species got an eight-bar chart of its records by state in its family’s colour; as the task specified, the bars are scaled to the species’ own busiest state, so this small chart (a glyph) shows the shape of its range while circle size carries the total. Tooltips follow the cursor. In my draft the family and genus labels sat beside their nodes, where link lines ran through them; in the final they sit above their nodes, and every label has a white halo.</p>
 <div class="wide">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">

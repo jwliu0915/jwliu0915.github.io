@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,30 +150,28 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Which of 72.9 million parking-sensor records can a duration analysis trust, and why is the monthly report slow?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Profiled all 408 stays that end before they start, wrote one report two ways with identical results, and re-timed caching with its hidden cost.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">408</span> stays end before they start: counted, but kept out of durations. Caching roughly halves the report’s first run; later runs take 2 seconds.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 City parking planners in a client scenario, who need counts and durations they can rely on.
 </dd>
-<dt>The question</dt>
-<dd>
-Which of 72.9 million sensor records can a duration analysis trust, and why is the monthly report slow?
-</dd>
 <dt>My role</dt>
 <dd>
 Solo. I checked the answers against the output and the task: I rejected a pattern drawn from ten records, questioned how Spark UI stages were identified, and caught a cached run that still read the file.
-</dd>
-<dt>How it moved</dt>
-<dd>
-<ol type="1">
-<li><a href="#ch-durations">A first explanation rested on ten records, so all 408 were profiled</a></li>
-<li><a href="#ch-report">One report, written twice, had to return the same rows</a></li>
-<li><a href="#ch-speed">Caching was measured by taking it out, then re-measured with its cost</a></li>
-</ol>
-</dd>
-<dt>Where it ended</dt>
-<dd>
-Faulty records kept for counts but not durations; a cached report about twice as fast on its first run.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -247,7 +245,7 @@ The figure below and two profiling scripts, 14 and 15 September
 </dl>
 </section>
 </div>
-<p>The gaps fall into two groups: 260 under a day and 147 of 30 to 342 days, with one in between. Across the other columns, 100 of the long gaps have a January departure, which points to a date reset, and two sensors produce 29% of all 408.</p>
+<p>The gaps fall into two groups: 260 under a day and 147 of 30 to 342 days. Across the other columns, 100 of the long gaps have a January departure, which points to a date reset, and two sensors produce 29% of all 408.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../assets/img/parking-batch-spark/departure-before-arrival-gaps.png" class="img-fluid figure-img" alt="Histogram of the 408 records by how many days the departure comes before the arrival. One tall bar of about 260 records sits under one day; small clusters follow near 45, 90, 140, 195, 235, 290 and 340 days."></p>
@@ -273,7 +271,7 @@ The figure below and two profiling scripts, 14 and 15 September
 <div class="trying">
 <p>What makes the report slow, and what does caching save?</p>
 </div>
-<p>The report’s two aggregations share one prepared input, and caching it (keeping it in memory after the first read) was in the code from the first draft, so a baseline needed the cache taken out. The Spark UI then showed two full scans of the file, one per aggregation, and only about 1 MiB shuffled between tasks: the cost was reading, not shuffling. When I asked how each screenshot’s stage had been identified, the baseline was re-run alone to capture both scans.</p>
+<p>The report’s two aggregations share one prepared input, and caching it (keeping it in memory after the first read) was in the code from the first draft, so a baseline needed the cache taken out. The Spark UI then showed two full scans of the file, one per aggregation, and only about 1 MiB shuffled between tasks: the cost was reading, not shuffling.</p>
 <div class="wide">
 <div class="pair">
 <div class="quarto-figure quarto-figure-center">
@@ -298,7 +296,7 @@ The optimised report not to read the file again.
 </dd>
 <dt>The evidence showed</dt>
 <dd>
-Preparing to walk through the work in October, I noticed the cached run still read the whole file: that was the cache being filled. Caching is lazy, so the first count after it reads the file, and the timer started after that count. Timed in one session: 153.8 s uncached (two scans); 77.5 s to fill the cache (one scan), then 2.0 s.
+In October I noticed the cached run still read the whole file: that was the cache being filled. Caching is lazy, so the first count after it reads the file, and the timer started after that count. Timed in one session: 153.8 s uncached (two scans); 77.5 s to fill the cache (one scan), then 2.0 s.
 </dd>
 <dt>What it means</dt>
 <dd>

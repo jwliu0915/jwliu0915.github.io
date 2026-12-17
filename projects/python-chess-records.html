@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -149,18 +149,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Which opening line gives white the best share of wins in online games, counting only lines played in at least N games?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Wrote a Python reader that starts a new record at each game’s first tag, then found the best line by grouping games on opening moves.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p>Hand-written Python that reads games of any length; the minimum-games rule stops a line that won once or twice from topping the list.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 A chess player (the client scenario) who wants to know which openings win in online games.
-</dd>
-<dt>The question</dt>
-<dd>
-From a file of online games, which opening line gives white the best share of wins, counting only lines played in at least N games?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-My reader turns each game into one record of tags and opening moves. The first version took each game as a fixed block of lines; within a week I had rebuilt it to start a new record at each game’s first tag, so games of any length are read. I then solved the best-line search by grouping games on their opening moves.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -175,7 +181,7 @@ Python (standard library), parsing semi-structured text, win-rate aggregation, r
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>I worked in plain Python. For the best-line search I took each game’s first moves, kept the lines seen in at least N games and picked the one with white’s highest share of wins. That draft built each line from white’s moves only; the next one alternates white and black, and gives an empty answer when no line reaches N games. A separate recursive function counts the positions reachable from a list of moves, using a supplied move generator. I checked each draft by running worked examples from the task on the sample files.</p>
+<p>I worked in plain Python. My reader first took each game as a fixed block of lines; within a week I rebuilt it to start a new record at each game’s first tag, so games of any length are read. For the best-line search I took each game’s first moves, kept the lines seen in at least N games and picked the one with white’s highest share of wins. That draft built each line from white’s moves only; the next one alternates white and black, and gives an empty answer when no line reaches N games. A separate recursive function counts the positions reachable from a list of moves, using a supplied move generator. I checked each draft by running worked examples from the task on the sample files.</p>
 <div class="wide">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">

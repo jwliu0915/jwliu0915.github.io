@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,18 +150,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Can counts of word categories tell whether a student forum post is about course content?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Cut a baseline tree’s 95 inputs to the seven it relied on most, then read each model’s confusion matrix, not just its score.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p><span class="big">F1 0.82</span> from two models that called every post relevant. Only the confusion matrix showed it, so the random forest went forward.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 Teaching teams who want posts about course content answered first.
-</dd>
-<dt>The question</dt>
-<dd>
-Can counts of word categories tell whether a student forum post is about course content?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-I cut a baseline tree’s 95 inputs to the seven it relied on most. When two later models scored F1 0.82 by calling every post relevant, I kept both failures in my write-up and moved to a random forest.
 </dd>
 <dt>Skills</dt>
 <dd>

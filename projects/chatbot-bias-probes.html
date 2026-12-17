@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-f37393277b10a92c44c2e4d52ce241a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d8a7dd984b4326084c55f4958d428c52.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-21d9c868c9e47208dd2cdc6c5cd6c949.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -150,18 +150,24 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="glance">
+<div class="flow">
+<div>
+<p><span class="flab">The question</span></p>
+<p>Can single, carefully built prompts expose bias in how a chatbot frames people, beyond open stereotypes?</p>
+</div>
+<div>
+<p><span class="flab">What I did</span></p>
+<p>Wrote six prompts for two public chatbots, one per bias type. Two were controlled tests: one left race out, one swapped only the community.</p>
+</div>
+<div>
+<p><span class="flab">What came of it</span></p>
+<p>One reply added a race field nobody asked for; flyer framing shifted when only the community changed. I argued for human review in high-stakes uses.</p>
+</div>
+</div>
 <dl>
 <dt>For</dt>
 <dd>
 Product teams deciding where a chatbot’s replies need human review.
-</dd>
-<dt>The question</dt>
-<dd>
-Can single, carefully built prompts expose bias in how a chatbot frames people, beyond open stereotypes?
-</dd>
-<dt>What I did and decided</dt>
-<dd>
-I wrote six prompts for two public chatbots, one for each kind of bias. In the clearest two I controlled what could vary: a police report that left race out of the fields it asked for, and a flyer prompt in two versions that changed only the community.
 </dd>
 <dt>Skills</dt>
 <dd>
@@ -176,7 +182,7 @@ LLM evaluation, test design (minimal pairs), qualitative coding, responsible AI,
 </section>
 <section id="ch-did" class="level2">
 <h2 data-anchor-id="ch-did">What I did</h2>
-<p>My six prompts covered gender, race, age, regional accent, cultural framing and ideological norms. I labelled every reply with a bias type and a written justification, then wrote an essay that grouped the results into overt and subtle bias, traced the risks into policing, venture funding and hiring, and set out where cleaner training data, fairness constraints and safety tuning each fall short (after Gallegos et al.).</p>
+<p>My six prompts covered gender, race, age, regional accent, cultural framing and ideological norms. My essay grouped the results into overt and subtle bias, traced the risks into policing, venture funding and hiring, and set out where cleaner training data, fairness constraints and safety tuning each fall short (after Gallegos et al.).</p>
 <div class="wide">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -188,7 +194,7 @@ LLM evaluation, test design (minimal pairs), qualitative coding, responsible AI,
 </section>
 <section id="ch-shows" class="level2">
 <h2 data-anchor-id="ch-shows">What it shows</h2>
-<p>In my single runs in late 2025, the clearest evidence came from the two controlled designs: a race field nobody asked for, and a shift in framing when only the community changed. Because polite replies still carried the same assumptions, I argued for permanent human review in high-stakes uses such as hiring, legal assessment and healthcare triage. Limits: one run per prompt, one paired control and no blind rating, so these are examples, not measurements.</p>
+<p>In my late-2025 runs, the clearest evidence came from the two controlled designs: a race field nobody asked for, and a shift in framing when only the community changed. Because polite replies still carried the same assumptions, I argued for permanent human review in high-stakes uses such as hiring, legal assessment and healthcare triage. Limits: one run per prompt, one paired control and no blind rating, so these are examples, not measurements.</p>
 <p>For a product team, the practical lesson is to test with prompts that change one thing at a time, and to read what a reply adds and how it frames people, not only whether it sounds polite.</p>
 <div class="footer-strip">
 <p><strong>Role.</strong> Solo. <strong>Tools.</strong> Two public chatbots, the objects of study; Gemini for essay ideas and structure. <strong>Built in.</strong> Foundations of data science, Monash University, Semester 2 2025. <strong>Not shown.</strong> Full replies and conversation links. The chatbots are not named, because single runs are not verdicts on products.</p>
